@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sky-aqi"
+version = "0.1.0"
+description = "SOLID multimedia image pipeline and data science toolkit for sky-image AQI/ISPU estimation (Kommul 21307 & PSD 52337)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Michael Alexander Newton" },
+  { name = "Arif Mufti Tharsa" },
+  { name = "Razqa" },
+  { name = "Pradana" },
+  { name = "Yosafat" },
+]
+dependencies = [
+  "numpy>=1.26.0",
+  "pandas>=2.2.0",
+  "PyYAML>=6.0.1",
+  "requests>=2.31.0",
+  "Pillow>=10.3.0",
+  "opencv-python-headless>=4.9.0",
+  "scikit-image>=0.23.0",
+  "scipy>=1.13.0",
+  "scikit-learn>=1.5.0",
+  "matplotlib>=3.8.0",
+  "seaborn>=0.13.0",
+  "joblib>=1.4.0",
+  "streamlit>=1.35.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

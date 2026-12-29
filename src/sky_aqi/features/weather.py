@@ -1,0 +1,87 @@
+"""Penyedia data cuaca historis Open-Meteo API dengan local JSON cache (DIP)."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+from sky_aqi.config import OpenMeteoConfig
+
+
+class NullWeatherProvider:
+    """Implementasi offline/mock untuk pengujian tanpa akses jaringan (DIP)."""
+
+    def get_hourly_weather(self, city: str, datetime_iso: str) -> dict[str, float | None]:
+        return {
+            "cloud_cover": None,
+            "relative_humidity_2m": None,
+            "precipitation": None,
+            "temperature_2m": None,
+        }
+
+
+class OpenMeteoWeatherProvider:
+    """Mengambil data cuaca historis gratis Open-Meteo berdasarkan kota & tanggal ISO."""
+
+    def __init__(self, cfg: OpenMeteoConfig, cache_path: Path) -> None:
+        self._cfg = cfg
+        self._cache_path = cache_path
+        self._cache: dict[str, dict[str, float | None]] = self._load_cache()
+
+    def get_hourly_weather(self, city: str, datetime_iso: str) -> dict[str, float | None]:
+        empty: dict[str, float | None] = {v: None for v in self._cfg.hourly_variables}
+        if not self._cfg.enabled or not datetime_iso or city not in self._cfg.city_coordinates:
+            return empty
+
+        date_str = datetime_iso[:10]
+        hour_key = datetime_iso[:13]  # YYYY-MM-DDTHH atau YYYY-MM-DD HH
+        cache_key = f"{city}|{hour_key}"
+        if cache_key in self._cache:
+            return self._cache[cache_key]
+
+        lat, lon = self._cfg.city_coordinates[city]
+        try:
+            import requests
+
+            resp = requests.get(
+                self._cfg.base_url,
+                params={
+                    "latitude": lat,
+                    "longitude": lon,
+                    "start_date": date_str,
+                    "end_date": date_str,
+                    "hourly": ",".join(self._cfg.hourly_variables),
+                    "timezone": "auto",
+                },
+                timeout=self._cfg.timeout_seconds,
+            )
+            resp.raise_for_status()
+            payload = resp.json().get("hourly", {})
+            times: list[str] = payload.get("time", [])
+
+            target_prefix = hour_key.replace(" ", "T")
+            match_idx = next((i for i, t in enumerate(times) if t.startswith(target_prefix)), 12)
+            match_idx = min(match_idx, max(len(times) - 1, 0))
+
+            result = {
+                var: (float(payload[var][match_idx]) if var in payload and payload[var][match_idx] is not None else None)
+                for var in self._cfg.hourly_variables
+            }
+        except Exception:
+            result = empty
+
+        self._cache[cache_key] = result
+        self._save_cache()
+        return result
+
+    def _load_cache(self) -> dict[str, dict[str, float | None]]:
+        if self._cache_path.exists():
+            try:
+                return json.loads(self._cache_path.read_text(encoding="utf-8"))
+            except Exception:
+                return {}
+        return {}
+
+    def _save_cache(self) -> None:
+        self._cache_path.parent.mkdir(parents=True, exist_ok=True)
+        self._cache_path.write_text(json.dumps(self._cache, indent=2), encoding="utf-8")

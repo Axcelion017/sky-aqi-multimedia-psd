@@ -1,0 +1,115 @@
+# ==============================================================================
+# Konfigurasi Terpusat Final Project Terintegrasi (Kommul 21307 & PSD 52337)
+# Proyek: Estimasi Kualitas Udara (AQI) Berbasis Citra Langit & Data Cuaca
+# ==============================================================================
+# ATURAN KETAT:
+# - Semua skrip wajib membaca parameter dari berkas ini (dilarang hardcode).
+# - Ubah nilai di sini hanya melalui kesepakatan tim & commit tercatat.
+
+project:
+  name: "sky-aqi-multimedia-psd"
+  course_kommul: "Komputasi Multimedia (21307) — Kolom Citra"
+  course_psd: "Pengantar Sains Data (52337)"
+  lecturer: "Dr. Ariana Yunita"
+  random_seed: 42
+
+paths:
+  raw_dir: "data/raw_600"
+  manifest_csv: "data/dataset_manifest.csv"
+  processed_dir: "data/processed"
+  indo_oob_dir: "data/indo_oob_test"
+  features_dir: "outputs/features"
+  tables_dir: "outputs/tables"
+  figures_dir: "outputs/figures"
+  logs_dir: "outputs/logs"
+  models_dir: "outputs/models"
+  weather_cache_json: "outputs/logs/open_meteo_cache.json"
+
+dataset:
+  source_name: "Air Pollution Image Dataset from India and Nepal (Kaggle)"
+  source_url: "https://www.kaggle.com/datasets/adarshrouniyar/air-pollution-image-dataset-from-india-and-nepal"
+  native_resolution: [224, 224]
+  samples_per_class: 150
+  target_classes_4:
+    - "Good"
+    - "Moderate"
+    - "Unhealthy"
+    - "Severe"
+  # Pemetaan 6 kelas asli dataset Kaggle -> 4 kelas seimbang (masing-masing 150 citra = 600 total)
+  class_mapping_6_to_4:
+    "a_Good": "Good"
+    "Good": "Good"
+    "b_Moderate": "Moderate"
+    "Moderate": "Moderate"
+    "c_Unhealthy_for_Sensitive_Groups": "Unhealthy"
+    "Unhealthy_for_Sensitive_Groups": "Unhealthy"
+    "d_Unhealthy": "Unhealthy"
+    "Unhealthy": "Unhealthy"
+    "e_Very_Unhealthy": "Severe"
+    "Very_Unhealthy": "Severe"
+    "f_Severe": "Severe"
+    "Severe": "Severe"
+
+split:
+  # WAJIB dilakukan SEBELUM augmentasi (dijaga otomatis oleh guardrails.py)
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  stratify_column: "aqi_class_4"
+  group_column: "location_hour_group"
+
+pipeline:
+  # Lima Tahap Wajib Komputasi Multimedia (Kolom Citra)
+  baseline_size: [224, 224]
+  resize_interpolation: "bicubic"
+  output_format: "PNG"
+  normalize_range: [0.0, 1.0]
+  augmentation:
+    # HANYA boleh aktif pada split == "train" (guardrail akan error jika diterapkan ke val/test)
+    enabled_on_train_only: true
+    horizontal_flip_prob: 0.5
+    brightness_jitter_delta: 0.05  # Ringan agar sinyal kabut/saturasi polusi tidak rusak
+
+experiments_3x3:
+  # Eksperimen One-Factor-at-a-Time (OFAT) pada split test (atau subset terdefinisi)
+  eval_split: "test"
+  reference_size: [224, 224]
+  resolutions_px: [224, 112, 64]
+  jpeg_qualities: [90, 60, 30]
+  bit_depths: [8, 4, 2]
+  artifact_sample_count: 3
+  crop_box_ratio: [0.25, 0.05, 0.75, 0.45]  # Area gradasi langit atas untuk zoom banding/blocking
+
+format_benchmark:
+  sample_limit: 200
+  jpeg_qualities: [85, 60]
+  webp_qualities: [80]
+
+features:
+  dark_channel_patch_size: 15
+  fft_high_freq_radius_ratio: 0.25
+  compressed_eval_jpeg_quality: 30
+  open_meteo:
+    enabled: true
+    base_url: "https://archive-api.open-meteo.com/v1/archive"
+    timeout_seconds: 15
+    hourly_variables:
+      - "cloud_cover"
+      - "relative_humidity_2m"
+      - "precipitation"
+      - "temperature_2m"
+    # Koordinat kota utama dataset India & Nepal (dapat ditambah sesuai manifest)
+    city_coordinates:
+      "Delhi": [28.6139, 77.2090]
+      "Bengaluru": [12.9716, 77.5946]
+      "Mumbai": [19.0760, 72.8777]
+      "Kolkata": [22.5726, 88.3639]
+      "Tamil Nadu": [13.0827, 80.2707]
+      "Biratnagar": [26.4525, 87.2718]
+      "Kathmandu": [27.7172, 85.3240]
+      "Jakarta": [-6.2088, 106.8456]
+
+ispu:
+  # Standardisasi lintas-standar sesuai PermenLHK No. 14/2020 (6 parameter; HC dicatat tidak tersedia terbuka)
+  standard_ref: "PermenLHK No. P.14/MENLHK/SETJEN/KUM.1/7/2020"
+  unavailable_parameters: ["HC"]

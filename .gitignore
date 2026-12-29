@@ -1,0 +1,42 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Secrets & local credentials
+.env
+kaggle.json
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ==============================================================================
+# DATA GUARDRAIL: Jangan pernah commit ribuan citra mentah/proses ke GitHub!
+# Commit hanya data/dataset_manifest.csv dan sampel kecil indo_oob_test/.
+# ==============================================================================
+data/kaggle_source/
+data/raw_600/*
+!data/raw_600/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.zip
+*.tar.gz
+
+# Model biner berukuran besar (>10 MB) sebaiknya disimpan di Drive / Release
+outputs/models/*.pkl
+outputs/models/*.pt
+outputs/models/*.h5
+outputs/logs/open_meteo_cache.json

@@ -1,0 +1,26 @@
+# Core data & config
+numpy>=1.26.0
+pandas>=2.2.0
+PyYAML>=6.0.1
+requests>=2.31.0
+
+# Multimedia & image processing (Komputasi Multimedia 21307)
+Pillow>=10.3.0
+opencv-python-headless>=4.9.0
+scikit-image>=0.23.0
+scipy>=1.13.0
+
+# Data science, ML & visualization (Pengantar Sains Data 52337)
+scikit-learn>=1.5.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+joblib>=1.4.0
+
+# Interactive dashboard & notebooks
+streamlit>=1.35.0
+jupyterlab>=4.2.0
+ipykernel>=6.29.0
+
+# Code quality & testing (opsional dev)
+pytest>=8.2.0
+ruff>=0.5.0
