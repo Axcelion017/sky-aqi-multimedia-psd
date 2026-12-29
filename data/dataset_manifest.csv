@@ -1,0 +1,601 @@
+image_id,original_filename,rel_path,city,datetime_iso,location_hour_group,pm25_ugm3,pm10_ugm3,so2_ugm3,co_ugm3,o3_ugm3,no2_ugm3,aqi_orig,aqi_class_4,split
+good_015,TN_Good_2023-02-22-09.30-2-121.jpg,data/raw_600/Good/good_015.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_023,TN_Good_2023-02-22-09.30-2-31.jpg,data/raw_600/Good/good_023.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_025,TN_Good_2023-02-22-09.30-1-11.jpg,data/raw_600/Good/good_025.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_033,TN_Good_2023-02-22-09.30-2-11.jpg,data/raw_600/Good/good_033.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_048,TN_Good_2023-02-22-09.30-2-51.jpg,data/raw_600/Good/good_048.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_059,TN_Good_2023-02-22-09.30-3-276.jpg,data/raw_600/Good/good_059.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_060,TN_Good_2023-02-22-09.30-3-181.jpg,data/raw_600/Good/good_060.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_062,TN_Good_2023-02-22-09.30-1-26.jpg,data/raw_600/Good/good_062.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_073,TN_Good_2023-02-22-09.30-3-76.jpg,data/raw_600/Good/good_073.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_085,TN_Good_2023-02-22-09.30-3-1.jpg,data/raw_600/Good/good_085.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_086,TN_Good_2023-02-22-09.30-3-71.jpg,data/raw_600/Good/good_086.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_107,TN_Good_2023-02-22-09.30-1-161.jpg,data/raw_600/Good/good_107.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_123,TN_Good_2023-02-22-09.30-1-76.jpg,data/raw_600/Good/good_123.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_125,TN_Good_2023-02-22-09.30-1-66.jpg,data/raw_600/Good/good_125.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_135,TN_Good_2023-02-22-09.30-3-266.jpg,data/raw_600/Good/good_135.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_138,TN_Good_2023-02-22-09.30-2-176.jpg,data/raw_600/Good/good_138.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_142,TN_Good_2023-02-22-09.30-2-171.jpg,data/raw_600/Good/good_142.jpg,Tamil Nadu,2023-02-22T09:30,Tamil Nadu_2023-02-22T09,18,28,27,346,8,7,36,Good,test
+good_001,TN_Good_2023-02-23-08.30-1-11.jpg,data/raw_600/Good/good_001.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_011,TN_Good_2023-02-23-08.30-2-216.jpg,data/raw_600/Good/good_011.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_028,TN_Good_2023-02-23-08.30-1-206.jpg,data/raw_600/Good/good_028.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_067,TN_Good_2023-02-23-08.30-1-86.jpg,data/raw_600/Good/good_067.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_079,TN_Good_2023-02-23-08.30-2-16.jpg,data/raw_600/Good/good_079.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_082,TN_Good_2023-02-23-08.30-2-46.jpg,data/raw_600/Good/good_082.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_083,TN_Good_2023-02-23-08.30-1-191.jpg,data/raw_600/Good/good_083.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_094,TN_Good_2023-02-23-08.30-1-111.jpg,data/raw_600/Good/good_094.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_095,TN_Good_2023-02-23-08.30-2-91.jpg,data/raw_600/Good/good_095.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_098,TN_Good_2023-02-23-08.30-2-6.jpg,data/raw_600/Good/good_098.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_111,TN_Good_2023-02-23-08.30-1-31.jpg,data/raw_600/Good/good_111.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_114,TN_Good_2023-02-23-08.30-1-141.jpg,data/raw_600/Good/good_114.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_137,TN_Good_2023-02-23-08.30-2-256.jpg,data/raw_600/Good/good_137.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_150,TN_Good_2023-02-23-08.30-2-31.jpg,data/raw_600/Good/good_150.jpg,Tamil Nadu,2023-02-23T08:30,Tamil Nadu_2023-02-23T08,21,36,15,410,10,13,43,Good,val
+good_002,BENGR_Good_2023-02-27-08.30-1-76.jpg,data/raw_600/Good/good_002.jpg,Bengaluru,2023-02-27T08:30,Bengaluru_2023-02-27T08,24,46,8,216,19,14,47,Good,train
+good_010,BENGR_Good_2023-02-27-08.30-1-416.jpg,data/raw_600/Good/good_010.jpg,Bengaluru,2023-02-27T08:30,Bengaluru_2023-02-27T08,24,46,8,216,19,14,47,Good,train
+good_014,BENGR_Good_2023-02-27-08.30-1-276.jpg,data/raw_600/Good/good_014.jpg,Bengaluru,2023-02-27T08:30,Bengaluru_2023-02-27T08,24,46,8,216,19,14,47,Good,train
+good_019,BENGR_Good_2023-02-27-08.30-1-336.jpg,data/raw_600/Good/good_019.jpg,Bengaluru,2023-02-27T08:30,Bengaluru_2023-02-27T08,24,46,8,216,19,14,47,Good,train
+good_043,BENGR_Good_2023-02-27-08.30-1-326.jpg,data/raw_600/Good/good_043.jpg,Bengaluru,2023-02-27T08:30,Bengaluru_2023-02-27T08,24,46,8,216,19,14,47,Good,train
+good_045,BENGR_Good_2023-02-27-08.30-1-366.jpg,data/raw_600/Good/good_045.jpg,Bengaluru,2023-02-27T08:30,Bengaluru_2023-02-27T08,24,46,8,216,19,14,47,Good,train
+good_056,BENGR_Good_2023-02-27-08.30-1-201.jpg,data/raw_600/Good/good_056.jpg,Bengaluru,2023-02-27T08:30,Bengaluru_2023-02-27T08,24,46,8,216,19,14,47,Good,train
+good_065,BENGR_Good_2023-02-27-08.30-1-111.jpg,data/raw_600/Good/good_065.jpg,Bengaluru,2023-02-27T08:30,Bengaluru_2023-02-27T08,24,46,8,216,19,14,47,Good,train
+good_070,BENGR_Good_2023-02-27-08.30-1-21.jpg,data/raw_600/Good/good_070.jpg,Bengaluru,2023-02-27T08:30,Bengaluru_2023-02-27T08,24,46,8,216,19,14,47,Good,train
+good_071,BENGR_Good_2023-02-27-08.30-1-406.jpg,data/raw_600/Good/good_071.jpg,Bengaluru,2023-02-27T08:30,Bengaluru_2023-02-27T08,24,46,8,216,19,14,47,Good,train
+good_084,BENGR_Good_2023-02-27-08.30-1-131.jpg,data/raw_600/Good/good_084.jpg,Bengaluru,2023-02-27T08:30,Bengaluru_2023-02-27T08,24,46,8,216,19,14,47,Good,train
+good_131,BENGR_Good_2023-02-27-08.30-1-311.jpg,data/raw_600/Good/good_131.jpg,Bengaluru,2023-02-27T08:30,Bengaluru_2023-02-27T08,24,46,8,216,19,14,47,Good,train
+good_133,BENGR_Good_2023-02-27-08.30-1-6.jpg,data/raw_600/Good/good_133.jpg,Bengaluru,2023-02-27T08:30,Bengaluru_2023-02-27T08,24,46,8,216,19,14,47,Good,train
+good_008,BENGR_Good_2023-02-28-08.30-1-331.jpg,data/raw_600/Good/good_008.jpg,Bengaluru,2023-02-28T08:30,Bengaluru_2023-02-28T08,19,37,11,272,18,21,37,Good,train
+good_036,BENGR_Good_2023-02-28-08.30-1-516.jpg,data/raw_600/Good/good_036.jpg,Bengaluru,2023-02-28T08:30,Bengaluru_2023-02-28T08,19,37,11,272,18,21,37,Good,train
+good_040,BENGR_Good_2023-02-28-08.30-1-481.jpg,data/raw_600/Good/good_040.jpg,Bengaluru,2023-02-28T08:30,Bengaluru_2023-02-28T08,19,37,11,272,18,21,37,Good,train
+good_054,BENGR_Good_2023-02-28-08.30-1-196.jpg,data/raw_600/Good/good_054.jpg,Bengaluru,2023-02-28T08:30,Bengaluru_2023-02-28T08,19,37,11,272,18,21,37,Good,train
+good_075,BENGR_Good_2023-02-28-08.30-1-551.jpg,data/raw_600/Good/good_075.jpg,Bengaluru,2023-02-28T08:30,Bengaluru_2023-02-28T08,19,37,11,272,18,21,37,Good,train
+good_087,BENGR_Good_2023-02-28-08.30-1-621.jpg,data/raw_600/Good/good_087.jpg,Bengaluru,2023-02-28T08:30,Bengaluru_2023-02-28T08,19,37,11,272,18,21,37,Good,train
+good_090,BENGR_Good_2023-02-28-08.30-1-556.jpg,data/raw_600/Good/good_090.jpg,Bengaluru,2023-02-28T08:30,Bengaluru_2023-02-28T08,19,37,11,272,18,21,37,Good,train
+good_116,BENGR_Good_2023-02-28-08.30-1-361.jpg,data/raw_600/Good/good_116.jpg,Bengaluru,2023-02-28T08:30,Bengaluru_2023-02-28T08,19,37,11,272,18,21,37,Good,train
+good_128,BENGR_Good_2023-02-28-08.30-1-321.jpg,data/raw_600/Good/good_128.jpg,Bengaluru,2023-02-28T08:30,Bengaluru_2023-02-28T08,19,37,11,272,18,21,37,Good,train
+good_134,BENGR_Good_2023-02-28-08.30-1-46.jpg,data/raw_600/Good/good_134.jpg,Bengaluru,2023-02-28T08:30,Bengaluru_2023-02-28T08,19,37,11,272,18,21,37,Good,train
+good_136,BENGR_Good_2023-02-28-08.30-1-521.jpg,data/raw_600/Good/good_136.jpg,Bengaluru,2023-02-28T08:30,Bengaluru_2023-02-28T08,19,37,11,272,18,21,37,Good,train
+good_149,BENGR_Good_2023-02-28-08.30-1-101.jpg,data/raw_600/Good/good_149.jpg,Bengaluru,2023-02-28T08:30,Bengaluru_2023-02-28T08,19,37,11,272,18,21,37,Good,train
+good_039,MH_Good_2023-03-22-18.00-1-103.jpg,data/raw_600/Good/good_039.jpg,Mumbai,2023-03-22T18:00,Mumbai_2023-03-22T18,21,43,8,4,37,7,47,Good,train
+good_044,MH_Good_2023-03-22-18.00-5.jpg,data/raw_600/Good/good_044.jpg,Mumbai,2023-03-22T18:00,Mumbai_2023-03-22T18,21,43,8,4,37,7,47,Good,train
+good_046,MH_Good_2023-03-22-18.00-1-313.jpg,data/raw_600/Good/good_046.jpg,Mumbai,2023-03-22T18:00,Mumbai_2023-03-22T18,21,43,8,4,37,7,47,Good,train
+good_047,MH_Good_2023-03-22-18.00-1-145.jpg,data/raw_600/Good/good_047.jpg,Mumbai,2023-03-22T18:00,Mumbai_2023-03-22T18,21,43,8,4,37,7,47,Good,train
+good_055,MH_Good_2023-03-22-18.00-2.jpg,data/raw_600/Good/good_055.jpg,Mumbai,2023-03-22T18:00,Mumbai_2023-03-22T18,21,43,8,4,37,7,47,Good,train
+good_061,MH_Good_2023-03-22-18.00-1-343.jpg,data/raw_600/Good/good_061.jpg,Mumbai,2023-03-22T18:00,Mumbai_2023-03-22T18,21,43,8,4,37,7,47,Good,train
+good_074,MH_Good_2023-03-22-18.00-1-379.jpg,data/raw_600/Good/good_074.jpg,Mumbai,2023-03-22T18:00,Mumbai_2023-03-22T18,21,43,8,4,37,7,47,Good,train
+good_076,MH_Good_2023-03-22-18.00-1-439.jpg,data/raw_600/Good/good_076.jpg,Mumbai,2023-03-22T18:00,Mumbai_2023-03-22T18,21,43,8,4,37,7,47,Good,train
+good_077,MH_Good_2023-03-22-18.00-1-271.jpg,data/raw_600/Good/good_077.jpg,Mumbai,2023-03-22T18:00,Mumbai_2023-03-22T18,21,43,8,4,37,7,47,Good,train
+good_092,MH_Good_2023-03-22-18.00-4.jpg,data/raw_600/Good/good_092.jpg,Mumbai,2023-03-22T18:00,Mumbai_2023-03-22T18,21,43,8,4,37,7,47,Good,train
+good_127,MH_Good_2023-03-22-18.00-1-349.jpg,data/raw_600/Good/good_127.jpg,Mumbai,2023-03-22T18:00,Mumbai_2023-03-22T18,21,43,8,4,37,7,47,Good,train
+good_003,BENGR_Good_2023-02-26-08.30-1-11.jpg,data/raw_600/Good/good_003.jpg,Bengaluru,2023-02-26T08:30,Bengaluru_2023-02-26T08,24,47,13,210,17,14,48,Good,train
+good_017,BENGR_Good_2023-02-26-08.30-1-171.jpg,data/raw_600/Good/good_017.jpg,Bengaluru,2023-02-26T08:30,Bengaluru_2023-02-26T08,24,47,13,210,17,14,48,Good,train
+good_018,BENGR_Good_2023-02-26-08.30-1-156.jpg,data/raw_600/Good/good_018.jpg,Bengaluru,2023-02-26T08:30,Bengaluru_2023-02-26T08,24,47,13,210,17,14,48,Good,train
+good_024,BENGR_Good_2023-02-26-08.30-1-121.jpg,data/raw_600/Good/good_024.jpg,Bengaluru,2023-02-26T08:30,Bengaluru_2023-02-26T08,24,47,13,210,17,14,48,Good,train
+good_050,BENGR_Good_2023-02-26-08.30-1-276.jpg,data/raw_600/Good/good_050.jpg,Bengaluru,2023-02-26T08:30,Bengaluru_2023-02-26T08,24,47,13,210,17,14,48,Good,train
+good_066,BENGR_Good_2023-02-26-08.30-1-301.jpg,data/raw_600/Good/good_066.jpg,Bengaluru,2023-02-26T08:30,Bengaluru_2023-02-26T08,24,47,13,210,17,14,48,Good,train
+good_100,BENGR_Good_2023-02-26-08.30-1-396.jpg,data/raw_600/Good/good_100.jpg,Bengaluru,2023-02-26T08:30,Bengaluru_2023-02-26T08,24,47,13,210,17,14,48,Good,train
+good_105,BENGR_Good_2023-02-26-08.30-1-86.jpg,data/raw_600/Good/good_105.jpg,Bengaluru,2023-02-26T08:30,Bengaluru_2023-02-26T08,24,47,13,210,17,14,48,Good,train
+good_132,BENGR_Good_2023-02-26-08.30-1-311.jpg,data/raw_600/Good/good_132.jpg,Bengaluru,2023-02-26T08:30,Bengaluru_2023-02-26T08,24,47,13,210,17,14,48,Good,train
+good_139,BENGR_Good_2023-02-26-08.30-1-61.jpg,data/raw_600/Good/good_139.jpg,Bengaluru,2023-02-26T08:30,Bengaluru_2023-02-26T08,24,47,13,210,17,14,48,Good,train
+good_005,BENGR_Good_2023-03-25-08.30-1-35.jpg,data/raw_600/Good/good_005.jpg,Bengaluru,2023-03-25T08:30,Bengaluru_2023-03-25T08,13,32,10,219,31,20,32,Good,train
+good_034,BENGR_Good_2023-03-25-08.30-1-40.jpg,data/raw_600/Good/good_034.jpg,Bengaluru,2023-03-25T08:30,Bengaluru_2023-03-25T08,13,32,10,219,31,20,32,Good,train
+good_049,BENGR_Good_2023-03-25-08.30-1-15.jpg,data/raw_600/Good/good_049.jpg,Bengaluru,2023-03-25T08:30,Bengaluru_2023-03-25T08,13,32,10,219,31,20,32,Good,train
+good_058,BENGR_Good_2023-03-25-08.30-1-69.jpg,data/raw_600/Good/good_058.jpg,Bengaluru,2023-03-25T08:30,Bengaluru_2023-03-25T08,13,32,10,219,31,20,32,Good,train
+good_069,BENGR_Good_2023-03-25-08.30-1-61.jpg,data/raw_600/Good/good_069.jpg,Bengaluru,2023-03-25T08:30,Bengaluru_2023-03-25T08,13,32,10,219,31,20,32,Good,train
+good_080,BENGR_Good_2023-03-25-08.30-1-2.jpg,data/raw_600/Good/good_080.jpg,Bengaluru,2023-03-25T08:30,Bengaluru_2023-03-25T08,13,32,10,219,31,20,32,Good,train
+good_093,BENGR_Good_2023-03-25-08.30-1-25.jpg,data/raw_600/Good/good_093.jpg,Bengaluru,2023-03-25T08:30,Bengaluru_2023-03-25T08,13,32,10,219,31,20,32,Good,train
+good_104,BENGR_Good_2023-03-25-08.30-1-21.jpg,data/raw_600/Good/good_104.jpg,Bengaluru,2023-03-25T08:30,Bengaluru_2023-03-25T08,13,32,10,219,31,20,32,Good,train
+good_117,BENGR_Good_2023-03-25-08.30-1-16.jpg,data/raw_600/Good/good_117.jpg,Bengaluru,2023-03-25T08:30,Bengaluru_2023-03-25T08,13,32,10,219,31,20,32,Good,train
+good_121,BENGR_Good_2023-03-25-08.30-1-12.jpg,data/raw_600/Good/good_121.jpg,Bengaluru,2023-03-25T08:30,Bengaluru_2023-03-25T08,13,32,10,219,31,20,32,Good,train
+good_013,TN_Good_2023-02-21-08.30-3-141.jpg,data/raw_600/Good/good_013.jpg,Tamil Nadu,2023-02-21T08:30,Tamil Nadu_2023-02-21T08,29,21,30,301,5,7,29,Good,train
+good_022,TN_Good_2023-02-21-08.30-1-126.jpg,data/raw_600/Good/good_022.jpg,Tamil Nadu,2023-02-21T08:30,Tamil Nadu_2023-02-21T08,29,21,30,301,5,7,29,Good,train
+good_053,TN_Good_2023-02-21-08.30-2-61.jpg,data/raw_600/Good/good_053.jpg,Tamil Nadu,2023-02-21T08:30,Tamil Nadu_2023-02-21T08,29,21,30,301,5,7,29,Good,train
+good_057,TN_Good_2023-02-21-08.30-3-26.jpg,data/raw_600/Good/good_057.jpg,Tamil Nadu,2023-02-21T08:30,Tamil Nadu_2023-02-21T08,29,21,30,301,5,7,29,Good,train
+good_088,TN_Good_2023-02-21-08.30-2-41.jpg,data/raw_600/Good/good_088.jpg,Tamil Nadu,2023-02-21T08:30,Tamil Nadu_2023-02-21T08,29,21,30,301,5,7,29,Good,train
+good_096,TN_Good_2023-02-21-08.30-3-71.jpg,data/raw_600/Good/good_096.jpg,Tamil Nadu,2023-02-21T08:30,Tamil Nadu_2023-02-21T08,29,21,30,301,5,7,29,Good,train
+good_120,TN_Good_2023-02-21-08.30-2-86.jpg,data/raw_600/Good/good_120.jpg,Tamil Nadu,2023-02-21T08:30,Tamil Nadu_2023-02-21T08,29,21,30,301,5,7,29,Good,train
+good_129,TN_Good_2023-02-21-08.30-1-21.jpg,data/raw_600/Good/good_129.jpg,Tamil Nadu,2023-02-21T08:30,Tamil Nadu_2023-02-21T08,29,21,30,301,5,7,29,Good,train
+good_144,TN_Good_2023-02-21-08.30-2-196.jpg,data/raw_600/Good/good_144.jpg,Tamil Nadu,2023-02-21T08:30,Tamil Nadu_2023-02-21T08,29,21,30,301,5,7,29,Good,train
+good_146,TN_Good_2023-02-21-08.30-3-41.jpg,data/raw_600/Good/good_146.jpg,Tamil Nadu,2023-02-21T08:30,Tamil Nadu_2023-02-21T08,29,21,30,301,5,7,29,Good,train
+good_020,BENGR_Good_2023-03-17-08.30-1-64.jpg,data/raw_600/Good/good_020.jpg,Bengaluru,2023-03-17T08:30,Bengaluru_2023-03-17T08,4,7,10,288,37,10,15,Good,val
+good_026,BENGR_Good_2023-03-17-08.30-1-344.jpg,data/raw_600/Good/good_026.jpg,Bengaluru,2023-03-17T08:30,Bengaluru_2023-03-17T08,4,7,10,288,37,10,15,Good,val
+good_031,BENGR_Good_2023-03-17-08.30-1-85.jpg,data/raw_600/Good/good_031.jpg,Bengaluru,2023-03-17T08:30,Bengaluru_2023-03-17T08,4,7,10,288,37,10,15,Good,val
+good_041,BENGR_Good_2023-03-17-08.30-1-554.jpg,data/raw_600/Good/good_041.jpg,Bengaluru,2023-03-17T08:30,Bengaluru_2023-03-17T08,4,7,10,288,37,10,15,Good,val
+good_063,BENGR_Good_2023-03-17-08.30-1-253.jpg,data/raw_600/Good/good_063.jpg,Bengaluru,2023-03-17T08:30,Bengaluru_2023-03-17T08,4,7,10,288,37,10,15,Good,val
+good_078,BENGR_Good_2023-03-17-08.30-1-484.jpg,data/raw_600/Good/good_078.jpg,Bengaluru,2023-03-17T08:30,Bengaluru_2023-03-17T08,4,7,10,288,37,10,15,Good,val
+good_097,BENGR_Good_2023-03-17-08.30-1-78.jpg,data/raw_600/Good/good_097.jpg,Bengaluru,2023-03-17T08:30,Bengaluru_2023-03-17T08,4,7,10,288,37,10,15,Good,val
+good_106,BENGR_Good_2023-03-17-08.30-1-50.jpg,data/raw_600/Good/good_106.jpg,Bengaluru,2023-03-17T08:30,Bengaluru_2023-03-17T08,4,7,10,288,37,10,15,Good,val
+good_110,BENGR_Good_2023-03-17-08.30-1-519.jpg,data/raw_600/Good/good_110.jpg,Bengaluru,2023-03-17T08:30,Bengaluru_2023-03-17T08,4,7,10,288,37,10,15,Good,val
+good_016,MH_Good_2023-03-23-17.00-11.jpg,data/raw_600/Good/good_016.jpg,Mumbai,2023-03-23T17:00,Mumbai_2023-03-23T17,14,41,5,6,35,7,47,Good,train
+good_030,MH_Good_2023-03-23-17.00-1-85.jpg,data/raw_600/Good/good_030.jpg,Mumbai,2023-03-23T17:00,Mumbai_2023-03-23T17,14,41,5,6,35,7,47,Good,train
+good_038,MH_Good_2023-03-23-17.00-12.jpg,data/raw_600/Good/good_038.jpg,Mumbai,2023-03-23T17:00,Mumbai_2023-03-23T17,14,41,5,6,35,7,47,Good,train
+good_103,MH_Good_2023-03-23-17.00-1-358.jpg,data/raw_600/Good/good_103.jpg,Mumbai,2023-03-23T17:00,Mumbai_2023-03-23T17,14,41,5,6,35,7,47,Good,train
+good_113,MH_Good_2023-03-23-17.00-1-288.jpg,data/raw_600/Good/good_113.jpg,Mumbai,2023-03-23T17:00,Mumbai_2023-03-23T17,14,41,5,6,35,7,47,Good,train
+good_126,MH_Good_2023-03-23-17.00-1-330.jpg,data/raw_600/Good/good_126.jpg,Mumbai,2023-03-23T17:00,Mumbai_2023-03-23T17,14,41,5,6,35,7,47,Good,train
+good_140,MH_Good_2023-03-23-17.00-1-148.jpg,data/raw_600/Good/good_140.jpg,Mumbai,2023-03-23T17:00,Mumbai_2023-03-23T17,14,41,5,6,35,7,47,Good,train
+good_141,MH_Good_2023-03-23-17.00-1-1.jpg,data/raw_600/Good/good_141.jpg,Mumbai,2023-03-23T17:00,Mumbai_2023-03-23T17,14,41,5,6,35,7,47,Good,train
+good_027,TN_Good_2023-02-27-16.30-2-11.jpg,data/raw_600/Good/good_027.jpg,Tamil Nadu,2023-02-27T16:30,Tamil Nadu_2023-02-27T16,22,40,16,268,36,7,43,Good,train
+good_029,TN_Good_2023-02-27-16.30-1-201.jpg,data/raw_600/Good/good_029.jpg,Tamil Nadu,2023-02-27T16:30,Tamil Nadu_2023-02-27T16,22,40,16,268,36,7,43,Good,train
+good_037,TN_Good_2023-02-27-16.30-1-166.jpg,data/raw_600/Good/good_037.jpg,Tamil Nadu,2023-02-27T16:30,Tamil Nadu_2023-02-27T16,22,40,16,268,36,7,43,Good,train
+good_064,TN_Good_2023-02-27-16.30-1-226.jpg,data/raw_600/Good/good_064.jpg,Tamil Nadu,2023-02-27T16:30,Tamil Nadu_2023-02-27T16,22,40,16,268,36,7,43,Good,train
+good_081,TN_Good_2023-02-27-16.30-1-206.jpg,data/raw_600/Good/good_081.jpg,Tamil Nadu,2023-02-27T16:30,Tamil Nadu_2023-02-27T16,22,40,16,268,36,7,43,Good,train
+good_108,TN_Good_2023-02-27-16.30-2-31.jpg,data/raw_600/Good/good_108.jpg,Tamil Nadu,2023-02-27T16:30,Tamil Nadu_2023-02-27T16,22,40,16,268,36,7,43,Good,train
+good_148,TN_Good_2023-02-27-16.30-2-6.jpg,data/raw_600/Good/good_148.jpg,Tamil Nadu,2023-02-27T16:30,Tamil Nadu_2023-02-27T16,22,40,16,268,36,7,43,Good,train
+good_006,BENGR_Good_2023-03-21-08.30-1-400.jpg,data/raw_600/Good/good_006.jpg,Bengaluru,2023-03-21T08:30,Bengaluru_2023-03-21T08,22,47,3,271,17,17,47,Good,test
+good_007,BENGR_Good_2023-03-21-08.30-1-120.jpg,data/raw_600/Good/good_007.jpg,Bengaluru,2023-03-21T08:30,Bengaluru_2023-03-21T08,22,47,3,271,17,17,47,Good,test
+good_021,BENGR_Good_2023-03-21-08.30-1-239.jpg,data/raw_600/Good/good_021.jpg,Bengaluru,2023-03-21T08:30,Bengaluru_2023-03-21T08,22,47,3,271,17,17,47,Good,test
+good_068,BENGR_Good_2023-03-21-08.30-1-176.jpg,data/raw_600/Good/good_068.jpg,Bengaluru,2023-03-21T08:30,Bengaluru_2023-03-21T08,22,47,3,271,17,17,47,Good,test
+good_101,BENGR_Good_2023-03-21-08.30-1-197.jpg,data/raw_600/Good/good_101.jpg,Bengaluru,2023-03-21T08:30,Bengaluru_2023-03-21T08,22,47,3,271,17,17,47,Good,test
+good_118,BENGR_Good_2023-03-21-08.30-1-428.jpg,data/raw_600/Good/good_118.jpg,Bengaluru,2023-03-21T08:30,Bengaluru_2023-03-21T08,22,47,3,271,17,17,47,Good,test
+good_145,BENGR_Good_2023-03-21-08.30-1-484.jpg,data/raw_600/Good/good_145.jpg,Bengaluru,2023-03-21T08:30,Bengaluru_2023-03-21T08,22,47,3,271,17,17,47,Good,test
+good_052,TN_Good_2023-02-20-16.30-1-151.jpg,data/raw_600/Good/good_052.jpg,Tamil Nadu,2023-02-20T16:30,Tamil Nadu_2023-02-20T16,22,40,33,226,33,6,43,Good,train
+good_072,TN_Good_2023-02-20-16.30-1-1.jpg,data/raw_600/Good/good_072.jpg,Tamil Nadu,2023-02-20T16:30,Tamil Nadu_2023-02-20T16,22,40,33,226,33,6,43,Good,train
+good_091,TN_Good_2023-02-20-16.30-1-176.jpg,data/raw_600/Good/good_091.jpg,Tamil Nadu,2023-02-20T16:30,Tamil Nadu_2023-02-20T16,22,40,33,226,33,6,43,Good,train
+good_112,TN_Good_2023-02-20-16.30-2-86.jpg,data/raw_600/Good/good_112.jpg,Tamil Nadu,2023-02-20T16:30,Tamil Nadu_2023-02-20T16,22,40,33,226,33,6,43,Good,train
+good_115,TN_Good_2023-02-20-16.30-1-146.jpg,data/raw_600/Good/good_115.jpg,Tamil Nadu,2023-02-20T16:30,Tamil Nadu_2023-02-20T16,22,40,33,226,33,6,43,Good,train
+good_130,TN_Good_2023-02-20-16.30-2-31.jpg,data/raw_600/Good/good_130.jpg,Tamil Nadu,2023-02-20T16:30,Tamil Nadu_2023-02-20T16,22,40,33,226,33,6,43,Good,train
+good_143,TN_Good_2023-02-20-16.30-1-231.jpg,data/raw_600/Good/good_143.jpg,Tamil Nadu,2023-02-20T16:30,Tamil Nadu_2023-02-20T16,22,40,33,226,33,6,43,Good,train
+good_004,TN_Good_2023-03-21-08.30-2-201.jpg,data/raw_600/Good/good_004.jpg,Tamil Nadu,2023-03-21T08:30,Tamil Nadu_2023-03-21T08,13,27,35,300,24,8,27,Good,train
+good_009,TN_Good_2023-03-21-08.30-2-129.jpg,data/raw_600/Good/good_009.jpg,Tamil Nadu,2023-03-21T08:30,Tamil Nadu_2023-03-21T08,13,27,35,300,24,8,27,Good,train
+good_012,TN_Good_2023-03-21-08.30-2-185.jpg,data/raw_600/Good/good_012.jpg,Tamil Nadu,2023-03-21T08:30,Tamil Nadu_2023-03-21T08,13,27,35,300,24,8,27,Good,train
+good_051,TN_Good_2023-03-21-08.30-1-50.jpg,data/raw_600/Good/good_051.jpg,Tamil Nadu,2023-03-21T08:30,Tamil Nadu_2023-03-21T08,13,27,35,300,24,8,27,Good,train
+good_089,TN_Good_2023-03-21-08.30-1-43.jpg,data/raw_600/Good/good_089.jpg,Tamil Nadu,2023-03-21T08:30,Tamil Nadu_2023-03-21T08,13,27,35,300,24,8,27,Good,train
+good_119,TN_Good_2023-03-21-08.30-2-25.jpg,data/raw_600/Good/good_119.jpg,Tamil Nadu,2023-03-21T08:30,Tamil Nadu_2023-03-21T08,13,27,35,300,24,8,27,Good,train
+good_122,TN_Good_2023-03-21-08.30-2-281.jpg,data/raw_600/Good/good_122.jpg,Tamil Nadu,2023-03-21T08:30,Tamil Nadu_2023-03-21T08,13,27,35,300,24,8,27,Good,train
+good_042,MH_Good_2023-03-22-11.00-4.jpg,data/raw_600/Good/good_042.jpg,Mumbai,2023-03-22T11:00,Mumbai_2023-03-22T11,32,59,7,9,46,17,49,Good,train
+good_099,MH_Good_2023-03-22-11.00-1-365.jpg,data/raw_600/Good/good_099.jpg,Mumbai,2023-03-22T11:00,Mumbai_2023-03-22T11,32,59,7,9,46,17,49,Good,train
+good_102,MH_Good_2023-03-22-11.00-1-253.jpg,data/raw_600/Good/good_102.jpg,Mumbai,2023-03-22T11:00,Mumbai_2023-03-22T11,32,59,7,9,46,17,49,Good,train
+good_109,MH_Good_2023-03-22-11.00-1-239.jpg,data/raw_600/Good/good_109.jpg,Mumbai,2023-03-22T11:00,Mumbai_2023-03-22T11,32,59,7,9,46,17,49,Good,train
+good_035,BENGR_Good_2023-02-19-08.30-1-21.jpg,data/raw_600/Good/good_035.jpg,Bengaluru,2023-02-19T08:30,Bengaluru_2023-02-19T08,20,36,3,165,9,8,41,Good,train
+good_147,BENGR_Good_2023-02-19-08.30-1-30.jpg,data/raw_600/Good/good_147.jpg,Bengaluru,2023-02-19T08:30,Bengaluru_2023-02-19T08,20,36,3,165,9,8,41,Good,train
+good_032,TN_Good_2023-02-20-08.30-1-50.jpg,data/raw_600/Good/good_032.jpg,Tamil Nadu,2023-02-20T08:30,Tamil Nadu_2023-02-20T08,37,28,22,1,22,5,37,Good,train
+good_124,TN_Good_2023-02-20-08.30-1-12.jpg,data/raw_600/Good/good_124.jpg,Tamil Nadu,2023-02-20T08:30,Tamil Nadu_2023-02-20T08,37,28,22,1,22,5,37,Good,train
+moderate_001,BIR_MOD_2023-02-13-09.30-3-17.jpg,data/raw_600/Moderate/moderate_001.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_015,BIR_MOD_2023-02-13-09.30-2-24.jpg,data/raw_600/Moderate/moderate_015.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_018,BIR_MOD_2023-02-13-09.30-2-37.jpg,data/raw_600/Moderate/moderate_018.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_029,BIR_MOD_2023-02-13-09.30-3-21.jpg,data/raw_600/Moderate/moderate_029.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_030,BIR_MOD_2023-02-13-09.30-2-8.jpg,data/raw_600/Moderate/moderate_030.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_032,BIR_MOD_2023-02-13-09.30-4-6.jpg,data/raw_600/Moderate/moderate_032.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_034,BIR_MOD_2023-02-13-09.30-1-44.jpg,data/raw_600/Moderate/moderate_034.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_042,BIR_MOD_2023-02-13-09.30-3-73.jpg,data/raw_600/Moderate/moderate_042.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_046,BIR_MOD_2023-02-13-09.30-1-4.jpg,data/raw_600/Moderate/moderate_046.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_049,BIR_MOD_2023-02-13-09.30-2.jpg,data/raw_600/Moderate/moderate_049.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_054,BIR_MOD_2023-02-13-09.30-1-2.jpg,data/raw_600/Moderate/moderate_054.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_055,BIR_MOD_2023-02-13-09.30-3-40.jpg,data/raw_600/Moderate/moderate_055.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_058,BIR_MOD_2023-02-13-09.30-2-74.jpg,data/raw_600/Moderate/moderate_058.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_059,BIR_MOD_2023-02-13-09.30-6.jpg,data/raw_600/Moderate/moderate_059.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_073,BIR_MOD_2023-02-13-09.30-2-55.jpg,data/raw_600/Moderate/moderate_073.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_081,BIR_MOD_2023-02-13-09.30-4-4.jpg,data/raw_600/Moderate/moderate_081.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_082,BIR_MOD_2023-02-13-09.30-3-49.jpg,data/raw_600/Moderate/moderate_082.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_084,BIR_MOD_2023-02-13-09.30-4-40.jpg,data/raw_600/Moderate/moderate_084.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_095,BIR_MOD_2023-02-13-09.30-2-49.jpg,data/raw_600/Moderate/moderate_095.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_099,BIR_MOD_2023-02-13-09.30-1-39.jpg,data/raw_600/Moderate/moderate_099.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_103,BIR_MOD_2023-02-13-09.30-3-9.jpg,data/raw_600/Moderate/moderate_103.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_104,BIR_MOD_2023-02-13-09.30-4-18.jpg,data/raw_600/Moderate/moderate_104.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_105,BIR_MOD_2023-02-13-09.30-1-15.jpg,data/raw_600/Moderate/moderate_105.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_130,BIR_MOD_2023-02-13-09.30-3-16.jpg,data/raw_600/Moderate/moderate_130.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_139,BIR_MOD_2023-02-13-09.30-3-42.jpg,data/raw_600/Moderate/moderate_139.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_143,BIR_MOD_2023-02-13-09.30-3-24.jpg,data/raw_600/Moderate/moderate_143.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_150,BIR_MOD_2023-02-13-09.30-1-30.jpg,data/raw_600/Moderate/moderate_150.jpg,"Biratnagar, Nepal",2023-02-13T09:30,"Biratnagar, Nepal_2023-02-13T09",30.27,44.12,4.1,0.3,42.15,2.57,91,Moderate,test
+moderate_006,BENGR_Mod_2023-02-23-08.30-1-586.jpg,data/raw_600/Moderate/moderate_006.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_019,BENGR_Mod_2023-02-23-08.30-1-536.jpg,data/raw_600/Moderate/moderate_019.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_036,BENGR_Mod_2023-02-23-08.30-1-591.jpg,data/raw_600/Moderate/moderate_036.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_043,BENGR_Mod_2023-02-23-08.30-1-281.jpg,data/raw_600/Moderate/moderate_043.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_044,BENGR_Mod_2023-02-23-08.30-1-346.jpg,data/raw_600/Moderate/moderate_044.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_047,BENGR_Mod_2023-02-23-08.30-1-191.jpg,data/raw_600/Moderate/moderate_047.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_078,BENGR_Mod_2023-02-23-08.30-1-146.jpg,data/raw_600/Moderate/moderate_078.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_087,BENGR_Mod_2023-02-23-08.30-1-21.jpg,data/raw_600/Moderate/moderate_087.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_090,BENGR_Mod_2023-02-23-08.30-1-1.jpg,data/raw_600/Moderate/moderate_090.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_092,BENGR_Mod_2023-02-23-08.30-1-176.jpg,data/raw_600/Moderate/moderate_092.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_109,BENGR_Mod_2023-02-23-08.30-1-426.jpg,data/raw_600/Moderate/moderate_109.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_110,BENGR_Mod_2023-02-23-08.30-1-451.jpg,data/raw_600/Moderate/moderate_110.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_122,BENGR_Mod_2023-02-23-08.30-1-461.jpg,data/raw_600/Moderate/moderate_122.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_123,BENGR_Mod_2023-02-23-08.30-1-111.jpg,data/raw_600/Moderate/moderate_123.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_127,BENGR_Mod_2023-02-23-08.30-1-561.jpg,data/raw_600/Moderate/moderate_127.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_137,BENGR_Mod_2023-02-23-08.30-1-251.jpg,data/raw_600/Moderate/moderate_137.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_140,BENGR_Mod_2023-02-23-08.30-1-46.jpg,data/raw_600/Moderate/moderate_140.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_145,BENGR_Mod_2023-02-23-08.30-1-416.jpg,data/raw_600/Moderate/moderate_145.jpg,Bengaluru,2023-02-23T08:30,Bengaluru_2023-02-23T08,43,78,10,258,26,17,97,Moderate,val
+moderate_017,BENGR_Mod_2023-02-25-08.30-1-256.jpg,data/raw_600/Moderate/moderate_017.jpg,Bengaluru,2023-02-25T08:30,Bengaluru_2023-02-25T08,29,64,7,189,23,16,73,Moderate,train
+moderate_024,BENGR_Mod_2023-02-25-08.30-1-446.jpg,data/raw_600/Moderate/moderate_024.jpg,Bengaluru,2023-02-25T08:30,Bengaluru_2023-02-25T08,29,64,7,189,23,16,73,Moderate,train
+moderate_028,BENGR_Mod_2023-02-25-08.30-1-1.jpg,data/raw_600/Moderate/moderate_028.jpg,Bengaluru,2023-02-25T08:30,Bengaluru_2023-02-25T08,29,64,7,189,23,16,73,Moderate,train
+moderate_056,BENGR_Mod_2023-02-25-08.30-1-131.jpg,data/raw_600/Moderate/moderate_056.jpg,Bengaluru,2023-02-25T08:30,Bengaluru_2023-02-25T08,29,64,7,189,23,16,73,Moderate,train
+moderate_061,BENGR_Mod_2023-02-25-08.30-1-561.jpg,data/raw_600/Moderate/moderate_061.jpg,Bengaluru,2023-02-25T08:30,Bengaluru_2023-02-25T08,29,64,7,189,23,16,73,Moderate,train
+moderate_065,BENGR_Mod_2023-02-25-08.30-1-461.jpg,data/raw_600/Moderate/moderate_065.jpg,Bengaluru,2023-02-25T08:30,Bengaluru_2023-02-25T08,29,64,7,189,23,16,73,Moderate,train
+moderate_077,BENGR_Mod_2023-02-25-08.30-1-71.jpg,data/raw_600/Moderate/moderate_077.jpg,Bengaluru,2023-02-25T08:30,Bengaluru_2023-02-25T08,29,64,7,189,23,16,73,Moderate,train
+moderate_085,BENGR_Mod_2023-02-25-08.30-1-641.jpg,data/raw_600/Moderate/moderate_085.jpg,Bengaluru,2023-02-25T08:30,Bengaluru_2023-02-25T08,29,64,7,189,23,16,73,Moderate,train
+moderate_100,BENGR_Mod_2023-02-25-08.30-1-586.jpg,data/raw_600/Moderate/moderate_100.jpg,Bengaluru,2023-02-25T08:30,Bengaluru_2023-02-25T08,29,64,7,189,23,16,73,Moderate,train
+moderate_108,BENGR_Mod_2023-02-25-08.30-1-361.jpg,data/raw_600/Moderate/moderate_108.jpg,Bengaluru,2023-02-25T08:30,Bengaluru_2023-02-25T08,29,64,7,189,23,16,73,Moderate,train
+moderate_129,BENGR_Mod_2023-02-25-08.30-1-376.jpg,data/raw_600/Moderate/moderate_129.jpg,Bengaluru,2023-02-25T08:30,Bengaluru_2023-02-25T08,29,64,7,189,23,16,73,Moderate,train
+moderate_134,BENGR_Mod_2023-02-25-08.30-1-301.jpg,data/raw_600/Moderate/moderate_134.jpg,Bengaluru,2023-02-25T08:30,Bengaluru_2023-02-25T08,29,64,7,189,23,16,73,Moderate,train
+moderate_148,BENGR_Mod_2023-02-25-08.30-1-141.jpg,data/raw_600/Moderate/moderate_148.jpg,Bengaluru,2023-02-25T08:30,Bengaluru_2023-02-25T08,29,64,7,189,23,16,73,Moderate,train
+moderate_003,BENGR_Mod_2023-03-01-08.30-1-51.jpg,data/raw_600/Moderate/moderate_003.jpg,Bengaluru,2023-03-01T08:30,Bengaluru_2023-03-01T08,35,61,4,244,22,16,70,Moderate,train
+moderate_014,BENGR_Mod_2023-03-01-08.30-1-426.jpg,data/raw_600/Moderate/moderate_014.jpg,Bengaluru,2023-03-01T08:30,Bengaluru_2023-03-01T08,35,61,4,244,22,16,70,Moderate,train
+moderate_039,BENGR_Mod_2023-03-01-08.30-1-206.jpg,data/raw_600/Moderate/moderate_039.jpg,Bengaluru,2023-03-01T08:30,Bengaluru_2023-03-01T08,35,61,4,244,22,16,70,Moderate,train
+moderate_041,BENGR_Mod_2023-03-01-08.30-1-216.jpg,data/raw_600/Moderate/moderate_041.jpg,Bengaluru,2023-03-01T08:30,Bengaluru_2023-03-01T08,35,61,4,244,22,16,70,Moderate,train
+moderate_057,BENGR_Mod_2023-03-01-08.30-1-441.jpg,data/raw_600/Moderate/moderate_057.jpg,Bengaluru,2023-03-01T08:30,Bengaluru_2023-03-01T08,35,61,4,244,22,16,70,Moderate,train
+moderate_076,BENGR_Mod_2023-03-01-08.30-1-281.jpg,data/raw_600/Moderate/moderate_076.jpg,Bengaluru,2023-03-01T08:30,Bengaluru_2023-03-01T08,35,61,4,244,22,16,70,Moderate,train
+moderate_083,BENGR_Mod_2023-03-01-08.30-1-116.jpg,data/raw_600/Moderate/moderate_083.jpg,Bengaluru,2023-03-01T08:30,Bengaluru_2023-03-01T08,35,61,4,244,22,16,70,Moderate,train
+moderate_091,BENGR_Mod_2023-03-01-08.30-1-106.jpg,data/raw_600/Moderate/moderate_091.jpg,Bengaluru,2023-03-01T08:30,Bengaluru_2023-03-01T08,35,61,4,244,22,16,70,Moderate,train
+moderate_096,BENGR_Mod_2023-03-01-08.30-1-191.jpg,data/raw_600/Moderate/moderate_096.jpg,Bengaluru,2023-03-01T08:30,Bengaluru_2023-03-01T08,35,61,4,244,22,16,70,Moderate,train
+moderate_106,BENGR_Mod_2023-03-01-08.30-1-236.jpg,data/raw_600/Moderate/moderate_106.jpg,Bengaluru,2023-03-01T08:30,Bengaluru_2023-03-01T08,35,61,4,244,22,16,70,Moderate,train
+moderate_128,BENGR_Mod_2023-03-01-08.30-1-291.jpg,data/raw_600/Moderate/moderate_128.jpg,Bengaluru,2023-03-01T08:30,Bengaluru_2023-03-01T08,35,61,4,244,22,16,70,Moderate,train
+moderate_136,BENGR_Mod_2023-03-01-08.30-1-301.jpg,data/raw_600/Moderate/moderate_136.jpg,Bengaluru,2023-03-01T08:30,Bengaluru_2023-03-01T08,35,61,4,244,22,16,70,Moderate,train
+moderate_147,BENGR_Mod_2023-03-01-08.30-1-176.jpg,data/raw_600/Moderate/moderate_147.jpg,Bengaluru,2023-03-01T08:30,Bengaluru_2023-03-01T08,35,61,4,244,22,16,70,Moderate,train
+moderate_004,Dimapur_MOD_2023-02-10-08.30-2-31.jpg,data/raw_600/Moderate/moderate_004.jpg,"Dimapur, Nagaland",2023-02-10T08:30,"Dimapur, Nagaland_2023-02-10T08",31,52,4,6,10,2,63,Moderate,train
+moderate_020,Dimapur_MOD_2023-02-10-08.30-1-40.jpg,data/raw_600/Moderate/moderate_020.jpg,"Dimapur, Nagaland",2023-02-10T08:30,"Dimapur, Nagaland_2023-02-10T08",31,52,4,6,10,2,63,Moderate,train
+moderate_022,Dimapur_MOD_2023-02-10-08.30-2-28.jpg,data/raw_600/Moderate/moderate_022.jpg,"Dimapur, Nagaland",2023-02-10T08:30,"Dimapur, Nagaland_2023-02-10T08",31,52,4,6,10,2,63,Moderate,train
+moderate_023,Dimapur_MOD_2023-02-10-08.30-1-10.jpg,data/raw_600/Moderate/moderate_023.jpg,"Dimapur, Nagaland",2023-02-10T08:30,"Dimapur, Nagaland_2023-02-10T08",31,52,4,6,10,2,63,Moderate,train
+moderate_053,Dimapur_MOD_2023-02-10-08.30-2-67.jpg,data/raw_600/Moderate/moderate_053.jpg,"Dimapur, Nagaland",2023-02-10T08:30,"Dimapur, Nagaland_2023-02-10T08",31,52,4,6,10,2,63,Moderate,train
+moderate_070,Dimapur_MOD_2023-02-10-08.30-2-48.jpg,data/raw_600/Moderate/moderate_070.jpg,"Dimapur, Nagaland",2023-02-10T08:30,"Dimapur, Nagaland_2023-02-10T08",31,52,4,6,10,2,63,Moderate,train
+moderate_089,Dimapur_MOD_2023-02-10-08.30-2-13.jpg,data/raw_600/Moderate/moderate_089.jpg,"Dimapur, Nagaland",2023-02-10T08:30,"Dimapur, Nagaland_2023-02-10T08",31,52,4,6,10,2,63,Moderate,train
+moderate_111,Dimapur_MOD_2023-02-10-08.30-2-65.jpg,data/raw_600/Moderate/moderate_111.jpg,"Dimapur, Nagaland",2023-02-10T08:30,"Dimapur, Nagaland_2023-02-10T08",31,52,4,6,10,2,63,Moderate,train
+moderate_120,Dimapur_MOD_2023-02-10-08.30-2-55.jpg,data/raw_600/Moderate/moderate_120.jpg,"Dimapur, Nagaland",2023-02-10T08:30,"Dimapur, Nagaland_2023-02-10T08",31,52,4,6,10,2,63,Moderate,train
+moderate_121,Dimapur_MOD_2023-02-10-08.30-2-41.jpg,data/raw_600/Moderate/moderate_121.jpg,"Dimapur, Nagaland",2023-02-10T08:30,"Dimapur, Nagaland_2023-02-10T08",31,52,4,6,10,2,63,Moderate,train
+moderate_142,Dimapur_MOD_2023-02-10-08.30-2-52.jpg,data/raw_600/Moderate/moderate_142.jpg,"Dimapur, Nagaland",2023-02-10T08:30,"Dimapur, Nagaland_2023-02-10T08",31,52,4,6,10,2,63,Moderate,train
+moderate_011,BENGR_Mod_2023-02-21-08.30-1-121.jpg,data/raw_600/Moderate/moderate_011.jpg,Bengaluru,2023-02-21T08:30,Bengaluru_2023-02-21T08,27,53,19,265,27,16,56,Moderate,train
+moderate_031,BENGR_Mod_2023-02-21-08.30-1-101.jpg,data/raw_600/Moderate/moderate_031.jpg,Bengaluru,2023-02-21T08:30,Bengaluru_2023-02-21T08,27,53,19,265,27,16,56,Moderate,train
+moderate_035,BENGR_Mod_2023-02-21-08.30-1-271.jpg,data/raw_600/Moderate/moderate_035.jpg,Bengaluru,2023-02-21T08:30,Bengaluru_2023-02-21T08,27,53,19,265,27,16,56,Moderate,train
+moderate_040,BENGR_Mod_2023-02-21-08.30-1-91.jpg,data/raw_600/Moderate/moderate_040.jpg,Bengaluru,2023-02-21T08:30,Bengaluru_2023-02-21T08,27,53,19,265,27,16,56,Moderate,train
+moderate_080,BENGR_Mod_2023-02-21-08.30-1-291.jpg,data/raw_600/Moderate/moderate_080.jpg,Bengaluru,2023-02-21T08:30,Bengaluru_2023-02-21T08,27,53,19,265,27,16,56,Moderate,train
+moderate_086,BENGR_Mod_2023-02-21-08.30-1-16.jpg,data/raw_600/Moderate/moderate_086.jpg,Bengaluru,2023-02-21T08:30,Bengaluru_2023-02-21T08,27,53,19,265,27,16,56,Moderate,train
+moderate_093,BENGR_Mod_2023-02-21-08.30-1-386.jpg,data/raw_600/Moderate/moderate_093.jpg,Bengaluru,2023-02-21T08:30,Bengaluru_2023-02-21T08,27,53,19,265,27,16,56,Moderate,train
+moderate_118,BENGR_Mod_2023-02-21-08.30-1-596.jpg,data/raw_600/Moderate/moderate_118.jpg,Bengaluru,2023-02-21T08:30,Bengaluru_2023-02-21T08,27,53,19,265,27,16,56,Moderate,train
+moderate_141,BENGR_Mod_2023-02-21-08.30-1-561.jpg,data/raw_600/Moderate/moderate_141.jpg,Bengaluru,2023-02-21T08:30,Bengaluru_2023-02-21T08,27,53,19,265,27,16,56,Moderate,train
+moderate_144,BENGR_Mod_2023-02-21-08.30-1-231.jpg,data/raw_600/Moderate/moderate_144.jpg,Bengaluru,2023-02-21T08:30,Bengaluru_2023-02-21T08,27,53,19,265,27,16,56,Moderate,train
+moderate_008,BENGR_Mod_2023-03-09-08.30-1-76.jpg,data/raw_600/Moderate/moderate_008.jpg,Bengaluru,2023-03-09T08:30,Bengaluru_2023-03-09T08,26,45,11,248,16,14,51,Moderate,train
+moderate_060,BENGR_Mod_2023-03-09-08.30-1-416.jpg,data/raw_600/Moderate/moderate_060.jpg,Bengaluru,2023-03-09T08:30,Bengaluru_2023-03-09T08,26,45,11,248,16,14,51,Moderate,train
+moderate_068,BENGR_Mod_2023-03-09-08.30-1-196.jpg,data/raw_600/Moderate/moderate_068.jpg,Bengaluru,2023-03-09T08:30,Bengaluru_2023-03-09T08,26,45,11,248,16,14,51,Moderate,train
+moderate_107,BENGR_Mod_2023-03-09-08.30-1-266.jpg,data/raw_600/Moderate/moderate_107.jpg,Bengaluru,2023-03-09T08:30,Bengaluru_2023-03-09T08,26,45,11,248,16,14,51,Moderate,train
+moderate_112,BENGR_Mod_2023-03-09-08.30-1-491.jpg,data/raw_600/Moderate/moderate_112.jpg,Bengaluru,2023-03-09T08:30,Bengaluru_2023-03-09T08,26,45,11,248,16,14,51,Moderate,train
+moderate_114,BENGR_Mod_2023-03-09-08.30-1-421.jpg,data/raw_600/Moderate/moderate_114.jpg,Bengaluru,2023-03-09T08:30,Bengaluru_2023-03-09T08,26,45,11,248,16,14,51,Moderate,train
+moderate_115,BENGR_Mod_2023-03-09-08.30-1-306.jpg,data/raw_600/Moderate/moderate_115.jpg,Bengaluru,2023-03-09T08:30,Bengaluru_2023-03-09T08,26,45,11,248,16,14,51,Moderate,train
+moderate_124,BENGR_Mod_2023-03-09-08.30-1-226.jpg,data/raw_600/Moderate/moderate_124.jpg,Bengaluru,2023-03-09T08:30,Bengaluru_2023-03-09T08,26,45,11,248,16,14,51,Moderate,train
+moderate_133,BENGR_Mod_2023-03-09-08.30-1-41.jpg,data/raw_600/Moderate/moderate_133.jpg,Bengaluru,2023-03-09T08:30,Bengaluru_2023-03-09T08,26,45,11,248,16,14,51,Moderate,train
+moderate_149,BENGR_Mod_2023-03-09-08.30-1-261.jpg,data/raw_600/Moderate/moderate_149.jpg,Bengaluru,2023-03-09T08:30,Bengaluru_2023-03-09T08,26,45,11,248,16,14,51,Moderate,train
+moderate_012,TN_MOD_2023-02-09-08.30-1-30.jpg,data/raw_600/Moderate/moderate_012.jpg,Tamil Nadu,2023-02-09T08:30,Tamil Nadu_2023-02-09T08,39,69,22,3,11,6,78,Moderate,train
+moderate_013,TN_MOD_2023-02-09-08.30-1-26.jpg,data/raw_600/Moderate/moderate_013.jpg,Tamil Nadu,2023-02-09T08:30,Tamil Nadu_2023-02-09T08,39,69,22,3,11,6,78,Moderate,train
+moderate_045,TN_MOD_2023-02-09-08.30-2-20.jpg,data/raw_600/Moderate/moderate_045.jpg,Tamil Nadu,2023-02-09T08:30,Tamil Nadu_2023-02-09T08,39,69,22,3,11,6,78,Moderate,train
+moderate_063,TN_MOD_2023-02-09-08.30-2-17.jpg,data/raw_600/Moderate/moderate_063.jpg,Tamil Nadu,2023-02-09T08:30,Tamil Nadu_2023-02-09T08,39,69,22,3,11,6,78,Moderate,train
+moderate_066,TN_MOD_2023-02-09-08.30-1-14.jpg,data/raw_600/Moderate/moderate_066.jpg,Tamil Nadu,2023-02-09T08:30,Tamil Nadu_2023-02-09T08,39,69,22,3,11,6,78,Moderate,train
+moderate_102,TN_MOD_2023-02-09-08.30-1-5.jpg,data/raw_600/Moderate/moderate_102.jpg,Tamil Nadu,2023-02-09T08:30,Tamil Nadu_2023-02-09T08,39,69,22,3,11,6,78,Moderate,train
+moderate_117,TN_MOD_2023-02-09-08.30-2-16.jpg,data/raw_600/Moderate/moderate_117.jpg,Tamil Nadu,2023-02-09T08:30,Tamil Nadu_2023-02-09T08,39,69,22,3,11,6,78,Moderate,train
+moderate_125,TN_MOD_2023-02-09-08.30-2-14.jpg,data/raw_600/Moderate/moderate_125.jpg,Tamil Nadu,2023-02-09T08:30,Tamil Nadu_2023-02-09T08,39,69,22,3,11,6,78,Moderate,train
+moderate_005,BENGR_Mod_2023-03-06-08.30-1-196.jpg,data/raw_600/Moderate/moderate_005.jpg,Bengaluru,2023-03-06T08:30,Bengaluru_2023-03-06T08,36,59,5,171,22,14,68,Moderate,train
+moderate_026,BENGR_Mod_2023-03-06-08.30-1-51.jpg,data/raw_600/Moderate/moderate_026.jpg,Bengaluru,2023-03-06T08:30,Bengaluru_2023-03-06T08,36,59,5,171,22,14,68,Moderate,train
+moderate_037,BENGR_Mod_2023-03-06-08.30-1-41.jpg,data/raw_600/Moderate/moderate_037.jpg,Bengaluru,2023-03-06T08:30,Bengaluru_2023-03-06T08,36,59,5,171,22,14,68,Moderate,train
+moderate_071,BENGR_Mod_2023-03-06-08.30-1-506.jpg,data/raw_600/Moderate/moderate_071.jpg,Bengaluru,2023-03-06T08:30,Bengaluru_2023-03-06T08,36,59,5,171,22,14,68,Moderate,train
+moderate_079,BENGR_Mod_2023-03-06-08.30-1-176.jpg,data/raw_600/Moderate/moderate_079.jpg,Bengaluru,2023-03-06T08:30,Bengaluru_2023-03-06T08,36,59,5,171,22,14,68,Moderate,train
+moderate_094,BENGR_Mod_2023-03-06-08.30-1-106.jpg,data/raw_600/Moderate/moderate_094.jpg,Bengaluru,2023-03-06T08:30,Bengaluru_2023-03-06T08,36,59,5,171,22,14,68,Moderate,train
+moderate_113,BENGR_Mod_2023-03-06-08.30-1-326.jpg,data/raw_600/Moderate/moderate_113.jpg,Bengaluru,2023-03-06T08:30,Bengaluru_2023-03-06T08,36,59,5,171,22,14,68,Moderate,train
+moderate_126,BENGR_Mod_2023-03-06-08.30-1-186.jpg,data/raw_600/Moderate/moderate_126.jpg,Bengaluru,2023-03-06T08:30,Bengaluru_2023-03-06T08,36,59,5,171,22,14,68,Moderate,train
+moderate_010,BENGR_Mod_2023-03-13-08.30-1-316.jpg,data/raw_600/Moderate/moderate_010.jpg,Bengaluru,2023-03-13T08:30,Bengaluru_2023-03-13T08,27,49,7,304,22,16,53,Moderate,train
+moderate_072,BENGR_Mod_2023-03-13-08.30-1-113.jpg,data/raw_600/Moderate/moderate_072.jpg,Bengaluru,2023-03-13T08:30,Bengaluru_2023-03-13T08,27,49,7,304,22,16,53,Moderate,train
+moderate_074,BENGR_Mod_2023-03-13-08.30-1-288.jpg,data/raw_600/Moderate/moderate_074.jpg,Bengaluru,2023-03-13T08:30,Bengaluru_2023-03-13T08,27,49,7,304,22,16,53,Moderate,train
+moderate_116,BENGR_Mod_2023-03-13-08.30-1-71.jpg,data/raw_600/Moderate/moderate_116.jpg,Bengaluru,2023-03-13T08:30,Bengaluru_2023-03-13T08,27,49,7,304,22,16,53,Moderate,train
+moderate_131,BENGR_Mod_2023-03-13-08.30-1-246.jpg,data/raw_600/Moderate/moderate_131.jpg,Bengaluru,2023-03-13T08:30,Bengaluru_2023-03-13T08,27,49,7,304,22,16,53,Moderate,train
+moderate_135,BENGR_Mod_2023-03-13-08.30-1-43.jpg,data/raw_600/Moderate/moderate_135.jpg,Bengaluru,2023-03-13T08:30,Bengaluru_2023-03-13T08,27,49,7,304,22,16,53,Moderate,train
+moderate_138,BENGR_Mod_2023-03-13-08.30-1-176.jpg,data/raw_600/Moderate/moderate_138.jpg,Bengaluru,2023-03-13T08:30,Bengaluru_2023-03-13T08,27,49,7,304,22,16,53,Moderate,train
+moderate_002,TN_Mod_2023-02-28-08.30-1-141.jpg,data/raw_600/Moderate/moderate_002.jpg,Tamil Nadu,2023-02-28T08:30,Tamil Nadu_2023-02-28T08,37,53,17,345,13,11,73,Moderate,train
+moderate_016,TN_Mod_2023-02-28-08.30-1-61.jpg,data/raw_600/Moderate/moderate_016.jpg,Tamil Nadu,2023-02-28T08:30,Tamil Nadu_2023-02-28T08,37,53,17,345,13,11,73,Moderate,train
+moderate_027,TN_Mod_2023-02-28-08.30-1-66.jpg,data/raw_600/Moderate/moderate_027.jpg,Tamil Nadu,2023-02-28T08:30,Tamil Nadu_2023-02-28T08,37,53,17,345,13,11,73,Moderate,train
+moderate_048,TN_Mod_2023-02-28-08.30-1-51.jpg,data/raw_600/Moderate/moderate_048.jpg,Tamil Nadu,2023-02-28T08:30,Tamil Nadu_2023-02-28T08,37,53,17,345,13,11,73,Moderate,train
+moderate_050,TN_Mod_2023-02-28-08.30-1.jpg,data/raw_600/Moderate/moderate_050.jpg,Tamil Nadu,2023-02-28T08:30,Tamil Nadu_2023-02-28T08,37,53,17,345,13,11,73,Moderate,train
+moderate_062,TN_Mod_2023-02-28-08.30-1-181.jpg,data/raw_600/Moderate/moderate_062.jpg,Tamil Nadu,2023-02-28T08:30,Tamil Nadu_2023-02-28T08,37,53,17,345,13,11,73,Moderate,train
+moderate_146,TN_Mod_2023-02-28-08.30-1-166.jpg,data/raw_600/Moderate/moderate_146.jpg,Tamil Nadu,2023-02-28T08:30,Tamil Nadu_2023-02-28T08,37,53,17,345,13,11,73,Moderate,train
+moderate_009,BENGR_Mod_2023-02-24-08.30-1-66.jpg,data/raw_600/Moderate/moderate_009.jpg,Bengaluru,2023-02-24T08:30,Bengaluru_2023-02-24T08,32,61,5,228,26,21,68,Moderate,val
+moderate_025,BENGR_Mod_2023-02-24-08.30-1-431.jpg,data/raw_600/Moderate/moderate_025.jpg,Bengaluru,2023-02-24T08:30,Bengaluru_2023-02-24T08,32,61,5,228,26,21,68,Moderate,val
+moderate_051,BENGR_Mod_2023-02-24-08.30-1-176.jpg,data/raw_600/Moderate/moderate_051.jpg,Bengaluru,2023-02-24T08:30,Bengaluru_2023-02-24T08,32,61,5,228,26,21,68,Moderate,val
+moderate_052,BENGR_Mod_2023-02-24-08.30-1-201.jpg,data/raw_600/Moderate/moderate_052.jpg,Bengaluru,2023-02-24T08:30,Bengaluru_2023-02-24T08,32,61,5,228,26,21,68,Moderate,val
+moderate_075,BENGR_Mod_2023-02-24-08.30-1-131.jpg,data/raw_600/Moderate/moderate_075.jpg,Bengaluru,2023-02-24T08:30,Bengaluru_2023-02-24T08,32,61,5,228,26,21,68,Moderate,val
+moderate_101,BENGR_Mod_2023-02-24-08.30-1-236.jpg,data/raw_600/Moderate/moderate_101.jpg,Bengaluru,2023-02-24T08:30,Bengaluru_2023-02-24T08,32,61,5,228,26,21,68,Moderate,val
+moderate_132,BENGR_Mod_2023-02-24-08.30-1-311.jpg,data/raw_600/Moderate/moderate_132.jpg,Bengaluru,2023-02-24T08:30,Bengaluru_2023-02-24T08,32,61,5,228,26,21,68,Moderate,val
+moderate_007,BENGR_Mod_2023-03-04-08.30-1-296.jpg,data/raw_600/Moderate/moderate_007.jpg,Bengaluru,2023-03-04T08:30,Bengaluru_2023-03-04T08,34,63,2,172,24,16,71,Moderate,train
+moderate_021,BENGR_Mod_2023-03-04-08.30-1-341.jpg,data/raw_600/Moderate/moderate_021.jpg,Bengaluru,2023-03-04T08:30,Bengaluru_2023-03-04T08,34,63,2,172,24,16,71,Moderate,train
+moderate_033,BENGR_Mod_2023-03-04-08.30-1-576.jpg,data/raw_600/Moderate/moderate_033.jpg,Bengaluru,2023-03-04T08:30,Bengaluru_2023-03-04T08,34,63,2,172,24,16,71,Moderate,train
+moderate_038,BENGR_Mod_2023-03-04-08.30-1-421.jpg,data/raw_600/Moderate/moderate_038.jpg,Bengaluru,2023-03-04T08:30,Bengaluru_2023-03-04T08,34,63,2,172,24,16,71,Moderate,train
+moderate_067,BENGR_Mod_2023-03-04-08.30-1-461.jpg,data/raw_600/Moderate/moderate_067.jpg,Bengaluru,2023-03-04T08:30,Bengaluru_2023-03-04T08,34,63,2,172,24,16,71,Moderate,train
+moderate_097,BENGR_Mod_2023-03-04-08.30-1-156.jpg,data/raw_600/Moderate/moderate_097.jpg,Bengaluru,2023-03-04T08:30,Bengaluru_2023-03-04T08,34,63,2,172,24,16,71,Moderate,train
+moderate_064,MH_Mod_2023-03-21-15.00-1-379.jpg,data/raw_600/Moderate/moderate_064.jpg,Mumbai,2023-03-21T15:00,Mumbai_2023-03-21T15,27,72,9,9,81,20,92,Moderate,train
+moderate_069,MH_Mod_2023-03-21-15.00-1-148.jpg,data/raw_600/Moderate/moderate_069.jpg,Mumbai,2023-03-21T15:00,Mumbai_2023-03-21T15,27,72,9,9,81,20,92,Moderate,train
+moderate_088,MH_Mod_2023-03-21-15.00-4.jpg,data/raw_600/Moderate/moderate_088.jpg,Mumbai,2023-03-21T15:00,Mumbai_2023-03-21T15,27,72,9,9,81,20,92,Moderate,train
+moderate_098,MH_Mod_2023-03-21-15.00-1-113.jpg,data/raw_600/Moderate/moderate_098.jpg,Mumbai,2023-03-21T15:00,Mumbai_2023-03-21T15,27,72,9,9,81,20,92,Moderate,train
+moderate_119,MH_Mod_2023-03-21-15.00-1-169.jpg,data/raw_600/Moderate/moderate_119.jpg,Mumbai,2023-03-21T15:00,Mumbai_2023-03-21T15,27,72,9,9,81,20,92,Moderate,train
+severe_015,HAR_VUN_2022-10-02-10.00-1-369.jpg,data/raw_600/Severe/severe_015.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_022,HAR_VUN_2022-10-02-10.00-1-121.jpg,data/raw_600/Severe/severe_022.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_023,HAR_VUN_2022-10-02-10.00-1-1761.jpg,data/raw_600/Severe/severe_023.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_028,HAR_VUN_2022-10-02-10.00-1-569.jpg,data/raw_600/Severe/severe_028.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_037,HAR_VUN_2022-10-02-10.00-1-4209.jpg,data/raw_600/Severe/severe_037.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_038,HAR_VUN_2022-10-02-10.00-1-2897.jpg,data/raw_600/Severe/severe_038.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_048,HAR_VUN_2022-10-02-10.00-1-3577.jpg,data/raw_600/Severe/severe_048.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_049,HAR_VUN_2022-10-02-10.00-1-2113.jpg,data/raw_600/Severe/severe_049.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_053,HAR_VUN_2022-10-02-10.00-1-2129.jpg,data/raw_600/Severe/severe_053.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_054,HAR_VUN_2022-10-02-10.00-1-425.jpg,data/raw_600/Severe/severe_054.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_061,HAR_VUN_2022-10-02-10.00-1-3665.jpg,data/raw_600/Severe/severe_061.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_065,HAR_VUN_2022-10-02-10.00-1-1601.jpg,data/raw_600/Severe/severe_065.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_068,HAR_VUN_2022-10-02-10.00-1-1721.jpg,data/raw_600/Severe/severe_068.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_073,HAR_VUN_2022-10-02-10.00-1-409.jpg,data/raw_600/Severe/severe_073.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_076,HAR_VUN_2022-10-02-10.00-1-3145.jpg,data/raw_600/Severe/severe_076.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_081,HAR_VUN_2022-10-02-10.00-1-649.jpg,data/raw_600/Severe/severe_081.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_084,HAR_VUN_2022-10-02-10.00-1-1409.jpg,data/raw_600/Severe/severe_084.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_098,HAR_VUN_2022-10-02-10.00-1-4641.jpg,data/raw_600/Severe/severe_098.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_102,HAR_VUN_2022-10-02-10.00-1-3633.jpg,data/raw_600/Severe/severe_102.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_104,HAR_VUN_2022-10-02-10.00-1-3153.jpg,data/raw_600/Severe/severe_104.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_109,HAR_VUN_2022-10-02-10.00-1-2753.jpg,data/raw_600/Severe/severe_109.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_111,HAR_VUN_2022-10-02-10.00-1-3017.jpg,data/raw_600/Severe/severe_111.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_114,HAR_VUN_2022-10-02-10.00-1-3521.jpg,data/raw_600/Severe/severe_114.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_117,HAR_VUN_2022-10-02-10.00-1-2617.jpg,data/raw_600/Severe/severe_117.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_123,HAR_VUN_2022-10-02-10.00-1-5073.jpg,data/raw_600/Severe/severe_123.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_129,HAR_VUN_2022-10-02-10.00-1-2769.jpg,data/raw_600/Severe/severe_129.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_134,HAR_VUN_2022-10-02-10.00-1-2857.jpg,data/raw_600/Severe/severe_134.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_135,HAR_VUN_2022-10-02-10.00-1-2361.jpg,data/raw_600/Severe/severe_135.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_142,HAR_VUN_2022-10-02-10.00-1-3393.jpg,data/raw_600/Severe/severe_142.jpg,"New Ind Town, Faridabad",2022-10-02T10:00,"New Ind Town, Faridabad_2022-10-02T10",185,199,12,52,10,26,230,Severe,test
+severe_014,DEL_SEV_2023-02-20-14.00-3-326.jpg,data/raw_600/Severe/severe_014.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_019,DEL_SEV_2023-02-20-14.00-1-361.jpg,data/raw_600/Severe/severe_019.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_021,DEL_SEV_2023-02-20-14.00-3-301.jpg,data/raw_600/Severe/severe_021.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_026,DEL_SEV_2023-02-20-14.00-2-286.jpg,data/raw_600/Severe/severe_026.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_045,DEL_SEV_2023-02-20-14.00-1-181.jpg,data/raw_600/Severe/severe_045.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_058,DEL_SEV_2023-02-20-14.00-1-546.jpg,data/raw_600/Severe/severe_058.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_074,DEL_SEV_2023-02-20-14.00-3-181.jpg,data/raw_600/Severe/severe_074.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_086,DEL_SEV_2023-02-20-14.00-2-426.jpg,data/raw_600/Severe/severe_086.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_092,DEL_SEV_2023-02-20-14.00-1-676.jpg,data/raw_600/Severe/severe_092.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_093,DEL_SEV_2023-02-20-14.00-2-616.jpg,data/raw_600/Severe/severe_093.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_094,DEL_SEV_2023-02-20-14.00-3-431.jpg,data/raw_600/Severe/severe_094.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_095,DEL_SEV_2023-02-20-14.00-3-336.jpg,data/raw_600/Severe/severe_095.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_096,DEL_SEV_2023-02-20-14.00-1-376.jpg,data/raw_600/Severe/severe_096.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_101,DEL_SEV_2023-02-20-14.00-1-26.jpg,data/raw_600/Severe/severe_101.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_105,DEL_SEV_2023-02-20-14.00-1-246.jpg,data/raw_600/Severe/severe_105.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_108,DEL_SEV_2023-02-20-14.00-2-626.jpg,data/raw_600/Severe/severe_108.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_112,DEL_SEV_2023-02-20-14.00-1-31.jpg,data/raw_600/Severe/severe_112.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_116,DEL_SEV_2023-02-20-14.00-2-21.jpg,data/raw_600/Severe/severe_116.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_122,DEL_SEV_2023-02-20-14.00-1-271.jpg,data/raw_600/Severe/severe_122.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_124,DEL_SEV_2023-02-20-14.00-1-506.jpg,data/raw_600/Severe/severe_124.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_146,DEL_SEV_2023-02-20-14.00-1-471.jpg,data/raw_600/Severe/severe_146.jpg,"ITO, Delhi",2023-02-20T14:00,"ITO, Delhi_2023-02-20T14",257,139,35,65,41,83,363,Severe,val
+severe_003,DEL_VUnH_2023-02-16-17.00-1-119.jpg,data/raw_600/Severe/severe_003.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_006,DEL_VUnH_2023-02-16-17.00-1-148.jpg,data/raw_600/Severe/severe_006.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_009,DEL_VUnH_2023-02-16-17.00-1-57.jpg,data/raw_600/Severe/severe_009.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_013,DEL_VUnH_2023-02-16-17.00-1-65.jpg,data/raw_600/Severe/severe_013.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_024,DEL_VUnH_2023-02-16-17.00-1-136.jpg,data/raw_600/Severe/severe_024.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_034,DEL_VUnH_2023-02-16-17.00-2-18.jpg,data/raw_600/Severe/severe_034.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_046,DEL_VUnH_2023-02-16-17.00-2-116.jpg,data/raw_600/Severe/severe_046.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_066,DEL_VUnH_2023-02-16-17.00-1-62.jpg,data/raw_600/Severe/severe_066.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_083,DEL_VUnH_2023-02-16-17.00-2-104.jpg,data/raw_600/Severe/severe_083.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_097,DEL_VUnH_2023-02-16-17.00-2-130.jpg,data/raw_600/Severe/severe_097.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_120,DEL_VUnH_2023-02-16-17.00-2-110.jpg,data/raw_600/Severe/severe_120.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_126,DEL_VUnH_2023-02-16-17.00-1-45.jpg,data/raw_600/Severe/severe_126.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_136,DEL_VUnH_2023-02-16-17.00-2-57.jpg,data/raw_600/Severe/severe_136.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_147,DEL_VUnH_2023-02-16-17.00-2-70.jpg,data/raw_600/Severe/severe_147.jpg,"ITO, Delhi",2023-02-16T17:00,"ITO, Delhi_2023-02-16T17",370,407,9,112,77,109,293,Severe,train
+severe_004,DL_VUNH_2023-02-04-17.00-1-66.jpg,data/raw_600/Severe/severe_004.jpg,"ITO, Delhi",2023-02-04T17:00,"ITO, Delhi_2023-02-04T17",174,132,19,24,97,71,281,Severe,train
+severe_012,DEL_VUH_2023-02-04-17.00-2-28.jpg,data/raw_600/Severe/severe_012.jpg,"ITO, Delhi",2023-02-04T17:00,"ITO, Delhi_2023-02-04T17",174,132,19,24,97,71,281,Severe,train
+severe_030,DEL_VUH_2023-02-04-17.00-2-8.jpg,data/raw_600/Severe/severe_030.jpg,"ITO, Delhi",2023-02-04T17:00,"ITO, Delhi_2023-02-04T17",174,132,19,24,97,71,281,Severe,train
+severe_033,DL_VUNH_2023-02-04-17.00-1-13.jpg,data/raw_600/Severe/severe_033.jpg,"ITO, Delhi",2023-02-04T17:00,"ITO, Delhi_2023-02-04T17",174,132,19,24,97,71,281,Severe,train
+severe_042,DL_VUNH_2023-02-04-17.00-1-32.jpg,data/raw_600/Severe/severe_042.jpg,"ITO, Delhi",2023-02-04T17:00,"ITO, Delhi_2023-02-04T17",174,132,19,24,97,71,281,Severe,train
+severe_043,DL_VUNH_2023-02-04-17.00-1-15.jpg,data/raw_600/Severe/severe_043.jpg,"ITO, Delhi",2023-02-04T17:00,"ITO, Delhi_2023-02-04T17",174,132,19,24,97,71,281,Severe,train
+severe_044,DEL_VUH_2023-02-04-17.00-2-23.jpg,data/raw_600/Severe/severe_044.jpg,"ITO, Delhi",2023-02-04T17:00,"ITO, Delhi_2023-02-04T17",174,132,19,24,97,71,281,Severe,train
+severe_062,DEL_VUH_2023-02-04-17.00-2-39.jpg,data/raw_600/Severe/severe_062.jpg,"ITO, Delhi",2023-02-04T17:00,"ITO, Delhi_2023-02-04T17",174,132,19,24,97,71,281,Severe,train
+severe_069,DEL_VUH_2023-02-04-17.00-2-78.jpg,data/raw_600/Severe/severe_069.jpg,"ITO, Delhi",2023-02-04T17:00,"ITO, Delhi_2023-02-04T17",174,132,19,24,97,71,281,Severe,train
+severe_085,DEL_VUnH_2023-02-04-17.00-2.jpg,data/raw_600/Severe/severe_085.jpg,"ITO, Delhi",2023-02-04T17:00,"ITO, Delhi_2023-02-04T17",174,132,19,24,97,71,281,Severe,train
+severe_088,DEL_VUH_2023-02-04-17.00-2-104.jpg,data/raw_600/Severe/severe_088.jpg,"ITO, Delhi",2023-02-04T17:00,"ITO, Delhi_2023-02-04T17",174,132,19,24,97,71,281,Severe,train
+severe_133,DEL_VUH_2023-02-04-17.00-2-10.jpg,data/raw_600/Severe/severe_133.jpg,"ITO, Delhi",2023-02-04T17:00,"ITO, Delhi_2023-02-04T17",174,132,19,24,97,71,281,Severe,train
+severe_027,DEL_VUnH_2023-02-16-14.30-1-205.jpg,data/raw_600/Severe/severe_027.jpg,"ITO, Delhi",2023-02-16T14:30,"ITO, Delhi_2023-02-16T14",337,272,28,60,85,108,245,Severe,train
+severe_051,DEL_VUnH_2023-02-16-14.00-3-37.jpg,data/raw_600/Severe/severe_051.jpg,"ITO, Delhi",2023-02-16T14:00,"ITO, Delhi_2023-02-16T14",401,325,16,88,73,NA,268,Severe,train
+severe_063,DEL_VUnH_2023-02-16-14.30-1-232.jpg,data/raw_600/Severe/severe_063.jpg,"ITO, Delhi",2023-02-16T14:30,"ITO, Delhi_2023-02-16T14",337,272,28,60,85,108,245,Severe,train
+severe_070,DEL_VUnH_2023-02-16-14.30-1-207.jpg,data/raw_600/Severe/severe_070.jpg,"ITO, Delhi",2023-02-16T14:30,"ITO, Delhi_2023-02-16T14",337,272,28,60,85,108,245,Severe,train
+severe_080,DEL_VUnH_2023-02-16-14.30-1-233.jpg,data/raw_600/Severe/severe_080.jpg,"ITO, Delhi",2023-02-16T14:30,"ITO, Delhi_2023-02-16T14",337,272,28,60,85,108,245,Severe,train
+severe_100,DEL_VUnH_2023-02-16-14.00-3-39.jpg,data/raw_600/Severe/severe_100.jpg,"ITO, Delhi",2023-02-16T14:00,"ITO, Delhi_2023-02-16T14",401,325,16,88,73,NA,268,Severe,train
+severe_107,DEL_VUnH_2023-02-16-14.30-1-267.jpg,data/raw_600/Severe/severe_107.jpg,"ITO, Delhi",2023-02-16T14:30,"ITO, Delhi_2023-02-16T14",337,272,28,60,85,108,245,Severe,train
+severe_119,DEL_VUnH_2023-02-16-14.30-1-277.jpg,data/raw_600/Severe/severe_119.jpg,"ITO, Delhi",2023-02-16T14:30,"ITO, Delhi_2023-02-16T14",337,272,28,60,85,108,245,Severe,train
+severe_002,DEL_SEV_2023-02-22-14.00-1-16.jpg,data/raw_600/Severe/severe_002.jpg,"ITO, Delhi",2023-02-22T14:00,"ITO, Delhi_2023-02-22T14",500,480,17,78,91,47,450,Severe,train
+severe_016,DEL_SEV_2023-02-22-14.00-2-56.jpg,data/raw_600/Severe/severe_016.jpg,"ITO, Delhi",2023-02-22T14:00,"ITO, Delhi_2023-02-22T14",500,480,17,78,91,47,450,Severe,train
+severe_025,DEL_SEV_2023-02-22-14.00-2-651.jpg,data/raw_600/Severe/severe_025.jpg,"ITO, Delhi",2023-02-22T14:00,"ITO, Delhi_2023-02-22T14",500,480,17,78,91,47,450,Severe,train
+severe_052,DEL_SEV_2023-02-22-14.00-2-391.jpg,data/raw_600/Severe/severe_052.jpg,"ITO, Delhi",2023-02-22T14:00,"ITO, Delhi_2023-02-22T14",500,480,17,78,91,47,450,Severe,train
+severe_075,DEL_SEV_2023-02-22-14.00-2-631.jpg,data/raw_600/Severe/severe_075.jpg,"ITO, Delhi",2023-02-22T14:00,"ITO, Delhi_2023-02-22T14",500,480,17,78,91,47,450,Severe,train
+severe_125,DEL_SEV_2023-02-22-14.00-1-136.jpg,data/raw_600/Severe/severe_125.jpg,"ITO, Delhi",2023-02-22T14:00,"ITO, Delhi_2023-02-22T14",500,480,17,78,91,47,450,Severe,train
+severe_138,DEL_SEV_2023-02-22-14.00-2-616.jpg,data/raw_600/Severe/severe_138.jpg,"ITO, Delhi",2023-02-22T14:00,"ITO, Delhi_2023-02-22T14",500,480,17,78,91,47,450,Severe,train
+severe_150,DEL_SEV_2023-02-22-14.00-3.jpg,data/raw_600/Severe/severe_150.jpg,"ITO, Delhi",2023-02-22T14:00,"ITO, Delhi_2023-02-22T14",500,480,17,78,91,47,450,Severe,train
+severe_007,UP_SEV_2023-02-18-11.00-1-116.jpg,data/raw_600/Severe/severe_007.jpg,"Knowledge park, Greater Noida",2023-02-18T11:00,"Knowledge park, Greater Noida_2023-02-18T11",409,352,22,94,2,105,320,Severe,train
+severe_008,UP_SEV_2023-02-18-11.00-1-48.jpg,data/raw_600/Severe/severe_008.jpg,"Knowledge park, Greater Noida",2023-02-18T11:00,"Knowledge park, Greater Noida_2023-02-18T11",409,352,22,94,2,105,320,Severe,train
+severe_018,UP_SEV_2023-02-18-11.00-1-16.jpg,data/raw_600/Severe/severe_018.jpg,"Knowledge park, Greater Noida",2023-02-18T11:00,"Knowledge park, Greater Noida_2023-02-18T11",409,352,22,94,2,105,320,Severe,train
+severe_035,UP_SEV_2023-02-18-11.00-1-7.jpg,data/raw_600/Severe/severe_035.jpg,"Knowledge park, Greater Noida",2023-02-18T11:00,"Knowledge park, Greater Noida_2023-02-18T11",409,352,22,94,2,105,320,Severe,train
+severe_039,UP_SEV_2023-02-18-11.00-1-84.jpg,data/raw_600/Severe/severe_039.jpg,"Knowledge park, Greater Noida",2023-02-18T11:00,"Knowledge park, Greater Noida_2023-02-18T11",409,352,22,94,2,105,320,Severe,train
+severe_040,UP_SEV_2023-02-18-11.00-1-1.jpg,data/raw_600/Severe/severe_040.jpg,"Knowledge park, Greater Noida",2023-02-18T11:00,"Knowledge park, Greater Noida_2023-02-18T11",409,352,22,94,2,105,320,Severe,train
+severe_090,UP_SEV_2023-02-18-11.00-1-32.jpg,data/raw_600/Severe/severe_090.jpg,"Knowledge park, Greater Noida",2023-02-18T11:00,"Knowledge park, Greater Noida_2023-02-18T11",409,352,22,94,2,105,320,Severe,train
+severe_011,MH_VUN_2023-02-24-15.00-1-371.jpg,data/raw_600/Severe/severe_011.jpg,Mumbai,2023-02-24T15:00,Mumbai_2023-02-24T15,167,194,,36,120,91,202,Severe,train
+severe_017,MH_VUN_2023-02-24-15.00-1-361.jpg,data/raw_600/Severe/severe_017.jpg,Mumbai,2023-02-24T15:00,Mumbai_2023-02-24T15,167,194,,36,120,91,202,Severe,train
+severe_047,MH_VUN_2023-02-24-15.00-1-116.jpg,data/raw_600/Severe/severe_047.jpg,Mumbai,2023-02-24T15:00,Mumbai_2023-02-24T15,167,194,,36,120,91,202,Severe,train
+severe_057,MH_VUN_2023-02-24-15.00-1-141.jpg,data/raw_600/Severe/severe_057.jpg,Mumbai,2023-02-24T15:00,Mumbai_2023-02-24T15,167,194,,36,120,91,202,Severe,train
+severe_113,MH_VUN_2023-02-24-15.00-1-301.jpg,data/raw_600/Severe/severe_113.jpg,Mumbai,2023-02-24T15:00,Mumbai_2023-02-24T15,167,194,,36,120,91,202,Severe,train
+severe_115,MH_VUN_2023-02-24-15.00-1-191.jpg,data/raw_600/Severe/severe_115.jpg,Mumbai,2023-02-24T15:00,Mumbai_2023-02-24T15,167,194,,36,120,91,202,Severe,train
+severe_130,MH_VUN_2023-02-24-15.00-1-26.jpg,data/raw_600/Severe/severe_130.jpg,Mumbai,2023-02-24T15:00,Mumbai_2023-02-24T15,167,194,,36,120,91,202,Severe,train
+severe_067,DEL_SEV_2023-02-16-18.00-1-12.jpg,data/raw_600/Severe/severe_067.jpg,"ITO, Delhi",2023-02-16T18:00,"ITO, Delhi_2023-02-16T18",418,357,7,106,12,119,330,Severe,train
+severe_071,DEL_SEV_2023-02-16-18.00-2-29.jpg,data/raw_600/Severe/severe_071.jpg,"ITO, Delhi",2023-02-16T18:00,"ITO, Delhi_2023-02-16T18",418,357,7,106,12,119,330,Severe,train
+severe_078,DEL_SEV_2023-02-16-18.00-2-65.jpg,data/raw_600/Severe/severe_078.jpg,"ITO, Delhi",2023-02-16T18:00,"ITO, Delhi_2023-02-16T18",418,357,7,106,12,119,330,Severe,train
+severe_127,DEL_SEV_2023-02-16-18.00-2.jpg,data/raw_600/Severe/severe_127.jpg,"ITO, Delhi",2023-02-16T18:00,"ITO, Delhi_2023-02-16T18",418,357,7,106,12,119,330,Severe,train
+severe_139,DEL_SEV_2023-02-16-18.00-1-1.jpg,data/raw_600/Severe/severe_139.jpg,"ITO, Delhi",2023-02-16T18:00,"ITO, Delhi_2023-02-16T18",418,357,7,106,12,119,330,Severe,train
+severe_140,DEL_SEV_2023-02-16-18.00-2-66.jpg,data/raw_600/Severe/severe_140.jpg,"ITO, Delhi",2023-02-16T18:00,"ITO, Delhi_2023-02-16T18",418,357,7,106,12,119,330,Severe,train
+severe_060,DEL_SEV_2023-02-07-14.00-1-100.jpg,data/raw_600/Severe/severe_060.jpg,"ITO, Delhi",2023-02-07T14:00,"ITO, Delhi_2023-02-07T14",337,198,13,24,23,57,449,Severe,train
+severe_082,DEL_SEV_2023-02-07-14.00-2-41.jpg,data/raw_600/Severe/severe_082.jpg,"ITO, Delhi",2023-02-07T14:00,"ITO, Delhi_2023-02-07T14",337,198,13,24,23,57,449,Severe,train
+severe_091,DEL_SEV_2023-02-07-14.00-1-109.jpg,data/raw_600/Severe/severe_091.jpg,"ITO, Delhi",2023-02-07T14:00,"ITO, Delhi_2023-02-07T14",337,198,13,24,23,57,449,Severe,train
+severe_118,DEL_SEV_2023-02-07-14.00-1-5.jpg,data/raw_600/Severe/severe_118.jpg,"ITO, Delhi",2023-02-07T14:00,"ITO, Delhi_2023-02-07T14",337,198,13,24,23,57,449,Severe,train
+severe_128,DEL_SEV_2023-02-07-14.00-2-14.jpg,data/raw_600/Severe/severe_128.jpg,"ITO, Delhi",2023-02-07T14:00,"ITO, Delhi_2023-02-07T14",337,198,13,24,23,57,449,Severe,train
+severe_131,DEL_SEV_2023-02-07-14.00-1-26.jpg,data/raw_600/Severe/severe_131.jpg,"ITO, Delhi",2023-02-07T14:00,"ITO, Delhi_2023-02-07T14",337,198,13,24,23,57,449,Severe,train
+severe_056,UP_VUN_2023-03-02-09.00-1-45.jpg,data/raw_600/Severe/severe_056.jpg,"Knowledge park, Greater Noida",2023-03-02T09:00,"Knowledge park, Greater Noida_2023-03-02T09",301,232,22,174,7,82,223,Severe,train
+severe_079,UP_VUN_2023-03-02-09.00-1-481.jpg,data/raw_600/Severe/severe_079.jpg,"Knowledge park, Greater Noida",2023-03-02T09:00,"Knowledge park, Greater Noida_2023-03-02T09",301,232,22,174,7,82,223,Severe,train
+severe_089,UP_VUN_2023-03-02-09.00-1-605.jpg,data/raw_600/Severe/severe_089.jpg,"Knowledge park, Greater Noida",2023-03-02T09:00,"Knowledge park, Greater Noida_2023-03-02T09",301,232,22,174,7,82,223,Severe,train
+severe_110,UP_VUN_2023-03-02-09.00-1-417.jpg,data/raw_600/Severe/severe_110.jpg,"Knowledge park, Greater Noida",2023-03-02T09:00,"Knowledge park, Greater Noida_2023-03-02T09",301,232,22,174,7,82,223,Severe,train
+severe_148,UP_VUN_2023-03-02-09.00-1-477.jpg,data/raw_600/Severe/severe_148.jpg,"Knowledge park, Greater Noida",2023-03-02T09:00,"Knowledge park, Greater Noida_2023-03-02T09",301,232,22,174,7,82,223,Severe,train
+severe_036,MH_VUN_2023-03-05-08.30-2-86.jpg,data/raw_600/Severe/severe_036.jpg,Mumbai,2023-03-05T08:30,Mumbai_2023-03-05T08,279,168,,46,33,100,284,Severe,train
+severe_077,MH_VUN_2023-03-05-08.30-1-111.jpg,data/raw_600/Severe/severe_077.jpg,Mumbai,2023-03-05T08:30,Mumbai_2023-03-05T08,279,168,,46,33,100,284,Severe,train
+severe_087,MH_VUN_2023-03-05-08.30-1-11.jpg,data/raw_600/Severe/severe_087.jpg,Mumbai,2023-03-05T08:30,Mumbai_2023-03-05T08,279,168,,46,33,100,284,Severe,train
+severe_144,MH_VUN_2023-03-05-08.30-1-96.jpg,data/raw_600/Severe/severe_144.jpg,Mumbai,2023-03-05T08:30,Mumbai_2023-03-05T08,279,168,,46,33,100,284,Severe,train
+severe_145,MH_VUN_2023-03-05-08.30-2-1.jpg,data/raw_600/Severe/severe_145.jpg,Mumbai,2023-03-05T08:30,Mumbai_2023-03-05T08,279,168,,46,33,100,284,Severe,train
+severe_072,MH_VUN_2023-02-25-10.00-1.jpg,data/raw_600/Severe/severe_072.jpg,Mumbai,2023-02-25T10:00,Mumbai_2023-02-25T10,343,358,,55,46,144,206,Severe,train
+severe_099,MH_VUN_2023-02-25-10.00-1-41.jpg,data/raw_600/Severe/severe_099.jpg,Mumbai,2023-02-25T10:00,Mumbai_2023-02-25T10,343,358,,55,46,144,206,Severe,train
+severe_121,MH_VUN_2023-02-25-10.00-1-161.jpg,data/raw_600/Severe/severe_121.jpg,Mumbai,2023-02-25T10:00,Mumbai_2023-02-25T10,343,358,,55,46,144,206,Severe,train
+severe_137,MH_VUN_2023-02-25-10.00-1-336.jpg,data/raw_600/Severe/severe_137.jpg,Mumbai,2023-02-25T10:00,Mumbai_2023-02-25T10,343,358,,55,46,144,206,Severe,train
+severe_005,UP_SEV_2023-02-19-14.30-1-44.jpg,data/raw_600/Severe/severe_005.jpg,"Knowledge park, Greater Noida",2023-02-19T14:30,"Knowledge park, Greater Noida_2023-02-19T14",303,183,23,6,2,15,357,Severe,train
+severe_020,UP_SEV_2023-02-19-14.30-1-42.jpg,data/raw_600/Severe/severe_020.jpg,"Knowledge park, Greater Noida",2023-02-19T14:30,"Knowledge park, Greater Noida_2023-02-19T14",303,183,23,6,2,15,357,Severe,train
+severe_031,UP_SEV_2023-02-19-14.30-1-21.jpg,data/raw_600/Severe/severe_031.jpg,"Knowledge park, Greater Noida",2023-02-19T14:30,"Knowledge park, Greater Noida_2023-02-19T14",303,183,23,6,2,15,357,Severe,train
+severe_050,UP_SEV_2023-02-19-14.30-1-43.jpg,data/raw_600/Severe/severe_050.jpg,"Knowledge park, Greater Noida",2023-02-19T14:30,"Knowledge park, Greater Noida_2023-02-19T14",303,183,23,6,2,15,357,Severe,train
+severe_001,DEL_SEV_2023-02-17-13.00-1-28.jpg,data/raw_600/Severe/severe_001.jpg,"ITO, Delhi",2023-02-17T13:00,"ITO, Delhi_2023-02-17T13",348,199,10,67,25,107,372,Severe,train
+severe_055,DEL_SEV_2023-02-17-13.00-2-26.jpg,data/raw_600/Severe/severe_055.jpg,"ITO, Delhi",2023-02-17T13:00,"ITO, Delhi_2023-02-17T13",348,199,10,67,25,107,372,Severe,train
+severe_103,DEL_SEV_2023-02-17-13.00-1-37.jpg,data/raw_600/Severe/severe_103.jpg,"ITO, Delhi",2023-02-17T13:00,"ITO, Delhi_2023-02-17T13",348,199,10,67,25,107,372,Severe,train
+severe_141,DEL_SEV_2023-02-17-13.00-2-9.jpg,data/raw_600/Severe/severe_141.jpg,"ITO, Delhi",2023-02-17T13:00,"ITO, Delhi_2023-02-17T13",348,199,10,67,25,107,372,Severe,train
+severe_010,UP_SEV_2023-02-20-08.30-1-54.jpg,data/raw_600/Severe/severe_010.jpg,"Knowledge park, Greater Noida",2023-02-20T08:30,"Knowledge park, Greater Noida_2023-02-20T08",356,248,11,109,2,83,331,Severe,train
+severe_029,UP_SEV_2023-02-20-08.30-1-2.jpg,data/raw_600/Severe/severe_029.jpg,"Knowledge park, Greater Noida",2023-02-20T08:30,"Knowledge park, Greater Noida_2023-02-20T08",356,248,11,109,2,83,331,Severe,train
+severe_041,UP_SEV_2023-02-20-08.30-1-16.jpg,data/raw_600/Severe/severe_041.jpg,"Knowledge park, Greater Noida",2023-02-20T08:30,"Knowledge park, Greater Noida_2023-02-20T08",356,248,11,109,2,83,331,Severe,train
+severe_064,UP_SEV_2023-02-20-08.30-1-38.jpg,data/raw_600/Severe/severe_064.jpg,"Knowledge park, Greater Noida",2023-02-20T08:30,"Knowledge park, Greater Noida_2023-02-20T08",356,248,11,109,2,83,331,Severe,train
+severe_059,UP_SEV_2023-02-18-14.30-1-61.jpg,data/raw_600/Severe/severe_059.jpg,"Knowledge park, Greater Noida",2023-02-18T14:30,"Knowledge park, Greater Noida_2023-02-18T14",292,182,31,7,2,20,331,Severe,train
+severe_106,UP_SEV_2023-02-18-14.30-1-78.jpg,data/raw_600/Severe/severe_106.jpg,"Knowledge park, Greater Noida",2023-02-18T14:30,"Knowledge park, Greater Noida_2023-02-18T14",292,182,31,7,2,20,331,Severe,train
+severe_132,UP_SEV_2023-02-18-14.30-1-24.jpg,data/raw_600/Severe/severe_132.jpg,"Knowledge park, Greater Noida",2023-02-18T14:30,"Knowledge park, Greater Noida_2023-02-18T14",292,182,31,7,2,20,331,Severe,train
+severe_032,UP_VUN_2023-02-27-10.30-1-189.jpg,data/raw_600/Severe/severe_032.jpg,"Knowledge park, Greater Noida",2023-02-27T10:30,"Knowledge park, Greater Noida_2023-02-27T10",329,299,48,20,2,27,299,Severe,train
+severe_143,UP_VUN_2023-02-27-10.30-1-105.jpg,data/raw_600/Severe/severe_143.jpg,"Knowledge park, Greater Noida",2023-02-27T10:30,"Knowledge park, Greater Noida_2023-02-27T10",329,299,48,20,2,27,299,Severe,train
+severe_149,UP_VUN_2023-02-27-10.30-1-229.jpg,data/raw_600/Severe/severe_149.jpg,"Knowledge park, Greater Noida",2023-02-27T10:30,"Knowledge park, Greater Noida_2023-02-27T10",329,299,48,20,2,27,299,Severe,train
+unhealthy_003,BIR_UFSG_2023-02-14- 14.30-3-10.jpg,data/raw_600/Unhealthy/unhealthy_003.jpg,"Biratnagar, Nepal",2023-02-14T14:30,"Biratnagar, Nepal_2023-02-14T14",33.18,48.66,3.25,0.25,68.31,0.67,101,Unhealthy,test
+unhealthy_019,BIR_UFSG_2023-02-14- 14.30-3-1.jpg,data/raw_600/Unhealthy/unhealthy_019.jpg,"Biratnagar, Nepal",2023-02-14T14:30,"Biratnagar, Nepal_2023-02-14T14",33.18,48.66,3.25,0.25,68.31,0.67,101,Unhealthy,test
+unhealthy_022,BIR_UFSG_2023-02-14- 14.30-3-28.jpg,data/raw_600/Unhealthy/unhealthy_022.jpg,"Biratnagar, Nepal",2023-02-14T14:30,"Biratnagar, Nepal_2023-02-14T14",33.18,48.66,3.25,0.25,68.31,0.67,101,Unhealthy,test
+unhealthy_024,BIR_UFSG_2023-02-14- 14.30-2-56.jpg,data/raw_600/Unhealthy/unhealthy_024.jpg,"Biratnagar, Nepal",2023-02-14T14:30,"Biratnagar, Nepal_2023-02-14T14",33.18,48.66,3.25,0.25,68.31,0.67,101,Unhealthy,test
+unhealthy_025,BIR_UFSG_2023-02-14- 14.30-10.jpg,data/raw_600/Unhealthy/unhealthy_025.jpg,"Biratnagar, Nepal",2023-02-14T14:30,"Biratnagar, Nepal_2023-02-14T14",33.18,48.66,3.25,0.25,68.31,0.67,101,Unhealthy,test
+unhealthy_031,BIR_UFSG_2023-02-14- 14.30-2-53.jpg,data/raw_600/Unhealthy/unhealthy_031.jpg,"Biratnagar, Nepal",2023-02-14T14:30,"Biratnagar, Nepal_2023-02-14T14",33.18,48.66,3.25,0.25,68.31,0.67,101,Unhealthy,test
+unhealthy_035,BIR_UFSG_2023-02-14- 14.30-3-84.jpg,data/raw_600/Unhealthy/unhealthy_035.jpg,"Biratnagar, Nepal",2023-02-14T14:30,"Biratnagar, Nepal_2023-02-14T14",33.18,48.66,3.25,0.25,68.31,0.67,101,Unhealthy,test
+unhealthy_037,BIR_UFSG_2023-02-14- 14.30-3-8.jpg,data/raw_600/Unhealthy/unhealthy_037.jpg,"Biratnagar, Nepal",2023-02-14T14:30,"Biratnagar, Nepal_2023-02-14T14",33.18,48.66,3.25,0.25,68.31,0.67,101,Unhealthy,test
+unhealthy_077,BIR_UFSG_2023-02-14- 14.30-3-86.jpg,data/raw_600/Unhealthy/unhealthy_077.jpg,"Biratnagar, Nepal",2023-02-14T14:30,"Biratnagar, Nepal_2023-02-14T14",33.18,48.66,3.25,0.25,68.31,0.67,101,Unhealthy,test
+unhealthy_111,BIR_UFSG_2023-02-14- 14.30-16.jpg,data/raw_600/Unhealthy/unhealthy_111.jpg,"Biratnagar, Nepal",2023-02-14T14:30,"Biratnagar, Nepal_2023-02-14T14",33.18,48.66,3.25,0.25,68.31,0.67,101,Unhealthy,test
+unhealthy_116,BIR_UFSG_2023-02-14- 14.30-1-27.jpg,data/raw_600/Unhealthy/unhealthy_116.jpg,"Biratnagar, Nepal",2023-02-14T14:30,"Biratnagar, Nepal_2023-02-14T14",33.18,48.66,3.25,0.25,68.31,0.67,101,Unhealthy,test
+unhealthy_139,BIR_UFSG_2023-02-14- 14.30-1-1.jpg,data/raw_600/Unhealthy/unhealthy_139.jpg,"Biratnagar, Nepal",2023-02-14T14:30,"Biratnagar, Nepal_2023-02-14T14",33.18,48.66,3.25,0.25,68.31,0.67,101,Unhealthy,test
+unhealthy_040,BIR_UNFSG_VF_2023-02-03-16.00-3-19.jpg,data/raw_600/Unhealthy/unhealthy_040.jpg,"Biratnagar, Nepal",2023-02-03T16:00,"Biratnagar, Nepal_2023-02-03T16",50.29,72.18,2.6,0.45,59.66,4.19,141,Unhealthy,val
+unhealthy_060,BRI_UFSG_2023-02-03- 16.00-6.jpg,data/raw_600/Unhealthy/unhealthy_060.jpg,"Biratnagar, Nepal",2023-02-03T16:00,"Biratnagar, Nepal_2023-02-03T16",50.29,72.18,2.6,0.45,59.66,4.19,141,Unhealthy,val
+unhealthy_070,BIR_UNFSG_VF_2023-02-03-16.00-1-65.jpg,data/raw_600/Unhealthy/unhealthy_070.jpg,"Biratnagar, Nepal",2023-02-03T16:00,"Biratnagar, Nepal_2023-02-03T16",50.29,72.18,2.6,0.45,59.66,4.19,141,Unhealthy,val
+unhealthy_093,BIR_UNFSG_VF_2023-02-03-16.00-1-91.jpg,data/raw_600/Unhealthy/unhealthy_093.jpg,"Biratnagar, Nepal",2023-02-03T16:00,"Biratnagar, Nepal_2023-02-03T16",50.29,72.18,2.6,0.45,59.66,4.19,141,Unhealthy,val
+unhealthy_096,BIR_UNFSG_VF_2023-02-03-16.00-2-75.jpg,data/raw_600/Unhealthy/unhealthy_096.jpg,"Biratnagar, Nepal",2023-02-03T16:00,"Biratnagar, Nepal_2023-02-03T16",50.29,72.18,2.6,0.45,59.66,4.19,141,Unhealthy,val
+unhealthy_097,BIR_UNFSG_VF_2023-02-03-16.00-2-12.jpg,data/raw_600/Unhealthy/unhealthy_097.jpg,"Biratnagar, Nepal",2023-02-03T16:00,"Biratnagar, Nepal_2023-02-03T16",50.29,72.18,2.6,0.45,59.66,4.19,141,Unhealthy,val
+unhealthy_112,BIR_UNFSG_VF_2023-02-03-16.00-1-104.jpg,data/raw_600/Unhealthy/unhealthy_112.jpg,"Biratnagar, Nepal",2023-02-03T16:00,"Biratnagar, Nepal_2023-02-03T16",50.29,72.18,2.6,0.45,59.66,4.19,141,Unhealthy,val
+unhealthy_119,BRI_UFSG_2023-02-03- 16.00-5.jpg,data/raw_600/Unhealthy/unhealthy_119.jpg,"Biratnagar, Nepal",2023-02-03T16:00,"Biratnagar, Nepal_2023-02-03T16",50.29,72.18,2.6,0.45,59.66,4.19,141,Unhealthy,val
+unhealthy_128,BIR_UNFSG_VF_2023-02-03-16.00-2-49.jpg,data/raw_600/Unhealthy/unhealthy_128.jpg,"Biratnagar, Nepal",2023-02-03T16:00,"Biratnagar, Nepal_2023-02-03T16",50.29,72.18,2.6,0.45,59.66,4.19,141,Unhealthy,val
+unhealthy_138,BIR_UNFSG_VF_2023-02-03-16.00-3-75.jpg,data/raw_600/Unhealthy/unhealthy_138.jpg,"Biratnagar, Nepal",2023-02-03T16:00,"Biratnagar, Nepal_2023-02-03T16",50.29,72.18,2.6,0.45,59.66,4.19,141,Unhealthy,val
+unhealthy_147,BIR_UNFSG_VF_2023-02-03-16.00-1-86.jpg,data/raw_600/Unhealthy/unhealthy_147.jpg,"Biratnagar, Nepal",2023-02-03T16:00,"Biratnagar, Nepal_2023-02-03T16",50.29,72.18,2.6,0.45,59.66,4.19,141,Unhealthy,val
+unhealthy_015,Dimapur_UHFSG_2023-02-02- 09.00-3-49.jpg,data/raw_600/Unhealthy/unhealthy_015.jpg,"Dimapur, Nagaland",2023-02-02T09:00,"Dimapur, Nagaland_2023-02-02T09",53,84,3,2,13,5,103,Unhealthy,train
+unhealthy_030,Dimapur_UHFSG_2023-02-02- 09.00-3-68.jpg,data/raw_600/Unhealthy/unhealthy_030.jpg,"Dimapur, Nagaland",2023-02-02T09:00,"Dimapur, Nagaland_2023-02-02T09",53,84,3,2,13,5,103,Unhealthy,train
+unhealthy_075,Dimapur_UHFSG_2023-02-02- 09.00-1-18.jpg,data/raw_600/Unhealthy/unhealthy_075.jpg,"Dimapur, Nagaland",2023-02-02T09:00,"Dimapur, Nagaland_2023-02-02T09",53,84,3,2,13,5,103,Unhealthy,train
+unhealthy_081,Dimapur_UHFSG_2023-02-02- 09.00-3-70.jpg,data/raw_600/Unhealthy/unhealthy_081.jpg,"Dimapur, Nagaland",2023-02-02T09:00,"Dimapur, Nagaland_2023-02-02T09",53,84,3,2,13,5,103,Unhealthy,train
+unhealthy_094,Dimapur_UHFSG_2023-02-02- 09.00-1-31.jpg,data/raw_600/Unhealthy/unhealthy_094.jpg,"Dimapur, Nagaland",2023-02-02T09:00,"Dimapur, Nagaland_2023-02-02T09",53,84,3,2,13,5,103,Unhealthy,train
+unhealthy_099,Dimapur_UHFSG_2023-02-02- 09.00-3-53.jpg,data/raw_600/Unhealthy/unhealthy_099.jpg,"Dimapur, Nagaland",2023-02-02T09:00,"Dimapur, Nagaland_2023-02-02T09",53,84,3,2,13,5,103,Unhealthy,train
+unhealthy_130,Dimapur_UHFSG_2023-02-02- 09.00-2-7.jpg,data/raw_600/Unhealthy/unhealthy_130.jpg,"Dimapur, Nagaland",2023-02-02T09:00,"Dimapur, Nagaland_2023-02-02T09",53,84,3,2,13,5,103,Unhealthy,train
+unhealthy_136,Dimapur_UHFSG_2023-02-02- 09.00-2-60.jpg,data/raw_600/Unhealthy/unhealthy_136.jpg,"Dimapur, Nagaland",2023-02-02T09:00,"Dimapur, Nagaland_2023-02-02T09",53,84,3,2,13,5,103,Unhealthy,train
+unhealthy_021,MH_UH_2023-02-11-03.30-1-15.jpg,data/raw_600/Unhealthy/unhealthy_021.jpg,Mumbai,2023-02-11T15:30,Mumbai_2023-02-11T15,66.2,93.75,,20,91,98,154,Unhealthy,train
+unhealthy_083,MH_UH_2023-02-11-03.30-1-23.jpg,data/raw_600/Unhealthy/unhealthy_083.jpg,Mumbai,2023-02-11T15:30,Mumbai_2023-02-11T15,66.2,93.75,,20,91,98,154,Unhealthy,train
+unhealthy_090,MH_UH_2023-02-11-03.30-2.jpg,data/raw_600/Unhealthy/unhealthy_090.jpg,Mumbai,2023-02-11T15:30,Mumbai_2023-02-11T15,66.2,93.75,,20,91,98,154,Unhealthy,train
+unhealthy_098,MH_UH_2023-02-11-03.30-2-58.jpg,data/raw_600/Unhealthy/unhealthy_098.jpg,Mumbai,2023-02-11T15:30,Mumbai_2023-02-11T15,66.2,93.75,,20,91,98,154,Unhealthy,train
+unhealthy_124,MH_UH_2023-02-11-03.30-2-46.jpg,data/raw_600/Unhealthy/unhealthy_124.jpg,Mumbai,2023-02-11T15:30,Mumbai_2023-02-11T15,66.2,93.75,,20,91,98,154,Unhealthy,train
+unhealthy_131,MH_UH_2023-02-11-03.30-1-40.jpg,data/raw_600/Unhealthy/unhealthy_131.jpg,Mumbai,2023-02-11T15:30,Mumbai_2023-02-11T15,66.2,93.75,,20,91,98,154,Unhealthy,train
+unhealthy_135,MH_UH_2023-02-11-03.30-2-52.jpg,data/raw_600/Unhealthy/unhealthy_135.jpg,Mumbai,2023-02-11T15:30,Mumbai_2023-02-11T15,66.2,93.75,,20,91,98,154,Unhealthy,train
+unhealthy_011,BIR_UNH_VF_2023-02-02- 15.00-3-14.jpg,data/raw_600/Unhealthy/unhealthy_011.jpg,"Biratnagar, Nepal",2023-02-02T15:00,"Biratnagar, Nepal_2023-02-02T15",63.33,90.8,4.05,0.46,63.2,2.98,156,Unhealthy,train
+unhealthy_048,BIR_UNH_VF_2023-02-02- 15.00-2-76.jpg,data/raw_600/Unhealthy/unhealthy_048.jpg,"Biratnagar, Nepal",2023-02-02T15:00,"Biratnagar, Nepal_2023-02-02T15",63.33,90.8,4.05,0.46,63.2,2.98,156,Unhealthy,train
+unhealthy_082,BIR_UNH_VF_2023-02-02- 15.00-4-76.jpg,data/raw_600/Unhealthy/unhealthy_082.jpg,"Biratnagar, Nepal",2023-02-02T15:00,"Biratnagar, Nepal_2023-02-02T15",63.33,90.8,4.05,0.46,63.2,2.98,156,Unhealthy,train
+unhealthy_114,BIR_UNH_VF_2023-02-02- 15.00-3-18.jpg,data/raw_600/Unhealthy/unhealthy_114.jpg,"Biratnagar, Nepal",2023-02-02T15:00,"Biratnagar, Nepal_2023-02-02T15",63.33,90.8,4.05,0.46,63.2,2.98,156,Unhealthy,train
+unhealthy_125,BIR_UNH_VF_2023-02-02- 15.00-3-49.jpg,data/raw_600/Unhealthy/unhealthy_125.jpg,"Biratnagar, Nepal",2023-02-02T15:00,"Biratnagar, Nepal_2023-02-02T15",63.33,90.8,4.05,0.46,63.2,2.98,156,Unhealthy,train
+unhealthy_137,BIR_UNH_VF_2023-02-02- 15.00-4-13.jpg,data/raw_600/Unhealthy/unhealthy_137.jpg,"Biratnagar, Nepal",2023-02-02T15:00,"Biratnagar, Nepal_2023-02-02T15",63.33,90.8,4.05,0.46,63.2,2.98,156,Unhealthy,train
+unhealthy_008,TN_UnFSG_2023-03-02-08.30-2-46.jpg,data/raw_600/Unhealthy/unhealthy_008.jpg,Tamil Nadu,2023-03-02T08:30,Tamil Nadu_2023-03-02T08,69,106,22,358,8,26,119,Unhealthy,train
+unhealthy_054,TN_UnFSG_2023-03-02-08.30-1-86.jpg,data/raw_600/Unhealthy/unhealthy_054.jpg,Tamil Nadu,2023-03-02T08:30,Tamil Nadu_2023-03-02T08,69,106,22,358,8,26,119,Unhealthy,train
+unhealthy_058,TN_UnFSG_2023-03-02-08.30-2-6.jpg,data/raw_600/Unhealthy/unhealthy_058.jpg,Tamil Nadu,2023-03-02T08:30,Tamil Nadu_2023-03-02T08,69,106,22,358,8,26,119,Unhealthy,train
+unhealthy_095,TN_UnFSG_2023-03-02-08.30-2-211.jpg,data/raw_600/Unhealthy/unhealthy_095.jpg,Tamil Nadu,2023-03-02T08:30,Tamil Nadu_2023-03-02T08,69,106,22,358,8,26,119,Unhealthy,train
+unhealthy_107,TN_UnFSG_2023-03-02-08.30-2-196.jpg,data/raw_600/Unhealthy/unhealthy_107.jpg,Tamil Nadu,2023-03-02T08:30,Tamil Nadu_2023-03-02T08,69,106,22,358,8,26,119,Unhealthy,train
+unhealthy_121,TN_UnFSG_2023-03-02-08.30-2-116.jpg,data/raw_600/Unhealthy/unhealthy_121.jpg,Tamil Nadu,2023-03-02T08:30,Tamil Nadu_2023-03-02T08,69,106,22,358,8,26,119,Unhealthy,train
+unhealthy_013,UP_UN_2023-03-01-08.30-1-333.jpg,data/raw_600/Unhealthy/unhealthy_013.jpg,"Knowledge park, Greater Noida",2023-03-01T08:30,"Knowledge park, Greater Noida_2023-03-01T08",35,345,22,42,2,25,199,Unhealthy,train
+unhealthy_049,UP_UN_2023-03-01-08.30-1-201.jpg,data/raw_600/Unhealthy/unhealthy_049.jpg,"Knowledge park, Greater Noida",2023-03-01T08:30,"Knowledge park, Greater Noida_2023-03-01T08",35,345,22,42,2,25,199,Unhealthy,train
+unhealthy_086,UP_UN_2023-03-01-08.30-1-1.jpg,data/raw_600/Unhealthy/unhealthy_086.jpg,"Knowledge park, Greater Noida",2023-03-01T08:30,"Knowledge park, Greater Noida_2023-03-01T08",35,345,22,42,2,25,199,Unhealthy,train
+unhealthy_089,UP_UN_2023-03-01-08.30-1-85.jpg,data/raw_600/Unhealthy/unhealthy_089.jpg,"Knowledge park, Greater Noida",2023-03-01T08:30,"Knowledge park, Greater Noida_2023-03-01T08",35,345,22,42,2,25,199,Unhealthy,train
+unhealthy_092,UP_UN_2023-03-01-08.30-1-377.jpg,data/raw_600/Unhealthy/unhealthy_092.jpg,"Knowledge park, Greater Noida",2023-03-01T08:30,"Knowledge park, Greater Noida_2023-03-01T08",35,345,22,42,2,25,199,Unhealthy,train
+unhealthy_146,UP_UN_2023-03-01-08.30-1-53.jpg,data/raw_600/Unhealthy/unhealthy_146.jpg,"Knowledge park, Greater Noida",2023-03-01T08:30,"Knowledge park, Greater Noida_2023-03-01T08",35,345,22,42,2,25,199,Unhealthy,train
+unhealthy_002,BIR_UNH_VF_2023-02-02- 12.00-3-11.jpg,data/raw_600/Unhealthy/unhealthy_002.jpg,"Biratnagar, Nepal",2023-02-02T12:00,"Biratnagar, Nepal_2023-02-02T12",70.08,100.82,4.4,0.49,58.89,1.04,158,Unhealthy,train
+unhealthy_005,BIR_UNH_VF_2023-02-02- 12.00-1-25.jpg,data/raw_600/Unhealthy/unhealthy_005.jpg,"Biratnagar, Nepal",2023-02-02T12:00,"Biratnagar, Nepal_2023-02-02T12",70.08,100.82,4.4,0.49,58.89,1.04,158,Unhealthy,train
+unhealthy_007,BIR_UNH_VF_2023-02-02- 12.00-2-20.jpg,data/raw_600/Unhealthy/unhealthy_007.jpg,"Biratnagar, Nepal",2023-02-02T12:00,"Biratnagar, Nepal_2023-02-02T12",70.08,100.82,4.4,0.49,58.89,1.04,158,Unhealthy,train
+unhealthy_039,BIR_UNH_VF_2023-02-02- 12.00-3-31.jpg,data/raw_600/Unhealthy/unhealthy_039.jpg,"Biratnagar, Nepal",2023-02-02T12:00,"Biratnagar, Nepal_2023-02-02T12",70.08,100.82,4.4,0.49,58.89,1.04,158,Unhealthy,train
+unhealthy_059,BIR_UNH_VF_2023-02-02- 12.00-2-60.jpg,data/raw_600/Unhealthy/unhealthy_059.jpg,"Biratnagar, Nepal",2023-02-02T12:00,"Biratnagar, Nepal_2023-02-02T12",70.08,100.82,4.4,0.49,58.89,1.04,158,Unhealthy,train
+unhealthy_150,BIR_UNH_VF_2023-02-02- 12.00-3-51.jpg,data/raw_600/Unhealthy/unhealthy_150.jpg,"Biratnagar, Nepal",2023-02-02T12:00,"Biratnagar, Nepal_2023-02-02T12",70.08,100.82,4.4,0.49,58.89,1.04,158,Unhealthy,train
+unhealthy_023,UP_UHFSG_2023-02-08-08.30-1-97.jpg,data/raw_600/Unhealthy/unhealthy_023.jpg,"Knowledge park, Greater Noida",2023-02-08T08:30,"Knowledge park, Greater Noida_2023-02-08T08",34,199,16,28,2,47,133,Unhealthy,train
+unhealthy_056,UP_UHFSG_2023-02-08-08.30-2.jpg,data/raw_600/Unhealthy/unhealthy_056.jpg,"Knowledge park, Greater Noida",2023-02-08T08:30,"Knowledge park, Greater Noida_2023-02-08T08",34,199,16,28,2,47,133,Unhealthy,train
+unhealthy_062,UP_UHFSG_2023-02-08-08.30-1-107.jpg,data/raw_600/Unhealthy/unhealthy_062.jpg,"Knowledge park, Greater Noida",2023-02-08T08:30,"Knowledge park, Greater Noida_2023-02-08T08",34,199,16,28,2,47,133,Unhealthy,train
+unhealthy_084,UP_UHFSG_2023-02-08-08.30-1-14.jpg,data/raw_600/Unhealthy/unhealthy_084.jpg,"Knowledge park, Greater Noida",2023-02-08T08:30,"Knowledge park, Greater Noida_2023-02-08T08",34,199,16,28,2,47,133,Unhealthy,train
+unhealthy_091,UP_UHFSG_2023-02-08-08.30-1-102.jpg,data/raw_600/Unhealthy/unhealthy_091.jpg,"Knowledge park, Greater Noida",2023-02-08T08:30,"Knowledge park, Greater Noida_2023-02-08T08",34,199,16,28,2,47,133,Unhealthy,train
+unhealthy_140,UP_UHFSG_2023-02-08-08.30-1-57.jpg,data/raw_600/Unhealthy/unhealthy_140.jpg,"Knowledge park, Greater Noida",2023-02-08T08:30,"Knowledge park, Greater Noida_2023-02-08T08",34,199,16,28,2,47,133,Unhealthy,train
+unhealthy_001,MH_UnFSG_2023-03-10-16.00-1-276.jpg,data/raw_600/Unhealthy/unhealthy_001.jpg,Mumbai,2023-03-10T16:00,Mumbai_2023-03-10T16,72,108,,,,63,141,Unhealthy,train
+unhealthy_018,MH_UnFSG_2023-03-10-16.00-1-421.jpg,data/raw_600/Unhealthy/unhealthy_018.jpg,Mumbai,2023-03-10T16:00,Mumbai_2023-03-10T16,72,108,,,,63,141,Unhealthy,train
+unhealthy_073,MH_UnFSG_2023-03-10-16.00-1-256.jpg,data/raw_600/Unhealthy/unhealthy_073.jpg,Mumbai,2023-03-10T16:00,Mumbai_2023-03-10T16,72,108,,,,63,141,Unhealthy,train
+unhealthy_103,MH_UnFSG_2023-03-10-16.00-1-16.jpg,data/raw_600/Unhealthy/unhealthy_103.jpg,Mumbai,2023-03-10T16:00,Mumbai_2023-03-10T16,72,108,,,,63,141,Unhealthy,train
+unhealthy_144,MH_UnFSG_2023-03-10-16.00-1-136.jpg,data/raw_600/Unhealthy/unhealthy_144.jpg,Mumbai,2023-03-10T16:00,Mumbai_2023-03-10T16,72,108,,,,63,141,Unhealthy,train
+unhealthy_006,BENGR_UHFSG_2023-02-03-08.30-1-25.jpg,data/raw_600/Unhealthy/unhealthy_006.jpg,Bengaluru,2023-02-03T08:30,Bengaluru_2023-02-03T08,76,137,3,228,55,23,136,Unhealthy,train
+unhealthy_066,BENGR_UHFSG_2023-02-05-08.30-1-3.jpg,data/raw_600/Unhealthy/unhealthy_066.jpg,Bengaluru,2023-02-03T08:30,Bengaluru_2023-02-03T08,54,111,7,319,39,29,111,Unhealthy,train
+unhealthy_088,BENGR_UHFSG_2023-02-05-08.30-1-19.jpg,data/raw_600/Unhealthy/unhealthy_088.jpg,Bengaluru,2023-02-03T08:30,Bengaluru_2023-02-03T08,54,111,7,319,39,29,111,Unhealthy,train
+unhealthy_117,BENGR_UHFSG_2023-02-03-08.30-1-36.jpg,data/raw_600/Unhealthy/unhealthy_117.jpg,Bengaluru,2023-02-03T08:30,Bengaluru_2023-02-03T08,76,137,3,228,55,23,136,Unhealthy,train
+unhealthy_127,BENGR_UHFSG_2023-02-05-08.30-1-32.jpg,data/raw_600/Unhealthy/unhealthy_127.jpg,Bengaluru,2023-02-03T08:30,Bengaluru_2023-02-03T08,54,111,7,319,39,29,111,Unhealthy,train
+unhealthy_033,BIR_UNFSG_VF_2023-02-03-15.00-2-42.jpg,data/raw_600/Unhealthy/unhealthy_033.jpg,"Biratnagar, Nepal",2023-02-03T15:00,"Biratnagar, Nepal_2023-02-03T15",47.96,68.92,2.8,0.41,65.57,2.51,141,Unhealthy,val
+unhealthy_047,BIR_UNFSG_VF_2023-02-03-15.00-3-12.jpg,data/raw_600/Unhealthy/unhealthy_047.jpg,"Biratnagar, Nepal",2023-02-03T15:00,"Biratnagar, Nepal_2023-02-03T15",47.96,68.92,2.8,0.41,65.57,2.51,141,Unhealthy,val
+unhealthy_065,BIR_UNFSG_VF_2023-02-03-15.00-1-26.jpg,data/raw_600/Unhealthy/unhealthy_065.jpg,"Biratnagar, Nepal",2023-02-03T15:00,"Biratnagar, Nepal_2023-02-03T15",47.96,68.92,2.8,0.41,65.57,2.51,141,Unhealthy,val
+unhealthy_071,BIR_UNFSG_VF_2023-02-03-15.00-1-31.jpg,data/raw_600/Unhealthy/unhealthy_071.jpg,"Biratnagar, Nepal",2023-02-03T15:00,"Biratnagar, Nepal_2023-02-03T15",47.96,68.92,2.8,0.41,65.57,2.51,141,Unhealthy,val
+unhealthy_129,BIR_UNFSG_VF_2023-02-03-15.00-1-6.jpg,data/raw_600/Unhealthy/unhealthy_129.jpg,"Biratnagar, Nepal",2023-02-03T15:00,"Biratnagar, Nepal_2023-02-03T15",47.96,68.92,2.8,0.41,65.57,2.51,141,Unhealthy,val
+unhealthy_079,BIR_UH_2023-03-16-12.30-4-330.jpg,data/raw_600/Unhealthy/unhealthy_079.jpg,"Biratnagar, Nepal",2023-03-16T12:30,"Biratnagar, Nepal_2023-03-16T12",65.89,95.23,3.5,0.36,78.31,1.03,154,Unhealthy,train
+unhealthy_133,BIR_UH_2023-03-16-12.30-4-309.jpg,data/raw_600/Unhealthy/unhealthy_133.jpg,"Biratnagar, Nepal",2023-03-16T12:30,"Biratnagar, Nepal_2023-03-16T12",65.89,95.23,3.5,0.36,78.31,1.03,154,Unhealthy,train
+unhealthy_141,BIR_UH_2023-03-16-12.30-3-85.jpg,data/raw_600/Unhealthy/unhealthy_141.jpg,"Biratnagar, Nepal",2023-03-16T12:30,"Biratnagar, Nepal_2023-03-16T12",65.89,95.23,3.5,0.36,78.31,1.03,154,Unhealthy,train
+unhealthy_143,BIR_UH_2023-03-16-12.30-2-57.jpg,data/raw_600/Unhealthy/unhealthy_143.jpg,"Biratnagar, Nepal",2023-03-16T12:30,"Biratnagar, Nepal_2023-03-16T12",65.89,95.23,3.5,0.36,78.31,1.03,154,Unhealthy,train
+unhealthy_148,BIR_UH_2023-03-16-12.30-1-43.jpg,data/raw_600/Unhealthy/unhealthy_148.jpg,"Biratnagar, Nepal",2023-03-16T12:30,"Biratnagar, Nepal_2023-03-16T12",65.89,95.23,3.5,0.36,78.31,1.03,154,Unhealthy,train
+unhealthy_012,MH_UH_2023-02-14-11.30-1-13.jpg,data/raw_600/Unhealthy/unhealthy_012.jpg,Mumbai,2023-02-14T11:30,Mumbai_2023-02-14T11,78.8,169,,0,25,26,160,Unhealthy,test
+unhealthy_069,MH_UH_2023-02-14-11.30-1-68.jpg,data/raw_600/Unhealthy/unhealthy_069.jpg,Mumbai,2023-02-14T11:30,Mumbai_2023-02-14T11,78.8,169,,0,25,26,160,Unhealthy,test
+unhealthy_126,MH_UH_2023-02-14-11.30-1-51.jpg,data/raw_600/Unhealthy/unhealthy_126.jpg,Mumbai,2023-02-14T11:30,Mumbai_2023-02-14T11,78.8,169,,0,25,26,160,Unhealthy,test
+unhealthy_149,MH_UH_2023-02-14-11.30-1-44.jpg,data/raw_600/Unhealthy/unhealthy_149.jpg,Mumbai,2023-02-14T11:30,Mumbai_2023-02-14T11,78.8,169,,0,25,26,160,Unhealthy,test
+unhealthy_061,TN_UN_2023-03-06-09.00-2-71.jpg,data/raw_600/Unhealthy/unhealthy_061.jpg,Tamil Nadu,2023-03-06T09:00,Tamil Nadu_2023-03-06T09,111,169,24,398,19,18,161,Unhealthy,train
+unhealthy_106,TN_UN_2023-03-06-09.00-1-116.jpg,data/raw_600/Unhealthy/unhealthy_106.jpg,Tamil Nadu,2023-03-06T09:00,Tamil Nadu_2023-03-06T09,111,169,24,398,19,18,161,Unhealthy,train
+unhealthy_113,TN_UN_2023-03-06-09.00-1-121.jpg,data/raw_600/Unhealthy/unhealthy_113.jpg,Tamil Nadu,2023-03-06T09:00,Tamil Nadu_2023-03-06T09,111,169,24,398,19,18,161,Unhealthy,train
+unhealthy_120,TN_UN_2023-03-06-09.00-1-226.jpg,data/raw_600/Unhealthy/unhealthy_120.jpg,Tamil Nadu,2023-03-06T09:00,Tamil Nadu_2023-03-06T09,111,169,24,398,19,18,161,Unhealthy,train
+unhealthy_009,BIR_UNH_VF_2023-02-02- 1700-3-73.jpg,data/raw_600/Unhealthy/unhealthy_009.jpg,"Biratnagar, Nepal",2023-02-02T17:00,"Biratnagar, Nepal_2023-02-02T17",67.06,95.93,3.35,0.52,52.38,6.49,156,Unhealthy,train
+unhealthy_014,BRI_Un_2023-02-02-1700-4.jpg,data/raw_600/Unhealthy/unhealthy_014.jpg,"Biratnagar, Nepal",2023-02-02T17:00,"Biratnagar, Nepal_2023-02-02T17",67.06,95.93,3.35,0.52,52.38,6.49,156,Unhealthy,train
+unhealthy_123,BIR_UNH_VF_2023-02-02- 1700-2-32.jpg,data/raw_600/Unhealthy/unhealthy_123.jpg,"Biratnagar, Nepal",2023-02-02T17:00,"Biratnagar, Nepal_2023-02-02T17",67.06,95.93,3.35,0.52,52.38,6.49,156,Unhealthy,train
+unhealthy_076,UP_UHFSG_2023-03-06-11.30-1.jpg,data/raw_600/Unhealthy/unhealthy_076.jpg,"Knowledge park, Greater Noida",2023-03-06T11:30,"Knowledge park, Greater Noida_2023-03-06T11",100,185,30,28,8,44,104,Unhealthy,train
+unhealthy_104,UP_UHFSG_2023-03-06-11.30-1-473.jpg,data/raw_600/Unhealthy/unhealthy_104.jpg,"Knowledge park, Greater Noida",2023-03-06T11:30,"Knowledge park, Greater Noida_2023-03-06T11",100,185,30,28,8,44,104,Unhealthy,train
+unhealthy_118,UP_UHFSG_2023-03-06-11.30-1-197.jpg,data/raw_600/Unhealthy/unhealthy_118.jpg,"Knowledge park, Greater Noida",2023-03-06T11:30,"Knowledge park, Greater Noida_2023-03-06T11",100,185,30,28,8,44,104,Unhealthy,train
+unhealthy_032,MH_UH_2023-02-02- 09.30-1-27.jpg,data/raw_600/Unhealthy/unhealthy_032.jpg,Mumbai,2023-02-02T09:30,Mumbai_2023-02-02T09,115.8,188.5,,,25.3,9.5,182,Unhealthy,train
+unhealthy_074,MH_UH_2023-02-02- 09.30-1-12.jpg,data/raw_600/Unhealthy/unhealthy_074.jpg,Mumbai,2023-02-02T09:30,Mumbai_2023-02-02T09,115.8,188.5,,,25.3,9.5,182,Unhealthy,train
+unhealthy_108,MH_UH_2023-02-02- 09.30-1-10.jpg,data/raw_600/Unhealthy/unhealthy_108.jpg,Mumbai,2023-02-02T09:30,Mumbai_2023-02-02T09,115.8,188.5,,,25.3,9.5,182,Unhealthy,train
+unhealthy_026,MH_UN_2023-03-02-08.00-1-211.jpg,data/raw_600/Unhealthy/unhealthy_026.jpg,Mumbai,2023-03-02T08:00,Mumbai_2023-03-02T08,305,193,,100,8,119,156,Unhealthy,train
+unhealthy_050,MH_UN_2023-03-02-08.00-1-196.jpg,data/raw_600/Unhealthy/unhealthy_050.jpg,Mumbai,2023-03-02T08:00,Mumbai_2023-03-02T08,305,193,,100,8,119,156,Unhealthy,train
+unhealthy_134,MH_UN_2023-03-02-08.00-1-151.jpg,data/raw_600/Unhealthy/unhealthy_134.jpg,Mumbai,2023-03-02T08:00,Mumbai_2023-03-02T08,305,193,,100,8,119,156,Unhealthy,train
+unhealthy_029,MH_UH_2023-02-10-14.30-1-21.jpg,data/raw_600/Unhealthy/unhealthy_029.jpg,Mumbai,2023-02-10T14:30,Mumbai_2023-02-10T14,180,181,,24,97,106,160,Unhealthy,test
+unhealthy_072,MH_UH_2023-02-10-14.30-1-70.jpg,data/raw_600/Unhealthy/unhealthy_072.jpg,Mumbai,2023-02-10T14:30,Mumbai_2023-02-10T14,180,181,,24,97,106,160,Unhealthy,test
+unhealthy_087,MH_UH_2023-02-10-14.30-1-102.jpg,data/raw_600/Unhealthy/unhealthy_087.jpg,Mumbai,2023-02-10T14:30,Mumbai_2023-02-10T14,180,181,,24,97,106,160,Unhealthy,test
+unhealthy_010,TN_UnFSG_2023-03-08-08.30-1-291.jpg,data/raw_600/Unhealthy/unhealthy_010.jpg,Tamil Nadu,2023-03-08T08:30,Tamil Nadu_2023-03-08T08,71,111,20,407,10,22,121,Unhealthy,val
+unhealthy_080,TN_UnFSG_2023-03-08-08.30-1-281.jpg,data/raw_600/Unhealthy/unhealthy_080.jpg,Tamil Nadu,2023-03-08T08:30,Tamil Nadu_2023-03-08T08,71,111,20,407,10,22,121,Unhealthy,val
+unhealthy_101,TN_UnFSG_2023-03-08-08.30-1-161.jpg,data/raw_600/Unhealthy/unhealthy_101.jpg,Tamil Nadu,2023-03-08T08:30,Tamil Nadu_2023-03-08T08,71,111,20,407,10,22,121,Unhealthy,val
+unhealthy_027,BIR_UNH_VF_2023-02-03- 10.00-3-40.jpg,data/raw_600/Unhealthy/unhealthy_027.jpg,"Biratnagar, Nepal",2023-02-03T10:00,"Biratnagar, Nepal_2023-02-03T10",68.92,98.72,2.91,0.58,51.38,2.69,163,Unhealthy,train
+unhealthy_063,BIR_UNH_VF_2023-02-03- 10.00-1-16.jpg,data/raw_600/Unhealthy/unhealthy_063.jpg,"Biratnagar, Nepal",2023-02-03T10:00,"Biratnagar, Nepal_2023-02-03T10",68.92,98.72,2.91,0.58,51.38,2.69,163,Unhealthy,train
+unhealthy_067,BIR_UNH_VF_2023-02-03- 10.00-1-24.jpg,data/raw_600/Unhealthy/unhealthy_067.jpg,"Biratnagar, Nepal",2023-02-03T10:00,"Biratnagar, Nepal_2023-02-03T10",68.92,98.72,2.91,0.58,51.38,2.69,163,Unhealthy,train
+unhealthy_045,BENGR_UnFSG_2023-03-08-08.30-1-486.jpg,data/raw_600/Unhealthy/unhealthy_045.jpg,Bengaluru,2023-03-08T08:30,Bengaluru_2023-03-08T08,49,90,9,204,31,25,106,Unhealthy,train
+unhealthy_132,BENGR_UnFSG_2023-03-08-08.30-1-351.jpg,data/raw_600/Unhealthy/unhealthy_132.jpg,Bengaluru,2023-03-08T08:30,Bengaluru_2023-03-08T08,49,90,9,204,31,25,106,Unhealthy,train
+unhealthy_142,BENGR_UnFSG_2023-03-08-08.30-1-491.jpg,data/raw_600/Unhealthy/unhealthy_142.jpg,Bengaluru,2023-03-08T08:30,Bengaluru_2023-03-08T08,49,90,9,204,31,25,106,Unhealthy,train
+unhealthy_055,MH_UnFSG_2023-03-08-11.00-1-331.jpg,data/raw_600/Unhealthy/unhealthy_055.jpg,Mumbai,2023-03-08T11:00,Mumbai_2023-03-08T11,287,177,,,,85,124,Unhealthy,train
+unhealthy_105,MH_UnFSG_2023-03-08-11.00-1-306.jpg,data/raw_600/Unhealthy/unhealthy_105.jpg,Mumbai,2023-03-08T11:00,Mumbai_2023-03-08T11,287,177,,,,85,124,Unhealthy,train
+unhealthy_046,MH_UN_2023-03-16-11.00-1-8.jpg,data/raw_600/Unhealthy/unhealthy_046.jpg,Mumbai,2023-03-16T11:00,Mumbai_2023-03-16T11,231,147,10,30,44,33,159,Unhealthy,train
+unhealthy_068,MH_UN_2023-03-16-11.00-8.jpg,data/raw_600/Unhealthy/unhealthy_068.jpg,Mumbai,2023-03-16T11:00,Mumbai_2023-03-16T11,231,147,10,30,44,33,159,Unhealthy,train
+unhealthy_100,TN_UnFSG_2023-03-03-09.00-2-116.jpg,data/raw_600/Unhealthy/unhealthy_100.jpg,Tamil Nadu,2023-03-03T09:00,Tamil Nadu_2023-03-03T09,70,113,20,409,21,18,121,Unhealthy,train
+unhealthy_115,TN_UnFSG_2023-03-03-09.00-2-276.jpg,data/raw_600/Unhealthy/unhealthy_115.jpg,Tamil Nadu,2023-03-03T09:00,Tamil Nadu_2023-03-03T09,70,113,20,409,21,18,121,Unhealthy,train
+unhealthy_053,UP_UHFSG_2023-02-15-08.30-6.jpg,data/raw_600/Unhealthy/unhealthy_053.jpg,"Knowledge park, Greater Noida",2023-02-15T08:30,"Knowledge park, Greater Noida_2023-02-15T08",134,160,20,60,2,50,134,Unhealthy,train
+unhealthy_064,UP_UHFSG_2023-02-15-08.30-5.jpg,data/raw_600/Unhealthy/unhealthy_064.jpg,"Knowledge park, Greater Noida",2023-02-15T08:30,"Knowledge park, Greater Noida_2023-02-15T08",134,160,20,60,2,50,134,Unhealthy,train
+unhealthy_110,TN_UnFSG_2023-03-01-08.30-1-241.jpg,data/raw_600/Unhealthy/unhealthy_110.jpg,Tamil Nadu,2023-03-01T08:30,Tamil Nadu_2023-03-01T08,60,98,15,333,19,17,111,Unhealthy,test
+unhealthy_145,TN_UnFSG_2023-03-01-08.30-1-181.jpg,data/raw_600/Unhealthy/unhealthy_145.jpg,Tamil Nadu,2023-03-01T08:30,Tamil Nadu_2023-03-01T08,60,98,15,333,19,17,111,Unhealthy,test
+unhealthy_042,TN_UHFSG_2023-02-10-08.30-1-42.jpg,data/raw_600/Unhealthy/unhealthy_042.jpg,Tamil Nadu,2023-02-10T08:30,Tamil Nadu_2023-02-10T08,55,86,14,8,21,3,105,Unhealthy,val
+unhealthy_078,TN_UHFSG_2023-02-10-08.30-1-29.jpg,data/raw_600/Unhealthy/unhealthy_078.jpg,Tamil Nadu,2023-02-10T08:30,Tamil Nadu_2023-02-10T08,55,86,14,8,21,3,105,Unhealthy,val
+unhealthy_041,MH_UH_2023-02-18-11.00-1-49.jpg,data/raw_600/Unhealthy/unhealthy_041.jpg,Mumbai,2023-02-18T11:00,Mumbai_2023-02-18T11,277,166,,24,41,,151,Unhealthy,train
+unhealthy_051,MH_UH_2023-02-18-11.00-1-16.jpg,data/raw_600/Unhealthy/unhealthy_051.jpg,Mumbai,2023-02-18T11:00,Mumbai_2023-02-18T11,277,166,,24,41,,151,Unhealthy,train
+unhealthy_016,MH_UnFSG_2023-02-17-19.00-2-8.jpg,data/raw_600/Unhealthy/unhealthy_016.jpg,Mumbai,2023-02-17T19:00,Mumbai_2023-02-17T19,86,122,,0,82,,145,Unhealthy,train
+unhealthy_034,MH_UnFSG_2023-02-17-19.00-2-33.jpg,data/raw_600/Unhealthy/unhealthy_034.jpg,Mumbai,2023-02-17T19:00,Mumbai_2023-02-17T19,86,122,,0,82,,145,Unhealthy,train
+unhealthy_020,MH_UH_2023-02-19-12.00-1-60.jpg,data/raw_600/Unhealthy/unhealthy_020.jpg,Mumbai,2023-02-19T12:00,Mumbai_2023-02-19T12,308,187,,,72,,160,Unhealthy,train
+unhealthy_043,MH_UH_2023-02-19-12.00-1-59.jpg,data/raw_600/Unhealthy/unhealthy_043.jpg,Mumbai,2023-02-19T12:00,Mumbai_2023-02-19T12,308,187,,,72,,160,Unhealthy,train
+unhealthy_085,MH_UN_2023-03-15-15.00-1-92.jpg,data/raw_600/Unhealthy/unhealthy_085.jpg,Mumbai,2023-03-15T15:00,Mumbai_2023-03-15T15,193,466,8,39,225,61,162,Unhealthy,train
+unhealthy_102,MH_UN_2023-03-15-15.00-1-162.jpg,data/raw_600/Unhealthy/unhealthy_102.jpg,Mumbai,2023-03-15T15:00,Mumbai_2023-03-15T15,193,466,8,39,225,61,162,Unhealthy,train
+unhealthy_004,MH_UnFSG_2023-02-15-10.30-1-5.jpg,data/raw_600/Unhealthy/unhealthy_004.jpg,Mumbai,2023-02-15T10:00,Mumbai_2023-02-15T10,334,276,,77,14,160,143,Unhealthy,test
+unhealthy_122,MH_UnFSG_2023-02-15-10.30-1-27.jpg,data/raw_600/Unhealthy/unhealthy_122.jpg,Mumbai,2023-02-15T10:00,Mumbai_2023-02-15T10,334,276,,77,14,160,143,Unhealthy,test
+unhealthy_036,MH_UN_2023-03-12-13.00-1-393.jpg,data/raw_600/Unhealthy/unhealthy_036.jpg,Mumbai,2023-03-12T13:00,Mumbai_2023-03-12T13,217,122,,,,63,156,Unhealthy,val
+unhealthy_044,MH_UN_2023-03-12-13.00-1-365.jpg,data/raw_600/Unhealthy/unhealthy_044.jpg,Mumbai,2023-03-12T13:00,Mumbai_2023-03-12T13,217,122,,,,63,156,Unhealthy,val
+unhealthy_028,DEL_UnH_2023-02-15-11.30-2-38.jpg,data/raw_600/Unhealthy/unhealthy_028.jpg,"ITO, Delhi",2023-02-15T11:30,"ITO, Delhi_2023-02-15T11",287,180,20,52,42,66,179,Unhealthy,train
+unhealthy_052,MH_UH_2023-02-03- 09.30-1-48.jpg,data/raw_600/Unhealthy/unhealthy_052.jpg,Mumbai,2023-02-03T09:30,Mumbai_2023-02-03T09,132,185,10,77,14,1,162,Unhealthy,train
+unhealthy_109,BRI_Un_2023-02-09-08.00-11.jpg,data/raw_600/Unhealthy/unhealthy_109.jpg,"Biratnagar, Nepal",2023-02-09T08:00,"Biratnagar, Nepal_2023-02-09T08",112.46,163.45,3.84,0.96,31.17,18.78,171,Unhealthy,train
+unhealthy_038,MH_UnFSG_2023-03-18-11.00-1-358.jpg,data/raw_600/Unhealthy/unhealthy_038.jpg,Mumbai,2023-03-18T11:00,Mumbai_2023-03-18T11,143,114,7,1,73,87,114,Unhealthy,train
+unhealthy_017,TN_UnFSG_2023-03-09-09.00-2-171.jpg,data/raw_600/Unhealthy/unhealthy_017.jpg,Tamil Nadu,2023-03-09T09:00,Tamil Nadu_2023-03-09T09,84,121,21,235,7,29,134,Unhealthy,train
+unhealthy_057,TN_UHFSG_2023-02-02- 09.00-1-11.jpg,data/raw_600/Unhealthy/unhealthy_057.jpg,Tamil Nadu,2023-02-02T09:00,Tamil Nadu_2023-02-02T09,51,91,6,1,18,12,107,Unhealthy,train

@@ -33,22 +33,24 @@ class StratifiedAntiLeakageSplitter:
         for cls_label in sorted(by_class.keys()):
             groups = list(by_class[cls_label].items())
             rng.shuffle(groups)
+            # Urutkan dari grup terbesar ke terkecil (bin-packing) agar pembagian akurat
+            groups.sort(key=lambda kv: len(kv[1]), reverse=True)
 
             total_items = sum(len(items) for _, items in groups)
-            target_train = round(total_items * self._cfg.train_ratio)
-            target_val = round(total_items * self._cfg.val_ratio)
+            targets = {
+                "train": max(total_items * self._cfg.train_ratio, 1.0),
+                "val": max(total_items * self._cfg.val_ratio, 1.0),
+                "test": max(total_items * self._cfg.test_ratio, 1.0),
+            }
+            counts = {"train": 0, "val": 0, "test": 0}
 
-            train_n = 0
-            val_n = 0
             for _, group_rows in groups:
-                if train_n < target_train:
-                    split_name = "train"
-                    train_n += len(group_rows)
-                elif val_n < target_val:
-                    split_name = "val"
-                    val_n += len(group_rows)
-                else:
-                    split_name = "test"
+                # Pilih split dengan defisit rasio terbesar (prioritaskan test/val jika seri)
+                split_name = max(
+                    ("test", "val", "train"),
+                    key=lambda s: (targets[s] - counts[s]) / targets[s],
+                )
+                counts[split_name] += len(group_rows)
 
                 for item in group_rows:
                     item["split"] = split_name

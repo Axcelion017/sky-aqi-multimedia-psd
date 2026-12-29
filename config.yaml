@@ -98,15 +98,16 @@ features:
       - "relative_humidity_2m"
       - "precipitation"
       - "temperature_2m"
-    # Koordinat kota utama dataset India & Nepal (dapat ditambah sesuai manifest)
+    # Koordinat eksak 8 lokasi di IND_and_Nep_AQI_Dataset.csv (+ Jakarta untuk uji OOB Indonesia)
     city_coordinates:
-      "Delhi": [28.6139, 77.2090]
-      "Bengaluru": [12.9716, 77.5946]
-      "Mumbai": [19.0760, 72.8777]
-      "Kolkata": [22.5726, 88.3639]
-      "Tamil Nadu": [13.0827, 80.2707]
-      "Biratnagar": [26.4525, 87.2718]
-      "Kathmandu": [27.7172, 85.3240]
+      "ITO, Delhi": [28.6289, 77.2405]
+      "Bengaluru": [12.9562, 77.7019]
+      "Mumbai": [19.2288, 72.8541]
+      "Tamil Nadu": [12.8231, 79.9612]
+      "Knowledge park, Greater Noida": [28.4744, 77.5040]
+      "New Ind Town, Faridabad": [28.3974, 77.2932]
+      "Dimapur, Nagaland": [25.9091, 93.7266]
+      "Biratnagar, Nepal": [26.4525, 87.2718]
       "Jakarta": [-6.2088, 106.8456]
 
 ispu:

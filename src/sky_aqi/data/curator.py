@@ -75,8 +75,8 @@ class KaggleAQICurator:
                     shutil.copy2(src_path, dst_path)
 
                 sensor = sensor_lookup.get(src_path.name, {})
-                city = str(sensor.get("Location") or sensor.get("City") or self._infer_city(src_path))
-                dt_iso = str(sensor.get("Datetime") or sensor.get("Date") or "")
+                city = str(sensor.get("Location") or sensor.get("City") or self._infer_city(src_path)).strip()
+                dt_iso = self._parse_datetime_iso(sensor)
                 group_key = f"{city}_{dt_iso[:13]}" if dt_iso else image_id
 
                 rows.append(
@@ -127,7 +127,30 @@ class KaggleAQICurator:
         return "Unknown"
 
     @staticmethod
+    def _parse_datetime_iso(sensor: dict[str, Any]) -> str:
+        """Bangun ISO datetime ``YYYY-MM-DDTHH:MM`` dari kolom Year/Month/Day/Hour Kaggle CSV."""
+        direct = str(sensor.get("Datetime") or sensor.get("Date") or "").strip()
+        if direct:
+            return direct
+        y, m, d = sensor.get("Year"), sensor.get("Month"), sensor.get("Day")
+        if not (y and m and d):
+            return ""
+        hour_raw = str(sensor.get("Hour") or "12:00").strip()
+        parts = hour_raw.split(":")
+        try:
+            hh = int(float(parts[0]))
+            mm = int(float(parts[1])) if len(parts) > 1 else 0
+            return f"{int(float(y)):04d}-{int(float(m)):02d}-{int(float(d)):02d}T{hh:02d}:{mm:02d}"
+        except (TypeError, ValueError):
+            return ""
+
+    @staticmethod
     def _find_sensor_csv(source_dir: Path) -> Path | None:
+        # Prioritaskan IND_and_Nep_AQI_Dataset.csv di source_dir atau parent-nya (Combined_Dataset/)
+        for search_root in (source_dir, source_dir.parent):
+            preferred = search_root / "IND_and_Nep_AQI_Dataset.csv"
+            if preferred.exists():
+                return preferred
         for candidate in source_dir.rglob("*.csv"):
             return candidate
         return None

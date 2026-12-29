@@ -14,7 +14,10 @@
 ## Aturan Ketat (Guardrails)
 1. **`raw_600/` bersifat READ-ONLY.** Dilarang menulis, menimpa, atau menghapus citra mentah; `guardrails.assert_not_in_raw_dir()` otomatis melempar `ReadOnlyDataError` jika ada skrip yang mencoba menulis ke sini.
 2. **Jangan campur `indo_oob_test/` ke data latih.** Foto HP Indonesia hanya digunakan sebagai uji eksternal saat demo dashboard untuk mengevaluasi *domain shift* secara transparan.
-3. **Sumber Resmi Kaggle:** Unduh `Country_wise_Dataset/` dari `https://www.kaggle.com/datasets/adarshrouniyar/air-pollution-image-dataset-from-india-and-nepal`, lalu jalankan:
+3. **Sumber Resmi Kaggle:** Unduh arsip dari `https://www.kaggle.com/datasets/adarshrouniyar/air-pollution-image-dataset-from-india-and-nepal`, lalu arahkan `--source-dir` ke `Combined_Dataset/IND_and_NEP` dan `--metadata-csv` ke `Combined_Dataset/IND_and_Nep_AQI_Dataset.csv`:
    ```bash
-   python -m sky_aqi.cli curate --config config.yaml --source-dir data/kaggle_source/Country_wise_Dataset
+   .venv/bin/python -m sky_aqi.cli curate \
+     --config config.yaml \
+     --source-dir "<path>/Combined_Dataset/IND_and_NEP" \
+     --metadata-csv "<path>/Combined_Dataset/IND_and_Nep_AQI_Dataset.csv"
    ```

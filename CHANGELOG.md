@@ -9,13 +9,14 @@ Seluruh perubahan bermakna pada kode, konfigurasi, data manifest, eksperimen, no
 ## [Unreleased]
 
 ### Added
-- *(Isi di sini saat menambahkan fitur, eksperimen, grafik, atau notebook baru)*
+- **Kurasi 600 Citra & Manifest Induk (`M-02` & `M-03` — Michael):** Menjalankan `sky_aqi.cli curate` dari `Combined_Dataset/IND_and_NEP` + `IND_and_Nep_AQI_Dataset.csv` menghasilkan 600 citra seimbang (`150 x 4 kelas`: Good, Moderate, Unhealthy, Severe) di `data/raw_600/` dan `data/dataset_manifest.csv` (`600/600` memiliki `datetime_iso` dan `pm25_ugm3`; split bebas *group leakage*: `train=405`, `val=92`, `test=103`).
 
 ### Changed
-- *(Isi di sini saat memperbarui parameter `config.yaml`, pipeline, atau dokumentasi)*
+- **`config.yaml`:** Menyelaraskan 8 koordinat `city_coordinates` Open-Meteo agar cocok 100% dengan string `Location` eksak pada `IND_and_Nep_AQI_Dataset.csv` (`ITO, Delhi`, `Bengaluru`, `Mumbai`, `Tamil Nadu`, `Knowledge park, Greater Noida`, `New Ind Town, Faridabad`, `Dimapur, Nagaland`, `Biratnagar, Nepal`).
+- **`src/sky_aqi/data/curator.py`:** Menambahkan parser `_parse_datetime_iso()` untuk kolom `Year, Month, Day, Hour` dan auto-discovery `IND_and_Nep_AQI_Dataset.csv`.
 
 ### Fixed
-- *(Isi di sini saat memperbaiki bug kode atau ketidaksesuaian angka)*
+- **`src/sky_aqi/data/splitter.py` & `tests/test_guardrails_and_ispu.py`:** Memperbaiki algoritma `StratifiedAntiLeakageSplitter` menjadi *largest-group-first relative-deficit bin-packing* agar grup lokasi-jam berukuran besar tidak membuat kelas tertentu (`Moderate`) kosong di split `test`; terverifikasi seimbang untuk keempat kelas (Good `103/23/24`, Moderate `98/25/27`, Unhealthy `104/23/23`, Severe `100/21/29`) dengan 0 *group leakage*.
 
 ---
 

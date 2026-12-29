@@ -104,6 +104,10 @@ class TestSplitterAndBagianA(unittest.TestCase):
         out = StratifiedAntiLeakageSplitter(cfg, seed=42).assign_splits(rows)
         self.assertEqual(len(out), 80)
         assert_no_split_leakage(out, group_key="location_hour_group")
+        # Pastikan setiap kelas muncul di train, val, dan test
+        for cls in ("Good", "Moderate", "Unhealthy", "Severe"):
+            splits_for_cls = {r["split"] for r in out if r["aqi_class_4"] == cls}
+            self.assertEqual(splits_for_cls, {"train", "val", "test"})
 
     def test_exact_224x224_technical_metrics(self) -> None:
         # Verifikasi angka eksak 224x224 RGB 24-bit sesuai dokumen laporan Kommul
