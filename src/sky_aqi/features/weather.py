@@ -34,45 +34,52 @@ class OpenMeteoWeatherProvider:
             return empty
 
         date_str = datetime_iso[:10]
-        hour_key = datetime_iso[:13]  # YYYY-MM-DDTHH atau YYYY-MM-DD HH
-        cache_key = f"{city}|{hour_key}"
-        if cache_key in self._cache:
-            return self._cache[cache_key]
+        hour_key = datetime_iso[:13].replace(" ", "T")  # YYYY-MM-DDTHH
+        day_key = f"{city}|{date_str}"
 
-        lat, lon = self._cfg.city_coordinates[city]
-        try:
-            import requests
+        if day_key not in self._cache:
+            lat, lon = self._cfg.city_coordinates[city]
+            try:
+                import requests
 
-            resp = requests.get(
-                self._cfg.base_url,
-                params={
-                    "latitude": lat,
-                    "longitude": lon,
-                    "start_date": date_str,
-                    "end_date": date_str,
-                    "hourly": ",".join(self._cfg.hourly_variables),
-                    "timezone": "auto",
-                },
-                timeout=self._cfg.timeout_seconds,
-            )
-            resp.raise_for_status()
-            payload = resp.json().get("hourly", {})
-            times: list[str] = payload.get("time", [])
+                resp = requests.get(
+                    self._cfg.base_url,
+                    params={
+                        "latitude": lat,
+                        "longitude": lon,
+                        "start_date": date_str,
+                        "end_date": date_str,
+                        "hourly": ",".join(self._cfg.hourly_variables),
+                        "timezone": "auto",
+                    },
+                    timeout=self._cfg.timeout_seconds,
+                )
+                resp.raise_for_status()
+                payload = resp.json().get("hourly", {})
+                times: list[str] = payload.get("time", [])
+                hourly_map: dict[str, dict[str, float | None]] = {}
+                for idx, t_str in enumerate(times):
+                    hourly_map[t_str[:13]] = {
+                        var: (
+                            float(payload[var][idx])
+                            if var in payload and idx < len(payload[var]) and payload[var][idx] is not None
+                            else None
+                        )
+                        for var in self._cfg.hourly_variables
+                    }
+                self._cache[day_key] = hourly_map
+            except Exception:
+                self._cache[day_key] = {}
+            self._save_cache()
 
-            target_prefix = hour_key.replace(" ", "T")
-            match_idx = next((i for i, t in enumerate(times) if t.startswith(target_prefix)), 12)
-            match_idx = min(match_idx, max(len(times) - 1, 0))
-
-            result = {
-                var: (float(payload[var][match_idx]) if var in payload and payload[var][match_idx] is not None else None)
-                for var in self._cfg.hourly_variables
-            }
-        except Exception:
-            result = empty
-
-        self._cache[cache_key] = result
-        self._save_cache()
-        return result
+        day_map = self._cache.get(day_key, {})
+        if isinstance(day_map, dict) and hour_key in day_map:
+            return day_map[hour_key]
+        if isinstance(day_map, dict) and day_map:
+            # Fallback ke jam tengah hari (12:00) atau entri pertama hari tersebut
+            noon_key = f"{date_str}T12"
+            return day_map.get(noon_key, next(iter(day_map.values())))
+        return empty
 
     def _load_cache(self) -> dict[str, dict[str, float | None]]:
         if self._cache_path.exists():

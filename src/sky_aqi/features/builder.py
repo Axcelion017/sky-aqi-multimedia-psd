@@ -107,6 +107,7 @@ class FeatureTableBuilder:
                 "datetime_iso": mrow.get("datetime_iso", ""),
                 "split": mrow["split"],
                 "aqi_orig": mrow.get("aqi_orig", ""),
+                "aqi_class_6": mrow.get("aqi_class_6", ""),
                 "aqi_class_4": mrow["aqi_class_4"],
                 "pm25_ugm3": pollutants["PM2.5"],
                 "pm10_ugm3": pollutants["PM10"],
