@@ -17,15 +17,15 @@
 
 ## 2. Spesifikasi Dataset & Kontrak Data
 
-1. **Dataset Primer (Kaggle):** *Air Pollution Image Dataset from India and Nepal* (`adarshrouniyar/air-pollution-image-dataset-from-india-and-nepal`, subfolder `Combined_Dataset/IND_and_NEP` + `IND_and_Nep_AQI_Dataset.csv`).
-   - Resolusi asli: **`224 x 224 px`** (RGB 24-bit -> ukuran raw eksak `150.528 byte = 150,53 KB/citra`; total 12.240 citra raw = `1,84 GB` / `1,72 GiB`; total ukuran file JPG aktual = `199,18 MB`; cetak 300 DPI = `0,75 x 0,75 in` / `1,90 x 1,90 cm`).
-   - Dataset penuh (**zero information loss**): **12.240 citra valid** dari **8 kota eksak** (4 kelas konsolidasi `Good=1.541, Moderate=1.573, Unhealthy=5.485, Severe=3.641` + 6 kelas asli `aqi_class_6` dipertahankan), `random_seed = 42`, split *group-aware* bebas leakage **`train=8.431 / val=1.811 / test=1.998`** (ketidakseimbangan kelas ditangani ilmiah di PSD lewat `class_weight="balanced"` & Macro F1).
-2. **Data Cuaca Eksternal (PSD Multi-Sumber):** **Open-Meteo Historical Weather Archive API** (`https://archive-api.open-meteo.com/v1/archive`, gratis tanpa API key, di-cache per hari di `outputs/logs/open_meteo_cache.json` -> hanya **99** pasangan `(kota, tanggal)` unik untuk seluruh 12.240 baris). Variabel: `cloud_cover`, `relative_humidity_2m`, `precipitation`, `temperature_2m`.
-3. **Standardisasi ISPU (`src/sky_aqi/features/ispu.py`):** 6 parameter PermenLHK No. 14/2020 (`PM2.5, PM10, SO2, CO, O3, NO2`). Parameter `HC` **tidak tersedia terbuka** dan wajib selalu dicatat sebagai keterbatasan.
+1. **Dataset Primer (Kaggle):** *Air Pollution Image Dataset from India and Nepal* (`adarshrouniyar/air-pollution-image-dataset-from-india-and-nepal`, lisensi sumber **CC BY-NC-SA 3.0 IGO**; sitasi Utomo dkk., 2023 & Rouniyar, 2023; subfolder `Combined_Dataset/IND_and_NEP` + `IND_and_Nep_AQI_Dataset.csv`).
+   - Resolusi asli: **`224 x 224 px`** (RGB 24-bit -> ukuran raw eksak `150.528 byte = 150,53 KB/citra`; total 12.240 citra raw = `1.842.462.720 byte = 1,84 GB` / `1,72 GiB`; total ukuran file JPG aktual = `199,18 MB`, rata-rata `16,27 KB`, rasio `9,25 : 1`, `2,59 bpp`; cetak 300 DPI = `0,75 x 0,75 in` / `1,90 x 1,90 cm`).
+   - Dataset penuh (**zero information loss**): **12.240 citra valid** dari **8 kota eksak** yang berasal dari **`115` sesi pengambilan unik `(city, datetime_iso)`** (4 kelas konsolidasi `Good=1.541, Moderate=1.573, Unhealthy=5.485, Severe=3.641` + 6 kelas asli `aqi_class_6`), `random_seed = 42`, split *session-balanced* berbasis `location_day_group` (**0 hari bocor lintas split**): **`train=7.943 (76 sesi) / val=2.466 (21 sesi) / test=1.831 (18 sesi: Good=3, Mod=2, Unh=9, Sev=4)`**.
+2. **Data Cuaca Eksternal (PSD Multi-Sumber):** **Open-Meteo Historical Weather Archive API** (`https://archive-api.open-meteo.com/v1/archive`, gratis tanpa API key, di-cache per hari di `outputs/logs/open_meteo_cache.json`, kegagalan tidak di-cache -> **99** pasangan `(kota, tanggal)` unik). Variabel inti: `cloud_cover`, `relative_humidity_2m` (uji sensitivitas terpisah untuk `temperature_2m` & `precipitation`).
+3. **Catatan Satuan Polutan & Standardisasi ISPU:** Data India pada CSV Kaggle merupakan sub-indeks CPCB (`35/115` sesi memiliki `PM2.5 > PM10`), dan satuan `CO` tercampur lintas negara/kota (`Biratnagar 0,25–0,96` vs `Tamil Nadu 1–410`). Saat evaluasi PSD, ISPU PermenLHK No. 14/2020 difokuskan pada partikulat (`PM2.5` & `PM10` setelah konversi satuan); `HC` tidak tersedia terbuka.
 4. **Uji Out-of-Domain (`data/indo_oob_test/`):** 5–10 foto langit HP Indonesia milik anggota **hanya untuk demo/uji eksternal di Dashboard** — JANGAN PERNAH dicampur ke data latih (`train`).
-5. **Kontrak Titik Serah M2 (`outputs/features/sky_aqi_features.csv` & `sky_aqi_features_q30.csv`):**
-   - Identitas & Split: `image_id`, `city`, `datetime_iso`, `split`, `aqi_orig`, `aqi_class_4`.
-   - Polutan: `pm25_ugm3`, `pm10_ugm3`, `so2_ugm3`, `co_ugm3`, `o3_ugm3`, `no2_ugm3`.
+5. **Kontrak Titik Serah M2 (`outputs/features/sky_aqi_features.csv` & `sky_aqi_features_q10.csv`):**
+   - Identitas & Grup: `image_id`, `city`, `datetime_iso`, `location_day_group`, `split`, `aqi_orig`, `aqi_class_6`, `aqi_class_4`.
+   - Polutan: `pm25_ugm3`, `pm10_ugm3`, `so2_ugm3`, `co_ugm3`, `o3_ugm3`, `no2_ugm3` *(+ `pm25_conc_ugm3`, `pm10_conc_ugm3` setelah integrasi konversi CPCB)*.
    - 7 Fitur Optik + 1 Fitur Konstruksi (**WAJIB 0 NaN/Inf**): `dark_channel_mean`, `dark_channel_p90`, `laplacian_var`, `hsv_sat_mean`, `hsv_val_mean`, `lab_l_std`, `fft_high_freq_energy`, `haze_contrast_ratio`.
    - Cuaca & ISPU: `cloud_cover`, `relative_humidity_2m`, `precipitation`, `temperature_2m`, `ispu_pm25`..`ispu_no2`, `ispu_max`, `ispu_category`, `ispu_critical_param`.
 
@@ -57,8 +57,11 @@ Pertahankan arsitektur **SOLID** yang sudah ditetapkan (baca detail di `docs/ARC
 
 ## 5. Aturan Keras & Guardrails (DILARANG MELANGGAR)
 
-1. **Dilarang Hardcode Parameter:** Selalu baca seed, rasio split, resolusi (`224/112/64`), JPEG Q (`90/60/30`), bit depth (`8/4/2`), dan path dari `config.yaml` via `ProjectConfig.from_yaml()`.
-2. **Anti-Leakage Mutlak:** Split `train/val/test` WAJIB dilakukan sebelum augmentasi. Augmentasi hanya boleh berjalan pada `split == "train"` (`assert_augmentation_allowed`). Di notebook PSD (`02_modeling_psd.ipynb`), WAJIB memakai kolom `split` dari `sky_aqi_features.csv` — **dilarang** memanggil `train_test_split()` ulang secara acak.
+1. **Dilarang Hardcode Parameter:** Selalu baca seed, rasio split, resolusi (`224/112/64`), JPEG Q (`95/50/10`), bit depth (`8/6/4`), `brightness_jitter_delta=0.0`, dan path dari `config.yaml` via `ProjectConfig.from_yaml()`.
+2. **Anti-Leakage & Anti-Shortcut Mutlak:**
+   - Split `train/val/test` berbasis `location_day_group` (0 hari bocor) WAJIB dilakukan sebelum augmentasi; augmentasi hanya pada `split == "train"` (`assert_augmentation_allowed`).
+   - Di evaluasi pemodelan PSD (`02_modeling_psd.ipynb`), gunakan **grouped cross-validation berbasis `location_day_group` pada 115 sesi** (bobot per sesi) — dilarang memilih model terbaik dari skor `test` dan dilarang memakai random `train_test_split()`.
+   - **DILARANG memasukkan `one-hot encoding city` sebagai fitur prediktor `X`** (menebak dari kota saja memberi Macro F1 `0,56` — wajib dilaporkan sebagai *baseline* pembanding, bukan fitur!).
 3. **Proteksi Data Mentah:** Folder `data/raw_all/` bersifat **READ-ONLY** (`assert_not_in_raw_dir`). Dilarang commit `data/raw_all/` atau `data/processed/` ke Git.
 4. **PSNR/SSIM Wajib Sejajar Dimensi:** Untuk uji resolusi `112 px` dan `64 px`, citra uji WAJIB di-upscale bicubic kembali ke `224 x 224` sebelum menghitung PSNR/SSIM (`assert_aligned_image_dimensions`).
 5. **Aturan Outlier PSD:** Kasus polusi ekstrem nyata (`Severe`) **TIDAK boleh dibuang**; hanya nilai sensor invalid fisik (`< 0`) yang dibersihkan. Gunakan penandaan IQR dan transformasi `np.log1p()` bila perlu.

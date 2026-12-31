@@ -7,27 +7,27 @@ Dokumen ini menjadi daftar periksa tunggal (*requirements checklist*) agar selur
 ## 1. Kebutuhan Komputasi Multimedia (`21307` — Kolom Citra, Bobot FP 25%)
 
 ### Syarat Minimum Dataset & Lingkungan
-- [x] Jumlah citra >= 200 & kelas >= 2 -> **Dataset kita: PENUH 12.240 citra (`199,18 MB`, 0 data terbuang)** dari Kaggle *Air Pollution Image Dataset from India and Nepal* (`224 x 224 px`, 8 kota, 6 kelas asli + 4 kelas konsolidasi, split `train=8.431 / val=1.811 / test=1.998`).
+- [x] Jumlah citra >= 200 & kelas >= 2 -> **Dataset kita: PENUH 12.240 citra (`199,18 MB`, `115` sesi unik, 0 data terbuang; lisensi CC BY-NC-SA 3.0 IGO, Utomo dkk. 2023 & Rouniyar 2023)** dari Kaggle *Air Pollution Image Dataset from India and Nepal* (`224 x 224 px`, 8 kota, 6 kelas asli + 4 kelas konsolidasi, split bebas kebocoran hari `train=7.943 [76 sesi] / val=2.466 [21 sesi] / test=1.831 [18 sesi]`).
 - [x] Privasi terjaga -> citra langit & cakrawala bebas wajah manusia/pelat nomor.
 - [x] Reproducibility -> `config.yaml`, `requirements.txt`, `README.md`, deterministic `seed=42`.
 
 ### Bagian A — Konsep, Metadata, Perhitungan Teknis & Format (PIC: Razqa & Pradana)
 - [ ] **A.1 Konsep Citra Digital:** Penjelasan sampling spasial (`224/112/64 px`), kuantisasi (`8/4/2 bit`), ruang warna (`RGB`, `HSV`, `CIE Lab`).
 - [ ] **A.2 Raster vs. Vektor:** Perbandingan minimal 5 aspek + justifikasi mengapa foto langit wajib Raster.
-- [ ] **A.3 Audit Metadata & Hitungan Teknis:** Hasil aktual Pillow (`audit.py`), ukuran raw (`224 x 224 x 3 = 150.528 byte = 150,53 KB`; 12.240 citra = `1,84 GB` / `1,72 GiB`; ukuran JPG aktual = `199,18 MB`), rasio kompresi aktual, *bit per pixel* (`bpp`) pasca-kompresi, dan ukuran cetak `300 DPI` (`0,75 x 0,75 in` / `1,90 x 1,90 cm` pada 224 px).
+- [ ] **A.3 Audit Metadata & Hitungan Teknis:** Hasil aktual Pillow (`audit.py`), ukuran raw (`224 x 224 x 3 = 150.528 byte = 150,53 KB`; 12.240 citra = `1.842.462.720 byte = 1,84 GB` / `1,72 GiB`; ukuran JPG aktual = `199,18 MB`, rata-rata `16,27 KB`, rasio `9,25 : 1`, `2,59 bpp`), dan ukuran cetak `300 DPI` (`0,75 x 0,75 in` / `1,90 x 1,90 cm` pada 224 px).
 - [ ] **A.4 Perbandingan Format:** Uji **PNG vs. JPEG vs. WebP** pada 4 aspek wajib (ukuran data, kualitas visual, kecepatan akses encode/decode, kompatibilitas) + justifikasi pemilihan.
 
 ### Bagian B — Pipeline Prapemrosesan 5 Tahap Wajib (PIC: Michael)
 - [x] **Tahap 1 (Kode Siap):** Validasi & auto-orientasi EXIF + konversi RGB (`ExifOrientRGBStage`).
-- [x] **Tahap 2 (Selesai & Terverifikasi):** Stratified split *group-aware* (`train=8.431 / val=1.811 / test=1.998`) **SEBELUM augmentasi** pada penuh `12.240` citra (`data/dataset_manifest.csv`, 0 overlap diverifikasi `guardrails.py` & `8/8` unit test PASS).
+- [x] **Tahap 2 (Selesai & Terverifikasi):** Stratified split berbasis `location_day_group` & sesi (`train=7.943 [76 sesi] / val=2.466 [21 sesi] / test=1.831 [18 sesi]`, **0 hari bocor lintas split**) **SEBELUM augmentasi** (`data/dataset_manifest.csv`, `10/10` unit test PASS).
 - [x] **Tahap 3 (Kode Siap):** Resize terkendali (`224x224` bicubic dari `config.yaml` — `ResizeStage`).
-- [x] **Tahap 4 (Kode Siap):** Transformasi ruang warna + augmentasi ringan **khusus split train** (`ColorAndTrainAugmentStage` + `assert_augmentation_allowed`).
-- [ ] **Tahap 5 (Eksekusi `run-pipeline`):** Normalisasi `[0, 1]` + menghasilkan `outputs/logs/pipeline_benchmark.json` (target 1–2 Jan).
+- [x] **Tahap 4 (Kode Siap):** Konversi ruang warna eksplisit **HSV & CIE Lab** + augmentasi *horizontal flip* **khusus split train** (`brightness_jitter_delta=0.0` agar sinyal kabut tidak rusak — `ColorAndTrainAugmentStage`).
+- [ ] **Tahap 5 (Eksekusi `run-pipeline`):** Normalisasi float32 `[0, 1]` (+ simpan sampel `.npy` & helper loader) + logging otomatis ukuran MB per tahap, `random_seed`, dan versi library (`outputs/logs/pipeline_benchmark.json`).
 
 ### Bagian C — Eksperimen 3 x 3 OFAT & Bukti Artefak (PIC: Arif)
-- [ ] **Resolusi Spasial:** `224 px` (ref), `112 px`, `64 px`.
-- [ ] **Kompresi Lossy JPEG:** `Q=90`, `Q=60`, `Q=30`.
-- [ ] **Kuantisasi Warna:** `8-bit` (256 level), `4-bit` (16 level), `2-bit` (4 level).
+- [ ] **Resolusi Spasial:** `224 px` (ref PNG), `112 px`, `64 px`.
+- [ ] **Kompresi Lossy JPEG:** `Q=95`, `Q=50`, `Q=10` (selaras Proposal Pekan 13).
+- [ ] **Kuantisasi Warna:** `8-bit` (256 level), `6-bit` (64 level), `4-bit` (16 level — selaras Proposal Pekan 13).
 - [ ] **Metrik Sejajar:** PSNR (dB) & SSIM dihitung setelah penyelarasan dimensi ke `224 x 224` (dijaga `assert_aligned_image_dimensions`).
 - [ ] **Bukti Visual Artefak:** Panel perbandingan side-by-side + crop zoom area langit yang membuktikan *banding* (4-bit/2-bit) dan *blocking* 8x8 DCT (JPEG `Q=30`).
 

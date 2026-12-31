@@ -57,7 +57,7 @@ split:
   val_ratio: 0.15
   test_ratio: 0.15
   stratify_column: "aqi_class_4"
-  group_column: "location_hour_group"
+  group_column: "location_day_group"  # kota + tanggal: mencegah kebocoran hari lintas split
 
 pipeline:
   # Lima Tahap Wajib Komputasi Multimedia (Kolom Citra)
@@ -69,27 +69,27 @@ pipeline:
     # HANYA boleh aktif pada split == "train" (guardrail akan error jika diterapkan ke val/test)
     enabled_on_train_only: true
     horizontal_flip_prob: 0.5
-    brightness_jitter_delta: 0.05  # Ringan agar sinyal kabut/saturasi polusi tidak rusak
+    brightness_jitter_delta: 0.0  # 0.0 agar sinyal kecerahan/kabut tidak rusak (sesuai proposal)
 
 experiments_3x3:
-  # Eksperimen One-Factor-at-a-Time (OFAT) pada split test (atau subset terdefinisi)
+  # Eksperimen One-Factor-at-a-Time (OFAT) selaras Proposal Pekan 13
   eval_split: "test"
   reference_size: [224, 224]
   resolutions_px: [224, 112, 64]
-  jpeg_qualities: [90, 60, 30]
-  bit_depths: [8, 4, 2]
+  jpeg_qualities: [95, 50, 10]
+  bit_depths: [8, 6, 4]  # 256, 64, 16 level warna (selaras proposal)
   artifact_sample_count: 3
   crop_box_ratio: [0.25, 0.05, 0.75, 0.45]  # Area gradasi langit atas untuk zoom banding/blocking
 
 format_benchmark:
-  sample_limit: 500
+  sample_limit: 575  # ~5 citra x 115 sesi unik (merata lintas kelas & sesi)
   jpeg_qualities: [85, 60]
   webp_qualities: [80]
 
 features:
   dark_channel_patch_size: 15
   fft_high_freq_radius_ratio: 0.25
-  compressed_eval_jpeg_quality: 30
+  compressed_eval_jpeg_quality: 10  # level kompresi terberat yang juga diuji di Kommul
   open_meteo:
     enabled: true
     base_url: "https://archive-api.open-meteo.com/v1/archive"

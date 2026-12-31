@@ -133,5 +133,43 @@ class TestISPUPermenLHK14_2020(unittest.TestCase):
         self.assertEqual(res.critical_parameter, "PM2.5")
 
 
+class TestPipelineStagesAndFormatSampling(unittest.TestCase):
+    def test_stage4_converts_hsv_lab_and_preserves_brightness_when_delta_zero(self) -> None:
+        import numpy as np
+
+        from sky_aqi.config import AugmentationConfig
+        from sky_aqi.interfaces import ImageRecord
+        from sky_aqi.multimedia.stages import ColorAndTrainAugmentStage, NormalizeStage
+
+        img = np.full((32, 32, 3), 120, dtype=np.uint8)
+        rec = ImageRecord("img_1", "train", "Good", Path("dummy.jpg"), img)
+        stage4 = ColorAndTrainAugmentStage(
+            AugmentationConfig(enabled_on_train_only=True, horizontal_flip_prob=1.0, brightness_jitter_delta=0.0),
+            seed=42,
+        )
+        out = stage4.process(rec)
+        self.assertEqual(out.metadata["color_spaces_verified"], ("RGB", "HSV", "CIE_Lab"))
+        self.assertTrue(out.metadata["augmented"])
+        # Kecerahan tidak boleh berubah saat brightness_jitter_delta == 0.0
+        self.assertEqual(int(out.image_rgb.mean()), 120)
+
+        stage5 = NormalizeStage((0.0, 1.0))
+        out5 = stage5.process(out)
+        self.assertEqual(out5.metadata["normalized_tensor"].dtype, np.float32)
+        self.assertAlmostEqual(out5.metadata["norm_max"], 120.0 / 255.0, places=5)
+
+    def test_format_bench_samples_evenly_across_sessions(self) -> None:
+        from sky_aqi.multimedia.format_bench import ImageFormatBenchmarker
+
+        rows = (
+            [{"image_id": f"g_{i}", "city": "Delhi", "datetime_iso": "2023-02-01T10:00", "aqi_class_4": "Good"} for i in range(50)]
+            + [{"image_id": f"s_{i}", "city": "Mumbai", "datetime_iso": "2023-02-02T10:00", "aqi_class_4": "Severe"} for i in range(50)]
+        )
+        sampled = ImageFormatBenchmarker._sample_balanced_across_sessions(rows, limit=10, seed=42)
+        classes = {r["aqi_class_4"] for r in sampled}
+        self.assertEqual(len(sampled), 10)
+        self.assertEqual(classes, {"Good", "Severe"})
+
+
 if __name__ == "__main__":
     unittest.main()

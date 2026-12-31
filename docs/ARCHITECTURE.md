@@ -53,20 +53,37 @@ flowchart LR
 
 ---
 
-## 4. Kontrak Data Titik Serah (`outputs/features/sky_aqi_features.csv`)
+## 4. Kontrak Data Titik Serah (`outputs/features/sky_aqi_features.csv`) & Pemetaan Variabel ke RQ1–RQ3
 
-Tabel ini merupakan kontrak resmi serah-terima antara **Kommul (Michael)** dan **PSD (Razqa & Arif)** pada Milestone M2 (3 Januari 2027).
+Tabel ini merupakan kontrak resmi serah-terima antara **Kommul (Michael)** dan **PSD (Razqa & Arif)** pada Milestone M2 (3 Januari 2027), dilengkapi audit relevansi 3 tingkat agar tidak ada kebocoran target maupun *shortcut* lokasi:
 
-| Kelompok Kolom | Nama Kolom | Tipe | Sumber | Keterangan |
+> **Catatan Struktur Data & Satuan:** `12.240` citra berasal dari **`115` sesi pengambilan unik** `(city, datetime_iso)` pada 8 kota (banyak citra merupakan potongan frame video). Lisensi dataset di repositori sumber adalah **CC BY-NC-SA 3.0 IGO** (Utomo dkk., 2023; Rouniyar, 2023). Data polutan India di CSV mentah berupa skor sub-indeks CPCB (terbukti `35/115` sesi memiliki `PM2.5 > PM10`), dan satuan `CO` berbeda antar negara/kota.
+
+### A. Variabel Inti (`X_optik` + `Z_cuaca_bersih`) — Sangat Relevan untuk Model
+| Kelompok | Nama Variabel | Tipe & Satuan | Sumber | Keterkaitan ke Tujuan & RQ1–RQ3 |
 | --- | --- | --- | --- | --- |
-| Identitas & Split | `image_id`, `city`, `datetime_iso`, `split` | `str` | Manifest | `split` ∈ `{train, val, test}`, 0 overlap antar split |
-| Label Polutan | `pm25_ugm3`, `pm10_ugm3`, `so2_ugm3`, `co_ugm3`, `o3_ugm3`, `no2_ugm3`, `aqi_orig`, `aqi_class_4` | `float` / `str` | Kaggle CSV | 4 kelas: `Good`, `Moderate`, `Unhealthy`, `Severe` |
-| 7 Fitur Optik | `dark_channel_mean`, `dark_channel_p90`, `laplacian_var`, `hsv_sat_mean`, `hsv_val_mean`, `lab_l_std`, `fft_high_freq_energy` | `float` | `optical.py` | **WAJIB 0 NaN** (divalidasi `validate_feature_table_contract`) |
-| Fitur Konstruksi | `haze_contrast_ratio` | `float` | `optical.py` | `dark_channel_mean / (lab_l_std + 1e-6)` |
-| Cuaca Eksternal | `cloud_cover`, `relative_humidity_2m`, `precipitation`, `temperature_2m` | `float` | Open-Meteo | Diambil berdasarkan koordinat kota + tanggal historis (cached) |
-| Standardisasi ISPU | `ispu_pm25`, `ispu_pm10`, `ispu_so2`, `ispu_co`, `ispu_o3`, `ispu_no2`, `ispu_max`, `ispu_category`, `ispu_critical_param` | `float` / `str` | `ispu.py` | Sesuai **PermenLHK No. 14/2020** (catatan: `HC` tidak tersedia terbuka) |
+| Prediktor Optik | `dark_channel_mean`, `dark_channel_p90` | `float` `[0–1]` | `optical.py` (He et al., 2011) | Ketebalan kabut optik (*Mie scattering*) -> **RQ1 & RQ2** *(cek multikolinearitas di EDA)*. |
+| Prediktor Optik | `hsv_sat_mean` | `float` `[0–1]` | `optical.py` (HSV) | Pudarnya saturasi biru langit menuju kelabu -> **RQ1 & RQ2**. |
+| Prediktor Optik | `laplacian_var`, `fft_high_freq_energy` | `float` | `optical.py` (OpenCV/FFT) | Ketajaman tepi & energi frekuensi tinggi yang melemah akibat kabut/kompresi -> **RQ1, RQ2 & RQ3**. |
+| Prediktor Optik | `lab_l_std` | `float` | `optical.py` (CIE Lab) | Kontras pencahayaan global langit-cakrawala -> **RQ1 & RQ2**. |
+| Kontrol Cuaca | `cloud_cover`, `relative_humidity_2m` | `float` (`%`) | Open-Meteo Archive API | **Kunci kontrol cuaca:** memisahkan mendung/lembap alami dari kabut PM2.5 -> **RQ1, RQ2 & Error Analysis**. |
 
-Selain `sky_aqi_features.csv` (baseline `224x224` PNG), `extract-features` juga menghasilkan `sky_aqi_features_q30.csv` (citra dikompresi JPEG `Q=30` terlebih dahulu) untuk menguji penurunan performa model PSD akibat kompresi agresif.
+### B. Variabel Relevan Bersyarat (Wajib Diuji Sensitivitasnya di EDA)
+| Nama Variabel | Sumber | Catatan Audit Kritis |
+| --- | --- | --- |
+| `hsv_val_mean` | `optical.py` | Rentan *noise* *auto-exposure* kamera & jam foto; cek signifikansinya di EDA. |
+| `haze_contrast_ratio` | Rekayasa fitur | Pertahankan bila terbukti menambah daya pisah di atas `dark_channel_mean` & `lab_l_std`. |
+| `temperature_2m` | Open-Meteo | **Hati-hati proxy lokasi/musim** (Delhi dingin = Severe); uji terpisah agar model tidak menghafal kota. |
+| `precipitation` | Open-Meteo | Varians sering mendekati 0 di foto siang; lebih tepat sebagai *flag* filter hujan. |
+
+### C. Variabel Identitas, Target (`Y`), dan Variabel yang DILARANG Masuk Fitur `X`
+| Kelompok | Nama Variabel | Aturan Penggunaan Tegas |
+| --- | --- | --- |
+| Identitas & Grup Anti-Leakage | `image_id`, `city`, `datetime_iso`, `location_day_group`, `split` | **DILARANG `one-hot encoding city` sebagai fitur `X`!** Menebak dari `city` saja sudah menghasilkan Macro F1 `0,56`. `city` & `location_day_group` hanya untuk join Open-Meteo, *grouped CV* 115 sesi, dan *baseline* pembanding. |
+| Target Polusi & ISPU (`Y`) | `pm25_ugm3` (dan `pm25_conc_ugm3` pasca-konversi CPCB), `pm10_ugm3`/`pm10_conc_ugm3`, `ispu_max`, `ispu_category`, `aqi_class_4`, `aqi_class_6` | Target utama Regresi, Klasifikasi, & rekomendasi kesehatan **PermenLHK No. 14/2020** (SDG 3.9/11.6). Dilarang masuk `X`. |
+| Metadata Gas (Error Analysis) | `so2_ugm3`, `co_ugm3`, `o3_ugm3`, `no2_ugm3`, `aqi_orig` | Khusus untuk **Error Analysis** polutan gas tak kasatmata; tidak dipaksakan ke ISPU lintas kota karena satuan `CO` tercampur (dan `HC` tidak tersedia terbuka). |
+
+Selain `sky_aqi_features.csv` (baseline `224x224` PNG), `extract-features` menghasilkan `sky_aqi_features_q10.csv` (citra dikompresi JPEG `Q=10`, level terberat yang juga diuji di Bagian C Kommul) untuk menguji penurunan performa model PSD akibat kompresi agresif.
 
 ---
 

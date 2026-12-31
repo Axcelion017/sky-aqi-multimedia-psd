@@ -14,8 +14,11 @@ Jalankan notebook **setelah Titik Serah M2** (`outputs/features/sky_aqi_features
      - `eda_corr_heatmap.png`
      - `eda_scatter_cloud.png`
 2. **`02_modeling_psd.ipynb` (Arif):**
-   - **WAJIB menggunakan kolom `split` (`train`/`val`/`test`) yang sama dengan manifest Kommul** (dilarang memanggil `train_test_split()` ulang secara acak agar tidak terjadi kebocoran data).
-   - Menjalankan: (a) **K-Means vs. Hierarchical Clustering**, (b) **Regresi PM2.5/ISPU** (Optik Saja vs. Optik+Cuaca), (c) **Klasifikasi 4 kelas AQI**, (d) **Uji Dampak Kompresi JPEG Q30**, dan (e) **Error Analysis awan mendung & gas**.
+   - **Aturan Anti-Leakage & Anti-Shortcut:**
+     - Dilarang memanggil `train_test_split()` acak dan dilarang memilih model terbaik berdasarkan skor `test`. Gunakan **grouped cross-validation berdasarkan `location_day_group` di seluruh 115 sesi unik** (bobot 1 suara per sesi) agar 1 video panjang tidak mendominasi evaluasi.
+     - **DILARANG memasukkan `one-hot encoding city` sebagai fitur `X`** (`city` hanya dipakai sebagai *baseline pembanding* "tebak dari nama kota saja" = Macro F1 `0,56`).
+     - Uji sensitivitas `temperature_2m` & `precipitation` secara terpisah dari variabel kontrol cuaca bersih (`cloud_cover`, `relative_humidity_2m`).
+   - Menjalankan: (a) **K-Means vs. Hierarchical Clustering**, (b) **Regresi PM2.5/ISPU** (Optik Saja vs. Optik+Cuaca), (c) **Klasifikasi 4 kelas AQI (`class_weight="balanced"`)**, (d) **Uji Dampak Kompresi JPEG `Q=10`** (`sky_aqi_features_q10.csv`), dan (e) **Error Analysis awan mendung & gas**.
    - Menyimpan model terbaik ke `outputs/models/model_aqi.joblib` (Handoff H5 ke Dashboard Michael).
 
 ## Standar Visualisasi

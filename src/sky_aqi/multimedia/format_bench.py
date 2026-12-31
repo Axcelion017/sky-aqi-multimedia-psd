@@ -37,7 +37,15 @@ class ImageFormatBenchmarker:
             raise FileNotFoundError(f"Manifest tidak ditemukan: {manifest}")
 
         with manifest.open("r", encoding="utf-8") as handle:
-            items = list(csv.DictReader(handle))[: self._cfg.format_benchmark.sample_limit]
+            all_rows = list(csv.DictReader(handle))
+
+        # Sampling merata lintas sesi unik (kota + waktu) agar tidak bias ke 1 kelas saja
+        # (sebelumnya 500 baris pertama manifest seluruhnya kelas Good).
+        items = self._sample_balanced_across_sessions(
+            all_rows,
+            limit=self._cfg.format_benchmark.sample_limit,
+            seed=self._cfg.random_seed,
+        )
 
         specs: list[tuple[str, str, dict[str, Any]]] = [("PNG_lossless", "PNG", {"optimize": True})]
         for q in self._cfg.format_benchmark.jpeg_qualities:
@@ -106,3 +114,37 @@ class ImageFormatBenchmarker:
             writer.writeheader()
             writer.writerows(summary_rows)
         return out_path
+
+    @staticmethod
+    def _sample_balanced_across_sessions(
+        rows: list[dict[str, Any]], limit: int, seed: int
+    ) -> list[dict[str, Any]]:
+        """Ambil hingga ``limit`` citra secara merata dari seluruh sesi unik ``(city, datetime_iso)``."""
+        import random
+        from collections import defaultdict
+
+        rng = random.Random(seed)
+        by_session: dict[str, list[dict[str, Any]]] = defaultdict(list)
+        for r in rows:
+            skey = f"{r.get('city', '')}|{r.get('datetime_iso', '')}" or r["image_id"]
+            by_session[skey].append(r)
+
+        session_keys = sorted(by_session.keys())
+        for skey in session_keys:
+            rng.shuffle(by_session[skey])
+
+        selected: list[dict[str, Any]] = []
+        round_idx = 0
+        while len(selected) < limit:
+            added_this_round = False
+            for skey in session_keys:
+                bucket = by_session[skey]
+                if round_idx < len(bucket):
+                    selected.append(bucket[round_idx])
+                    added_this_round = True
+                    if len(selected) >= limit:
+                        break
+            if not added_this_round:
+                break
+            round_idx += 1
+        return selected
