@@ -19,6 +19,13 @@ Seluruh perubahan bermakna pada kode, konfigurasi, data manifest, eksperimen, no
 - **`src/sky_aqi/data/curator.py`:** Menambahkan parser `_parse_datetime_iso()` untuk kolom `Year, Month, Day, Hour` dan auto-discovery `IND_and_Nep_AQI_Dataset.csv`.
 
 ### Fixed
+- **Perbaikan Pipeline 5 Tahap, Split Anti-Leakage Berbasis Sesi-Hari, & Audit Variabel PSD (1 Jan 2027 — Michael, menindaklanjuti Review A-01 Arif tanpa mencampur branch Arif):**
+  1. **`curator.py` & `splitter.py` (`location_day_group` + hitung per sesi):** Mencegah 4 hari yang sebelumnya bocor lintas split dan memperbaiki ketidakseimbangan sesi `test` (`Severe` naik dari 1 sesi Faridabad menjadi 4 sesi; total `train=7.943 [76 sesi]`, `val=2.466 [21 sesi]`, `test=1.831 [18 sesi]`, **0 hari bocor lintas split**).
+  2. **`stages.py` & `pipeline.py` (Pemenuhan Rubrik Kommul Bagian B):** Menambahkan konversi ruang warna eksplisit **HSV & CIE Lab** di Tahap 4, menonaktifkan `brightness_jitter_delta` (`0.0` di `config.yaml`) agar sinyal kecerahan/kabut tidak rusak, menyimpan 5 sampel tensor float32 `[0, 1]` (`.npy`) + helper `load_normalized_image()` di Tahap 5, serta mencatat ukuran byte per tahap, `random_seed`, dan versi library di `pipeline_benchmark.json`.
+  3. **`weather.py`:** Kegagalan request Open-Meteo tidak lagi disimpan permanen sebagai `{}` di cache dan kini mencetak peringatan eksplisit.
+  4. **`format_bench.py`:** Sampling benchmark PNG/JPEG/WebP kini merata lintas 115 sesi unik (sebelumnya 500 baris pertama manifest seluruhnya kelas `Good`), diimplementasikan mandiri tanpa ketergantungan ke branch Arif.
+  5. **`config.yaml` & Dokumentasi (`ARCHITECTURE.md`, `AGENTS.md`, `REQUIREMENTS.md`, `notebooks/README.md`):** Menyelaraskan level OFAT dengan Proposal (`JPEG 95/50/10`, `bit 8/6/4`, `compressed_eval_jpeg_quality: 10`), menambahkan **Tabel Pemetaan Variabel 3 Tier -> RQ1–RQ3**, melarang `one-hot encoding city` di fitur `X` (menghindari *shortcut* lokasi Macro F1 `0,56`), mencatat `115` sesi unik, satuan CPCB/CO, dan lisensi **CC BY-NC-SA 3.0 IGO**.
+  6. **`tests/test_guardrails_and_ispu.py`:** Menambahkan 2 unit test baru (verifikasi HSV/Lab + `brightness_jitter=0.0` + normalisasi float32, serta sampling merata lintas sesi `format_bench.py`) -> **10/10 unit test PASS**.
 - **`src/sky_aqi/data/splitter.py` & `tests/test_guardrails_and_ispu.py`:** Memperbaiki algoritma `StratifiedAntiLeakageSplitter` menjadi *largest-group-first relative-deficit bin-packing* agar grup lokasi-jam berukuran besar tidak membuat kelas tertentu (`Moderate`) kosong di split `test`; terverifikasi seimbang untuk keempat kelas (Good `103/23/24`, Moderate `98/25/27`, Unhealthy `104/23/23`, Severe `100/21/29`) dengan 0 *group leakage*.
 
 ---

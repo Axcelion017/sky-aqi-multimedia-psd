@@ -83,6 +83,7 @@ class KaggleAQICurator:
                 city = str(sensor.get("Location") or sensor.get("City") or self._infer_city(src_path)).strip()
                 dt_iso = self._parse_datetime_iso(sensor)
                 group_key = f"{city}_{dt_iso[:13]}" if dt_iso else image_id
+                day_key = f"{city}_{dt_iso[:10]}" if dt_iso else image_id
                 cls_6 = str(sensor.get("AQI_Class") or src_path.parent.name).strip()
 
                 rows.append(
@@ -93,6 +94,7 @@ class KaggleAQICurator:
                         "city": city,
                         "datetime_iso": dt_iso,
                         "location_hour_group": group_key,
+                        "location_day_group": day_key,
                         "pm25_ugm3": sensor.get("PM2.5", ""),
                         "pm10_ugm3": sensor.get("PM10", ""),
                         "so2_ugm3": sensor.get("SO2", ""),

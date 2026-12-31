@@ -63,7 +63,7 @@ class ResizeStage:
 
 
 class ColorAndTrainAugmentStage:
-    """Tahap 4 Wajib: Validasi ruang warna + augmentasi ringan KHUSUS split ``train``."""
+    """Tahap 4 Wajib: Konversi ruang warna (RGB -> HSV & CIE Lab) + augmentasi KHUSUS ``train``."""
 
     def __init__(self, aug_cfg: AugmentationConfig, seed: int) -> None:
         self._cfg = aug_cfg
@@ -71,10 +71,20 @@ class ColorAndTrainAugmentStage:
 
     @property
     def name(self) -> str:
-        return "stage_4_color_and_train_augment"
+        return "stage_4_color_hsv_lab_and_train_augment"
 
     def process(self, record: ImageRecord) -> ImageRecord:
+        import cv2
         import numpy as np
+
+        arr = record.image_rgb
+
+        # Konversi eksplisit ke HSV & CIE Lab untuk memverifikasi sinyal warna & luminansi kabut
+        hsv = cv2.cvtColor(arr, cv2.COLOR_RGB2HSV)
+        lab = cv2.cvtColor(arr, cv2.COLOR_RGB2LAB)
+        record.metadata["color_spaces_verified"] = ("RGB", "HSV", "CIE_Lab")
+        record.metadata["hsv_sat_mean"] = round(float(hsv[:, :, 1].mean()) / 255.0, 4)
+        record.metadata["lab_l_mean"] = round(float(lab[:, :, 0].mean()), 2)
 
         if record.split != "train":
             record.metadata["augmented"] = False
@@ -83,26 +93,27 @@ class ColorAndTrainAugmentStage:
         # Guardrail keras: pastikan split benar-benar 'train' sebelum augmentasi dijalankan
         assert_augmentation_allowed(record.split)
 
-        arr = record.image_rgb.copy()
+        arr_out = arr.copy()
         augmented = False
 
         if self._rng.random() < self._cfg.horizontal_flip_prob:
-            arr = np.ascontiguousarray(arr[:, ::-1, :])
+            arr_out = np.ascontiguousarray(arr_out[:, ::-1, :])
             augmented = True
 
+        # Default config.yaml = 0.0 agar sinyal kecerahan/kabut tidak rusak
         delta = self._cfg.brightness_jitter_delta
         if delta > 0:
             factor = 1.0 + self._rng.uniform(-delta, delta)
-            arr = np.clip(arr.astype(np.float32) * factor, 0, 255).astype(np.uint8)
+            arr_out = np.clip(arr_out.astype(np.float32) * factor, 0, 255).astype(np.uint8)
             augmented = True
 
-        record.image_rgb = arr
+        record.image_rgb = arr_out
         record.metadata["augmented"] = augmented
         return record
 
 
 class NormalizeStage:
-    """Tahap 5 Wajib: Verifikasi normalisasi [0, 1] float32 (sambil simpan preview uint8)."""
+    """Tahap 5 Wajib: Normalisasi float32 [0, 1] & simpan tensor di metadata untuk ekspor/validasi."""
 
     def __init__(self, norm_range: tuple[float, float] = (0.0, 1.0)) -> None:
         self._low, self._high = norm_range
@@ -116,7 +127,21 @@ class NormalizeStage:
 
         scaled = record.image_rgb.astype(np.float32) / 255.0
         scaled = scaled * (self._high - self._low) + self._low
+        record.metadata["normalized_tensor"] = scaled
         record.metadata["norm_min"] = float(scaled.min())
         record.metadata["norm_max"] = float(scaled.max())
+        record.metadata["normalized_nbytes"] = int(scaled.nbytes)
         record.metadata["normalized_preview_shape"] = tuple(scaled.shape)
         return record
+
+
+def load_normalized_image(image_path: str | object) -> object:
+    """Helper loader standar: baca PNG keluaran pipeline menjadi array float32 ternormalisasi [0, 1]."""
+    from pathlib import Path
+
+    import numpy as np
+    from PIL import Image
+
+    with Image.open(Path(str(image_path))) as im:
+        arr = np.asarray(im.convert("RGB"), dtype=np.float32) / 255.0
+    return arr

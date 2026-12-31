@@ -68,9 +68,11 @@ class OpenMeteoWeatherProvider:
                         for var in self._cfg.hourly_variables
                     }
                 self._cache[day_key] = hourly_map
-            except Exception:
-                self._cache[day_key] = {}
-            self._save_cache()
+                self._save_cache()
+            except Exception as exc:
+                # Jangan simpan kegagalan ke cache agar dapat dicoba ulang pada run berikutnya
+                print(f"[PERINGATAN] Cuaca {day_key} gagal diambil dari Open-Meteo: {exc}")
+                return empty
 
         day_map = self._cache.get(day_key, {})
         if isinstance(day_map, dict) and hour_key in day_map:
