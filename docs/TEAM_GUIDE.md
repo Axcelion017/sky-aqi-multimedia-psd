@@ -16,14 +16,18 @@ Dokumen ini memandu kerja paralel 100% online agar tidak terjadi konflik kode, m
 
 ---
 
-## 2. Enam Titik Serah-Terima (Handoff H1–H6)
+## 2. Enam Titik Serah-Terima (Handoff H1–H6) & Status Progres (per 1 Jan 2027)
 
-1. **H1 (`31 Des` — Michael -> Razqa & Pradana):** Zip `data/raw_600/` (Google Drive tim) + commit `data/dataset_manifest.csv`.
-2. **H2 (`2 Jan` — Michael -> Arif):** Pipeline 5 tahap jalan mulus + `outputs/logs/pipeline_benchmark.json` + folder split bersih.
-3. **H3 / M2 (`3 Jan` — Michael -> Razqa & Arif):** `outputs/features/sky_aqi_features.csv` & `sky_aqi_features_q30.csv` tervalidasi 0 NaN.
-4. **H4 (`8–9 Jan` — Arif & Razqa -> Pradana & Yosafat):** Seluruh CSV hasil & grafik PNG 300 DPI masuk `outputs/tables/` dan `outputs/figures/`.
-5. **H5 (`9 Jan` — Arif -> Michael):** Model terbaik tersimpan di `outputs/models/model_aqi.joblib` (atau Drive jika >10 MB) untuk Dashboard.
-6. **H6 (`11 Jan` — Michael & Arif -> Yosafat):** Rekaman layar demo pipeline & dashboard + verifikasi `README.md` dari nol.
+| Handoff | Dari -> Ke | Berkas / Luaran | Target | Status Terkini |
+| --- | --- | --- | --- | --- |
+| **H1** | Michael -> Razqa & Pradana | `data/raw_all/` (`12.240` citra, `199,18 MB` via Drive) + `data/dataset_manifest.csv` (`train=8.431 / val=1.811 / test=1.998`) | 31 Des | **SELESAI** (manifest & data lokal terverifikasi; tinggal kirim zip/link) |
+| **H2** | Michael -> Arif | Pipeline 5 tahap (`run-pipeline`) + `outputs/logs/pipeline_benchmark.json` + folder split bersih | 2 Jan | **BERJALAN** (kode & `8/8` unit test siap; eksekusi 1–2 Jan) |
+| **H3 (M2)** | Michael -> Razqa & Arif | `outputs/features/sky_aqi_features.csv` & `sky_aqi_features_q30.csv` (0 NaN + 99 hari-kota Open-Meteo + ISPU) | 3 Jan | **SIAP DIEKSEKUSI** (kode & cache harian siap; eksekusi 2–3 Jan) |
+| **H4** | Arif & Razqa -> Pradana & Yosafat | Seluruh CSV hasil & grafik PNG 300 DPI di `outputs/tables/` & `outputs/figures/` | 8–9 Jan | **BELUM** (menunggu H1–H3) |
+| **H5** | Arif -> Michael | Model terbaik `outputs/models/model_aqi.joblib` untuk Dashboard | 9 Jan | **BELUM** (menunggu pemodelan PSD) |
+| **H6** | Michael & Arif -> Yosafat | Rekaman layar demo pipeline + dashboard & verifikasi `README.md` | 11 Jan | **BELUM** |
+
+**Fokus Kerja 1–2 Jan 2027:** Michael jalankan `run-pipeline` (`M-04`) -> `extract-features` (`M-05`); Arif review kode pipeline (`A-01`); Razqa mulai `audit` & Bagian A (`R-01–R-03`); Pradana mulai `bench-formats` & cek referensi APA (`P-01–P-02`).
 
 ---
 

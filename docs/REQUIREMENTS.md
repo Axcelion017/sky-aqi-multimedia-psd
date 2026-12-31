@@ -18,11 +18,11 @@ Dokumen ini menjadi daftar periksa tunggal (*requirements checklist*) agar selur
 - [ ] **A.4 Perbandingan Format:** Uji **PNG vs. JPEG vs. WebP** pada 4 aspek wajib (ukuran data, kualitas visual, kecepatan akses encode/decode, kompatibilitas) + justifikasi pemilihan.
 
 ### Bagian B — Pipeline Prapemrosesan 5 Tahap Wajib (PIC: Michael)
-- [ ] **Tahap 1:** Validasi & auto-orientasi EXIF + konversi RGB.
-- [ ] **Tahap 2:** Stratified split (`70/15/15`) **SEBELUM augmentasi** (diverifikasi 0 overlap oleh `guardrails.py`).
-- [ ] **Tahap 3:** Resize terkendali (`config.yaml`).
-- [ ] **Tahap 4:** Transformasi ruang warna + augmentasi ringan **khusus split train**.
-- [ ] **Tahap 5:** Normalisasi `[0, 1]` + logging otomatis ukuran MB & waktu proses per tahap (`outputs/logs/pipeline_benchmark.json`).
+- [x] **Tahap 1 (Kode Siap):** Validasi & auto-orientasi EXIF + konversi RGB (`ExifOrientRGBStage`).
+- [x] **Tahap 2 (Selesai & Terverifikasi):** Stratified split *group-aware* (`train=8.431 / val=1.811 / test=1.998`) **SEBELUM augmentasi** pada penuh `12.240` citra (`data/dataset_manifest.csv`, 0 overlap diverifikasi `guardrails.py` & `8/8` unit test PASS).
+- [x] **Tahap 3 (Kode Siap):** Resize terkendali (`224x224` bicubic dari `config.yaml` — `ResizeStage`).
+- [x] **Tahap 4 (Kode Siap):** Transformasi ruang warna + augmentasi ringan **khusus split train** (`ColorAndTrainAugmentStage` + `assert_augmentation_allowed`).
+- [ ] **Tahap 5 (Eksekusi `run-pipeline`):** Normalisasi `[0, 1]` + menghasilkan `outputs/logs/pipeline_benchmark.json` (target 1–2 Jan).
 
 ### Bagian C — Eksperimen 3 x 3 OFAT & Bukti Artefak (PIC: Arif)
 - [ ] **Resolusi Spasial:** `224 px` (ref), `112 px`, `64 px`.
