@@ -32,6 +32,7 @@ class DatasetConfig:
     source_name: str
     source_url: str
     native_resolution: tuple[int, int]
+    use_full_dataset: bool
     samples_per_class: int
     target_classes_4: tuple[str, ...]
     class_mapping_6_to_4: dict[str, str]
@@ -170,6 +171,7 @@ class ProjectConfig:
                 source_name=str(ds["source_name"]),
                 source_url=str(ds["source_url"]),
                 native_resolution=(int(ds["native_resolution"][0]), int(ds["native_resolution"][1])),
+                use_full_dataset=bool(ds.get("use_full_dataset", False)),
                 samples_per_class=int(ds["samples_per_class"]),
                 target_classes_4=tuple(str(c) for c in ds["target_classes_4"]),
                 class_mapping_6_to_4={str(k): str(v) for k, v in ds["class_mapping_6_to_4"].items()},
@@ -241,7 +243,7 @@ class ProjectConfig:
             raise ConfigValidationError(
                 "GUARDRAIL: `enabled_on_train_only` harus true agar tidak terjadi data leakage."
             )
-        if self.dataset.samples_per_class < 50:
+        if not self.dataset.use_full_dataset and self.dataset.samples_per_class < 50:
             raise ConfigValidationError(
                 "Minimal 50 citra/kelas (total >= 200 citra) sesuai syarat Komputasi Multimedia."
             )

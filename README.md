@@ -12,7 +12,7 @@ Repositori terintegrasi Final Project dua mata kuliah Program Studi S1 Ilmu Komp
 
 ## 1. Gambaran Singkat Proyek
 
-Proyek ini memanfaatkan dataset publik **Air Pollution Image Dataset from India and Nepal** (Kaggle, resolusi asli `224 x 224 px`, 600 citra terkurasi seimbang `4 kelas x 150 citra`) bersama data cuaca historis **Open-Meteo Archive API** dan standardisasi 6 sub-indeks **ISPU PermenLHK No. 14/2020**:
+Proyek ini memanfaatkan **seluruh 12.240 citra** (`199,18 MB`, resolusi asli `224 x 224 px`, 8 kota India–Nepal, *zero information loss*) dari dataset publik **Air Pollution Image Dataset from India and Nepal** (Kaggle) bersama data cuaca historis **Open-Meteo Archive API** (hanya 99 pasangan `kota + tanggal` unik yang di-cache) dan standardisasi 6 sub-indeks **ISPU PermenLHK No. 14/2020**:
 
 1. **Jalur Komputasi Multimedia (`src/sky_aqi/multimedia/`):**
    - Audit metadata Pillow & perhitungan teknis citra (ukuran raw, rasio kompresi, bpp, ukuran cetak 300 DPI) serta perbandingan format **PNG vs. JPEG vs. WebP**.
@@ -82,9 +82,9 @@ sky-aqi-multimedia-psd/
 │       ├── AI_LOG_pradana.md         # Log AI pribadi Pradana
 │       └── AI_LOG_yosafat.md         # Log AI pribadi Yosafat
 │
-├── data/                             # Zona data (raw_600 bersifat READ-ONLY & di-.gitignore)
+├── data/                             # Zona data (raw_all bersifat READ-ONLY & di-.gitignore)
 │   ├── README.md                     # Cara unduh Kaggle dataset & aturan data mentah
-│   ├── raw_600/                      # [Lokal] 600 citra Kaggle terpilih (4 kelas x 150)
+│   ├── raw_all/                      # [Lokal] Seluruh 12.240 citra Kaggle (199,18 MB, 8 kota)
 │   ├── processed/                    # [Lokal] Keluaran split train/val/test dari pipeline
 │   └── indo_oob_test/                # 5-10 foto langit HP Indonesia untuk demo out-of-domain
 │
@@ -129,7 +129,7 @@ Kode di `src/sky_aqi/guardrails.py` **secara aktif memblokir kesalahan metodolog
 | Guardrail | Apa yang Dicegah | Mekanisme di Kode |
 | --- | --- | --- |
 | **Anti-Leakage Split** | Augmentasi pada `val`/`test` atau duplikasi `image_id` lintas split | `assert_no_split_leakage()` & `assert_augmentation_allowed(split)` |
-| **Proteksi Data Mentah** | Penimpaan/penghapusan file di dalam `data/raw_600/` | `assert_not_in_raw_dir(target_path, raw_dir)` |
+| **Proteksi Data Mentah** | Penimpaan/penghapusan file di dalam `data/raw_all/` | `assert_not_in_raw_dir(target_path, raw_dir)` |
 | **Penyelarasan PSNR/SSIM** | Menghitung PSNR/SSIM antara citra `64x64` vs `224x224` tanpa upscale sejajar | `assert_aligned_image_dimensions(ref, test)` |
 | **Kontrak Titik Serah CSV** | Mengirim `sky_aqi_features.csv` dengan nilai `NaN` di fitur optik atau jumlah baris salah | `validate_feature_table_contract(df, manifest_df)` |
 | **Validasi Konfigurasi** | Rasio split tidak = `1.0`, JPEG Q di luar `1..100`, atau `seed` hilang | `ProjectConfig.from_yaml()` memvalidasi seluruh field saat startup |
@@ -178,8 +178,8 @@ PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v
 # 1. Validasi config.yaml & cek kesiapan folder
 python -m sky_aqi.cli check-config --config config.yaml
 
-# 2. Kurasi 600 citra seimbang (4 kelas x 150) + split anti-leakage 70/15/15 (Michael)
-python -m sky_aqi.cli curate --config config.yaml --source-dir data/kaggle_source/Country_wise_Dataset
+# 2. Kurasi seluruh 12.240 citra valid + split anti-leakage 70/15/15 (Michael)
+python -m sky_aqi.cli curate --config config.yaml --source-dir data/kaggle_source/Combined_Dataset/IND_and_NEP
 
 # 3. Audit metadata Pillow & hitungan Bagian A (Razqa)
 python -m sky_aqi.cli audit --config config.yaml

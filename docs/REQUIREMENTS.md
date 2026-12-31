@@ -7,14 +7,14 @@ Dokumen ini menjadi daftar periksa tunggal (*requirements checklist*) agar selur
 ## 1. Kebutuhan Komputasi Multimedia (`21307` — Kolom Citra, Bobot FP 25%)
 
 ### Syarat Minimum Dataset & Lingkungan
-- [x] Jumlah citra >= 200 & kelas >= 2 -> **Target kita: 600 citra, 4 kelas seimbang (150 x 4)** dari Kaggle *Air Pollution Image Dataset from India and Nepal* (`224 x 224 px`).
+- [x] Jumlah citra >= 200 & kelas >= 2 -> **Dataset kita: PENUH 12.240 citra (`199,18 MB`, 0 data terbuang)** dari Kaggle *Air Pollution Image Dataset from India and Nepal* (`224 x 224 px`, 8 kota, 6 kelas asli + 4 kelas konsolidasi, split `train=8.431 / val=1.811 / test=1.998`).
 - [x] Privasi terjaga -> citra langit & cakrawala bebas wajah manusia/pelat nomor.
 - [x] Reproducibility -> `config.yaml`, `requirements.txt`, `README.md`, deterministic `seed=42`.
 
 ### Bagian A — Konsep, Metadata, Perhitungan Teknis & Format (PIC: Razqa & Pradana)
 - [ ] **A.1 Konsep Citra Digital:** Penjelasan sampling spasial (`224/112/64 px`), kuantisasi (`8/4/2 bit`), ruang warna (`RGB`, `HSV`, `CIE Lab`).
 - [ ] **A.2 Raster vs. Vektor:** Perbandingan minimal 5 aspek + justifikasi mengapa foto langit wajib Raster.
-- [ ] **A.3 Audit Metadata & Hitungan Teknis:** Hasil aktual Pillow (`audit.py`), ukuran raw (`224 x 224 x 3 = 150.528 byte = 150,53 KB`; 600 citra = `90,32 MB`), rasio kompresi aktual, *bit per pixel* (`bpp`) pasca-kompresi, dan ukuran cetak `300 DPI` (`0,75 x 0,75 in` / `1,90 x 1,90 cm` pada 224 px).
+- [ ] **A.3 Audit Metadata & Hitungan Teknis:** Hasil aktual Pillow (`audit.py`), ukuran raw (`224 x 224 x 3 = 150.528 byte = 150,53 KB`; 12.240 citra = `1,84 GB` / `1,72 GiB`; ukuran JPG aktual = `199,18 MB`), rasio kompresi aktual, *bit per pixel* (`bpp`) pasca-kompresi, dan ukuran cetak `300 DPI` (`0,75 x 0,75 in` / `1,90 x 1,90 cm` pada 224 px).
 - [ ] **A.4 Perbandingan Format:** Uji **PNG vs. JPEG vs. WebP** pada 4 aspek wajib (ukuran data, kualitas visual, kecepatan akses encode/decode, kompatibilitas) + justifikasi pemilihan.
 
 ### Bagian B — Pipeline Prapemrosesan 5 Tahap Wajib (PIC: Michael)
@@ -44,16 +44,32 @@ Dokumen ini menjadi daftar periksa tunggal (*requirements checklist*) agar selur
 
 ## 2. Kebutuhan Pengantar Sains Data (`52337` — UAS Final Project, Bobot 30%)
 
-Mengacu pada RPS resmi PSD `52337` (Dr. Ariana Yunita):
+Mengacu pada **Brief Resmi Final Project Pengantar Sains Data (`52337`, 3 SKS, Semester 3 Ganjil — Dr. Ariana Yunita)**:
 
-| Indikator Rubrik RPS | Bobot | Target Pemenuhan di Repositori | PIC |
-| --- | --- | --- | --- |
-| **1. Perumusan Masalah (Sub-CPMK 3.4)** | 10% | Problem statement kesenjangan stasiun SPKU, keterkaitan **SDG 3.9 & SDG 11.6**, pertanyaan analitis RQ1–RQ3. | Pradana, Semua |
-| **2. Pengumpulan Multi-Sumber & Pra-pemrosesan (Sub-CPMK 3.4)** | 30% | Integrasi 3 sumber (*Everything is Data*): Fitur optik citra (`Kommul`) + Sensor polutan Kaggle + Open-Meteo Historical Weather API; standardisasi **6 sub-indeks ISPU PermenLHK No. 14/2020** (mencatat `HC` tidak tersedia terbuka); cleaning, cek outlier IQR, konstruksi `haze_contrast_ratio`, `log1p`, scaling. | Michael (builder), Razqa (cleaning) |
-| **3. Implementasi Teknik Analisis & Evaluasi (Sub-CPMK 2.4)** | 30% | EDA visual (4 grafik 300 DPI + korelasi Spearman/Pearson), **K-Means vs. Hierarchical Clustering** (Silhouette & profil klaster), **Regresi PM2.5/ISPU** (RMSE, MAE, R2), **Klasifikasi 4 kelas AQI** (Macro F1, Confusion Matrix), **Uji Dampak Kompresi JPEG Q30** (`delta-F1`, `delta-RMSE`), dan **Error Analysis awan/gas**. | Razqa (EDA), Arif (Modeling) |
-| **4. Simpulan, Rekomendasi & Keterbatasan (Sub-CPMK 2.4)** | 30% | Simpulan menjawab RQ1–RQ3, rekomendasi dapat ditindaklanjuti berbasis ISPU/WHO untuk masyarakat/DLH/sistem CCTV, serta pembahasan jujur keterbatasan (domain shift India–Indonesia, awan mendung, gas tak kasatmata). | Pradana, Yosafat |
+- **Catatan Khusus Resmi:** *"Untuk mahasiswa yang mengambil mata kuliah Komputasi Multimedia dan Pengantar Sains Data secara bersamaan, data yang diambil dapat berupa data multimedia (video, audio, image)."*
+- **Capaian Pembelajaran & Bobot Akhir (30% Nilai Akhir / Pengganti UAS):**
+  - **Sub-CPMK 3.4 (C3, CPL-H) — 12% nilai akhir:** Merumuskan masalah, mengumpulkan data, dan menyusunnya menjadi dataset yang sesuai kasus (Indikator 1 = 10%, Indikator 2 = 30%).
+  - **Sub-CPMK 2.4 (C4, CPL-C) — 18% nilai akhir:** Memilih dan menerapkan teknik analisis yang sesuai, lalu menyimpulkan hasilnya secara tajam (Indikator 3 = 30%, Indikator 4 = 30%).
+- **Rumus Penilaian & Ambang Lulus Sub-CPMK:**
+  - `Nilai = Σ (bobot indikator × skor ÷ 4) × 100` (Skala skor: Sangat Baik = 4, Baik = 3, Cukup = 2, Kurang = 1).
+  - Sub-CPMK dinyatakan tercapai bila nilai indikator terkait minimal **60** (rata-rata skor berbobot minimal **2,4**).
 
-### Batas Wajib Luaran PSD
-- **Laporan Final Project PSD:** **MAKSIMAL 8 HALAMAN A4**, dikumpulkan **Pekan 15** di e-learning (terpisah dari Laporan Kommul).
-- **Presentasi UAS:** Pekan 16 (menggunakan 1 Slide Presentasi Terpadu bersama Kommul).
-- **Konfirmasi Administratif:** RPS PSD mencantumkan 3–4 mahasiswa sedangkan Kommul 3–5 mahasiswa -> **wajib konfirmasi persetujuan formasi 5 mahasiswa** kepada Dr. Ariana Yunita di awal Pekan 13.
+| Indikator Rubrik Resmi PSD | Bobot | Syarat Skor 4 (Sangat Baik) | Target Pemenuhan di Proyek Ini | PIC |
+| --- | --- | --- | --- | --- |
+| **1. Perumusan masalah (Sub-CPMK 3.4)** | 10% | Masalah nyata dirumuskan jelas & didukung informasi/referensi relevan; tujuan analisis dan manfaat bagi pemangku kepentingan eksplisit. | Kesenjangan stasiun SPKU/BMKG (PermenLHK 14/2020 & WHO 2021), SDG 3.9 & 11.6, RQ1–RQ3, serta manfaat eksplisit untuk warga, pengembang kamera hemat, & instansi lingkungan. | Pradana, Semua |
+| **2. Pengumpulan data & pembentukan dataset (Sub-CPMK 3.4)** | 30% | Data dikumpulkan dari sumber relevan & terdokumentasi, diintegrasikan dan dibersihkan dengan teknik tepat hingga siap dianalisis. | Integrasi 3 sumber (*Everything is Data*): **seluruh 12.240 citra Kaggle** (`Combined_Dataset/IND_and_NEP`, 8 kota, split `8.431/1.811/1.998`, 0 data terbuang) + 7 fitur optik Kommul + Open-Meteo API (99 hari-kota unik) + 6 sub-indeks ISPU; jelaskan alasan tiap keputusan pra-pemrosesan (*missing value*, outlier IQR, `log1p`, `class_weight="balanced"`, scaling). | Michael (builder), Razqa (cleaning) |
+| **3. Implementasi teknik analisis (Sub-CPMK 2.4)** | 30% | Teknik analisis (EDA, asosiasi, clustering, atau pemodelan sederhana) dipilih sesuai masalah, diterapkan benar, dan hasilnya dievaluasi. | EDA visual & korelasi Spearman, **K-Means vs. Hierarchical Clustering** (Silhouette & Davies-Bouldin), **Regresi PM2.5/ISPU** (RMSE, MAE, R2), **Klasifikasi 4 kelas AQI** (Macro F1, Confusion Matrix), **Uji dampak kompresi JPEG Q30**, & *Error Analysis* awan/gas. | Razqa (EDA), Arif (Modeling) |
+| **4. Simpulan & ketajaman analisis (Sub-CPMK 2.4)** | 30% | Simpulan menjawab rumusan masalah, didukung bukti dari data, disertai rekomendasi yang dapat ditindaklanjuti & keterbatasan analisis; dipresentasikan jelas. | Jawaban terukur atas RQ1–RQ3, rekomendasi konkret berbasis ISPU/WHO untuk 3 pemangku kepentingan, keterbatasan objektif (domain shift India–Indonesia, awan mendung, polutan gas, ketiadaan HC). | Pradana, Yosafat |
+
+### Susunan Resmi 6 Bagian Laporan PSD (WAJIB Maksimal 8 Halaman A4)
+1. [ ] **Pendahuluan:** latar belakang, rumusan masalah, tujuan, dan pemangku kepentingan.
+2. [ ] **Data:** sumber, cara pengumpulan, integrasi, pra-pemrosesan (beserta alasan tiap keputusan *missing value* & outlier), dan deskripsi dataset akhir.
+3. [ ] **Metode analisis:** teknik yang dipilih dan alasannya.
+4. [ ] **Hasil dan pembahasan:** temuan, visualisasi, evaluasi (mis. Silhouette, RMSE/R2, Macro F1), dan interpretasi.
+5. [ ] **Simpulan:** jawaban atas masalah, rekomendasi yang dapat ditindaklanjuti, dan keterbatasan analisis.
+6. [ ] **Penutup laporan (WAJIB):** daftar pustaka, **kontribusi anggota**, **pernyataan penggunaan AI**, serta **tautan dataset dan kode** (GitHub `sky-aqi-multimedia-psd`, Kaggle, Open-Meteo).
+
+### Ketentuan Wajib & Jadwal Resmi PSD
+- **Jadwal:** **Pekan 14–15** = Konsultasi, umpan balik draf, dan pengumpulan laporan (menyiapkan rumusan masalah, dataset, teknik analisis, dan draf laporan); **Pekan 16 (UAS)** = Presentasi (bahan presentasi & laporan).
+- **Ketentuan Etika & Penguasaan:** Studi kasus & data mentah tiap kelompok harus berbeda; data pribadi dianonimkan & mengikuti izin platform; **setiap anggota harus mampu menjelaskan seluruh isi proyek**.
+- **Konfirmasi Formasi Kelompok:** Brief PSD mencantumkan **3–4 mahasiswa** (Kommul 3–5 mahasiswa) -> konfirmasi persetujuan formasi 5 mahasiswa kepada Dr. Ariana Yunita.

@@ -1,4 +1,4 @@
-"""Curator for balanced 600-image Kaggle AQI subset & ``dataset_manifest.csv`` (SRP)."""
+"""Curator for Kaggle AQI dataset (full 12,240 or balanced subset) & ``dataset_manifest.csv`` (SRP)."""
 
 from __future__ import annotations
 
@@ -17,14 +17,14 @@ IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp"}
 
 
 class KaggleAQICurator:
-    """Mengkurasi tepat 4 kelas x 150 citra = 600 citra valid beserta manifest & split."""
+    """Mengkurasi seluruh 12.240 citra valid (atau subset seimbang) beserta manifest & split."""
 
     def __init__(self, config: ProjectConfig) -> None:
         self._cfg = config
         self._splitter = StratifiedAntiLeakageSplitter(config.split, seed=config.random_seed)
 
     def curate(self, source_dir: Path, metadata_csv: Path | None = None) -> Path:
-        """Salin 600 citra terkurasi ke ``data/raw_600/`` dan tulis ``dataset_manifest.csv``."""
+        """Salin citra valid ke ``raw_dir`` dan tulis ``dataset_manifest.csv`` lengkap (6 & 4 kelas)."""
         from PIL import Image
 
         enforce_determinism(self._cfg.random_seed)
@@ -54,21 +54,26 @@ class KaggleAQICurator:
         raw_out.mkdir(parents=True, exist_ok=True)
 
         rows: list[dict[str, Any]] = []
+        use_full = self._cfg.dataset.use_full_dataset or self._cfg.dataset.samples_per_class <= 0
         per_class = self._cfg.dataset.samples_per_class
 
         for cls_name in self._cfg.dataset.target_classes_4:
             pool = candidates_by_class.get(cls_name, [])
-            if len(pool) < per_class:
-                raise ValueError(
-                    f"Kelas '{cls_name}' hanya memiliki {len(pool)} citra valid, "
-                    f"dibutuhkan minimal {per_class} citra."
-                )
-            selected = rng.sample(pool, per_class)
+            if use_full:
+                selected = pool
+            else:
+                if len(pool) < per_class:
+                    raise ValueError(
+                        f"Kelas '{cls_name}' hanya memiliki {len(pool)} citra valid, "
+                        f"dibutuhkan minimal {per_class} citra."
+                    )
+                selected = rng.sample(pool, per_class)
+
             cls_dir = raw_out / cls_name
             cls_dir.mkdir(parents=True, exist_ok=True)
 
             for idx, src_path in enumerate(selected, start=1):
-                image_id = f"{cls_name.lower()}_{idx:03d}"
+                image_id = f"{cls_name.lower()}_{idx:05d}"
                 dst_name = f"{image_id}{src_path.suffix.lower()}"
                 dst_path = cls_dir / dst_name
                 if not dst_path.exists():
@@ -78,6 +83,7 @@ class KaggleAQICurator:
                 city = str(sensor.get("Location") or sensor.get("City") or self._infer_city(src_path)).strip()
                 dt_iso = self._parse_datetime_iso(sensor)
                 group_key = f"{city}_{dt_iso[:13]}" if dt_iso else image_id
+                cls_6 = str(sensor.get("AQI_Class") or src_path.parent.name).strip()
 
                 rows.append(
                     {
@@ -94,6 +100,7 @@ class KaggleAQICurator:
                         "o3_ugm3": sensor.get("O3", ""),
                         "no2_ugm3": sensor.get("NO2", ""),
                         "aqi_orig": sensor.get("AQI", ""),
+                        "aqi_class_6": cls_6,
                         "aqi_class_4": cls_name,
                     }
                 )

@@ -10,17 +10,17 @@
 - **Judul:** Estimasi Kualitas Udara (AQI) dan Pemetaan Profil Kabut Polusi Perkotaan Berbasis Citra Langit dan Data Cuaca.
 - **Mata Kuliah Terintegrasi (Universitas Pertamina — S1 Ilmu Komputer — Dosen: Dr. Ariana Yunita):**
   1. **Komputasi Multimedia (`21307`, Kolom Citra, Sub-CPMK 1–6):** Pipeline prapemrosesan citra 5 tahap wajib berbasis `config.yaml`, audit Bagian A (raw size, rasio kompresi, bpp, 300 DPI, PNG/JPEG/WebP), eksperimen 3x3 OFAT (PSNR/SSIM sejajar & bukti visual *banding*/*blocking*), laporan PDF **8–12 halaman** + Video Demo **3–5 menit**.
-  2. **Pengantar Sains Data (`52337`, UAS 30%, Sub-CPMK 2.4 & 3.4):** Integrasi multi-sumber (*Everything is Data*), standardisasi 6 sub-indeks ISPU **PermenLHK No. 14/2020**, cleaning & EDA, **K-Means vs. Hierarchical Clustering**, **Regresi PM2.5/ISPU**, **Klasifikasi 4 kelas AQI**, **Uji dampak kompresi JPEG Q30**, *Error Analysis* awan mendung, Dashboard Tahap 7, laporan PDF **maksimal 8 halaman A4** (Pekan 15).
+  2. **Pengantar Sains Data (`52337`, UAS 30%, Sub-CPMK 3.4 [12%] & 2.4 [18%]):** Brief resmi mengizinkan secara eksplisit penggunaan data multimedia bagi mahasiswa yang mengambil Kommul & PSD bersamaan. Integrasi multi-sumber (*Everything is Data*), standardisasi 6 sub-indeks ISPU **PermenLHK No. 14/2020**, cleaning (jelaskan alasan tiap keputusan *missing value* & outlier) & EDA, **K-Means vs. Hierarchical Clustering**, **Regresi PM2.5/ISPU**, **Klasifikasi 4 kelas AQI**, **Uji dampak kompresi JPEG Q30**, *Error Analysis* awan mendung, Dashboard Tahap 7. **Jadwal:** Konsultasi & draf **Pekan 14–15**, Presentasi UAS **Pekan 16**. **Laporan PDF maksimal 8 halaman A4** dengan 6 bagian wajib: Pendahuluan, Data, Metode Analisis, Hasil & Pembahasan, Simpulan, serta **Penutup Laporan** (daftar pustaka, kontribusi anggota, pernyataan penggunaan AI, tautan dataset & kode). Ambang tercapai Sub-CPMK: nilai indikator >= **60** (skor berbobot >= **2,4**).
 - **SDGs:** SDG 3 (Target 3.9 — kesehatan & polusi udara) dan SDG 11 (Target 11.6 — kualitas udara perkotaan).
 
 ---
 
 ## 2. Spesifikasi Dataset & Kontrak Data
 
-1. **Dataset Primer (Kaggle):** *Air Pollution Image Dataset from India and Nepal* (`adarshrouniyar/air-pollution-image-dataset-from-india-and-nepal`, subfolder `Country_wise_Dataset/`).
-   - Resolusi asli: **`224 x 224 px`** (RGB 24-bit -> ukuran raw eksak `150.528 byte = 150,53 KB/citra`; 600 citra = `90,32 MB`; cetak 300 DPI = `0,75 x 0,75 in` / `1,90 x 1,90 cm`).
-   - Subset kurasi: **600 citra seimbang** (`150 citra x 4 kelas`: `Good`, `Moderate`, `Unhealthy`, `Severe`), `random_seed = 42`, split **70/15/15 (`420 / 90 / 90`)**.
-2. **Data Cuaca Eksternal (PSD Multi-Sumber):** **Open-Meteo Historical Weather Archive API** (`https://archive-api.open-meteo.com/v1/archive`, gratis tanpa API key, di-cache di `outputs/logs/open_meteo_cache.json`). Variabel: `cloud_cover`, `relative_humidity_2m`, `precipitation`, `temperature_2m`.
+1. **Dataset Primer (Kaggle):** *Air Pollution Image Dataset from India and Nepal* (`adarshrouniyar/air-pollution-image-dataset-from-india-and-nepal`, subfolder `Combined_Dataset/IND_and_NEP` + `IND_and_Nep_AQI_Dataset.csv`).
+   - Resolusi asli: **`224 x 224 px`** (RGB 24-bit -> ukuran raw eksak `150.528 byte = 150,53 KB/citra`; total 12.240 citra raw = `1,84 GB` / `1,72 GiB`; total ukuran file JPG aktual = `199,18 MB`; cetak 300 DPI = `0,75 x 0,75 in` / `1,90 x 1,90 cm`).
+   - Dataset penuh (**zero information loss**): **12.240 citra valid** dari **8 kota eksak** (4 kelas konsolidasi `Good=1.541, Moderate=1.573, Unhealthy=5.485, Severe=3.641` + 6 kelas asli `aqi_class_6` dipertahankan), `random_seed = 42`, split *group-aware* bebas leakage **`train=8.431 / val=1.811 / test=1.998`** (ketidakseimbangan kelas ditangani ilmiah di PSD lewat `class_weight="balanced"` & Macro F1).
+2. **Data Cuaca Eksternal (PSD Multi-Sumber):** **Open-Meteo Historical Weather Archive API** (`https://archive-api.open-meteo.com/v1/archive`, gratis tanpa API key, di-cache per hari di `outputs/logs/open_meteo_cache.json` -> hanya **99** pasangan `(kota, tanggal)` unik untuk seluruh 12.240 baris). Variabel: `cloud_cover`, `relative_humidity_2m`, `precipitation`, `temperature_2m`.
 3. **Standardisasi ISPU (`src/sky_aqi/features/ispu.py`):** 6 parameter PermenLHK No. 14/2020 (`PM2.5, PM10, SO2, CO, O3, NO2`). Parameter `HC` **tidak tersedia terbuka** dan wajib selalu dicatat sebagai keterbatasan.
 4. **Uji Out-of-Domain (`data/indo_oob_test/`):** 5–10 foto langit HP Indonesia milik anggota **hanya untuk demo/uji eksternal di Dashboard** — JANGAN PERNAH dicampur ke data latih (`train`).
 5. **Kontrak Titik Serah M2 (`outputs/features/sky_aqi_features.csv` & `sky_aqi_features_q30.csv`):**
@@ -59,7 +59,7 @@ Pertahankan arsitektur **SOLID** yang sudah ditetapkan (baca detail di `docs/ARC
 
 1. **Dilarang Hardcode Parameter:** Selalu baca seed, rasio split, resolusi (`224/112/64`), JPEG Q (`90/60/30`), bit depth (`8/4/2`), dan path dari `config.yaml` via `ProjectConfig.from_yaml()`.
 2. **Anti-Leakage Mutlak:** Split `train/val/test` WAJIB dilakukan sebelum augmentasi. Augmentasi hanya boleh berjalan pada `split == "train"` (`assert_augmentation_allowed`). Di notebook PSD (`02_modeling_psd.ipynb`), WAJIB memakai kolom `split` dari `sky_aqi_features.csv` — **dilarang** memanggil `train_test_split()` ulang secara acak.
-3. **Proteksi Data Mentah:** Folder `data/raw_600/` bersifat **READ-ONLY** (`assert_not_in_raw_dir`). Dilarang commit `data/raw_600/` atau `data/processed/` ke Git.
+3. **Proteksi Data Mentah:** Folder `data/raw_all/` bersifat **READ-ONLY** (`assert_not_in_raw_dir`). Dilarang commit `data/raw_all/` atau `data/processed/` ke Git.
 4. **PSNR/SSIM Wajib Sejajar Dimensi:** Untuk uji resolusi `112 px` dan `64 px`, citra uji WAJIB di-upscale bicubic kembali ke `224 x 224` sebelum menghitung PSNR/SSIM (`assert_aligned_image_dimensions`).
 5. **Aturan Outlier PSD:** Kasus polusi ekstrem nyata (`Severe`) **TIDAK boleh dibuang**; hanya nilai sensor invalid fisik (`< 0`) yang dibersihkan. Gunakan penandaan IQR dan transformasi `np.log1p()` bila perlu.
 6. **Dilarang Mengarang Angka atau Referensi:** Jangan pernah mengarang hasil PSNR/SSIM, RMSE, F1, atau sitasi ilmiah. Gunakan hasil eksekusi kode aktual atau beri penanda eksplisit `[ISI ...]`.

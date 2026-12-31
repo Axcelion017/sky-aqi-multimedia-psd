@@ -64,7 +64,7 @@ def main(argv: list[str] | None = None) -> int:
 
         meta_csv = Path(args.metadata_csv) if args.metadata_csv else None
         out = KaggleAQICurator(cfg).curate(Path(args.source_dir), metadata_csv=meta_csv)
-        print(f"[OK] Kurasi 600 citra selesai. Manifest: {out}")
+        print(f"[OK] Kurasi dataset selesai. Manifest: {out}")
         return 0
 
     if args.command == "audit":

@@ -28,6 +28,8 @@ Thumbs.db
 # Commit hanya data/dataset_manifest.csv dan sampel kecil indo_oob_test/.
 # ==============================================================================
 data/kaggle_source/
+data/raw_all/*
+!data/raw_all/.gitkeep
 data/raw_600/*
 !data/raw_600/.gitkeep
 data/processed/*

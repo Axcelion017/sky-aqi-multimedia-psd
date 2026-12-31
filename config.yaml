@@ -14,7 +14,7 @@ project:
   random_seed: 42
 
 paths:
-  raw_dir: "data/raw_600"
+  raw_dir: "data/raw_all"
   manifest_csv: "data/dataset_manifest.csv"
   processed_dir: "data/processed"
   indo_oob_dir: "data/indo_oob_test"
@@ -29,7 +29,8 @@ dataset:
   source_name: "Air Pollution Image Dataset from India and Nepal (Kaggle)"
   source_url: "https://www.kaggle.com/datasets/adarshrouniyar/air-pollution-image-dataset-from-india-and-nepal"
   native_resolution: [224, 224]
-  samples_per_class: 150
+  use_full_dataset: true
+  samples_per_class: 0  # 0 = gunakan seluruh 12.240 citra valid tanpa membuang data (zero information loss)
   target_classes_4:
     - "Good"
     - "Moderate"
@@ -81,7 +82,7 @@ experiments_3x3:
   crop_box_ratio: [0.25, 0.05, 0.75, 0.45]  # Area gradasi langit atas untuk zoom banding/blocking
 
 format_benchmark:
-  sample_limit: 200
+  sample_limit: 500
   jpeg_qualities: [85, 60]
   webp_qualities: [80]
 
