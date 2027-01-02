@@ -1,4 +1,4 @@
-"""Titik Serah M2: Perakitan ``sky_aqi_features.csv`` & versi JPEG Q30 (DIP)."""
+"""Titik Serah M2: Perakitan ``sky_aqi_features.csv`` & versi terkompresi JPEG (DIP)."""
 
 from __future__ import annotations
 
@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from sky_aqi.config import ProjectConfig
+from sky_aqi.features.cpcb import to_ugm3
 from sky_aqi.features.ispu import calculate_ispu_from_pollutants
 from sky_aqi.features.optical import SkyOpticalFeatureExtractor
 from sky_aqi.features.weather import NullWeatherProvider, OpenMeteoWeatherProvider
@@ -48,7 +49,7 @@ class FeatureTableBuilder:
             self._weather = NullWeatherProvider()
 
     def build_all(self) -> tuple[Path, Path]:
-        """Hasilkan ``sky_aqi_features.csv`` (baseline) & ``sky_aqi_features_q30.csv``."""
+        """Hasilkan ``sky_aqi_features.csv`` (baseline) & ``sky_aqi_features_q{Q}.csv`` sesuai config."""
         base_csv = self._build_one(
             out_name="sky_aqi_features.csv", jpeg_quality=None
         )
@@ -99,12 +100,21 @@ class FeatureTableBuilder:
                 "O3": _to_float_or_none(mrow.get("o3_ugm3")),
                 "NO2": _to_float_or_none(mrow.get("no2_ugm3")),
             }
-            ispu = calculate_ispu_from_pollutants(pollutants)
+            # Angka India adalah skor sub-indeks CPCB, jadi dikembalikan dulu ke µg/m³ (lihat cpcb.py).
+            # Hanya PM2.5 dan PM10 yang dipakai: satuan CO berbeda antar kota, dan titik batas
+            # sub-indeks SO2, O3, NO2 belum diverifikasi.
+            concentrations = {
+                name: None if pollutants[name] is None
+                else round(to_ugm3(name, pollutants[name], mrow.get("city", "")), 2)
+                for name in ("PM2.5", "PM10")
+            }  # fmt: skip
+            ispu = calculate_ispu_from_pollutants(concentrations)
 
             combined: dict[str, Any] = {
                 "image_id": mrow["image_id"],
                 "city": mrow.get("city", ""),
                 "datetime_iso": mrow.get("datetime_iso", ""),
+                "location_day_group": mrow.get("location_day_group", ""),
                 "split": mrow["split"],
                 "aqi_orig": mrow.get("aqi_orig", ""),
                 "aqi_class_6": mrow.get("aqi_class_6", ""),
@@ -115,6 +125,8 @@ class FeatureTableBuilder:
                 "co_ugm3": pollutants["CO"],
                 "o3_ugm3": pollutants["O3"],
                 "no2_ugm3": pollutants["NO2"],
+                "pm25_conc_ugm3": concentrations["PM2.5"],
+                "pm10_conc_ugm3": concentrations["PM10"],
                 **optical_feats,
                 **weather_feats,
                 "ispu_pm25": ispu.sub_indices["PM2.5"],
