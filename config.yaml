@@ -73,7 +73,9 @@ pipeline:
 
 experiments_3x3:
   # Eksperimen One-Factor-at-a-Time (OFAT) selaras Proposal Pekan 13
-  eval_split: "test"
+  # PSNR/SSIM tidak melatih model, jadi memakai semua 115 sesi, bukan hanya split test
+  eval_split: "all"
+  eval_max_per_session: 5  # supaya satu video panjang tidak mendominasi
   reference_size: [224, 224]
   resolutions_px: [224, 112, 64]
   jpeg_qualities: [95, 50, 10]

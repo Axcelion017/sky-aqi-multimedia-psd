@@ -72,6 +72,7 @@ class ExperimentsConfig:
     bit_depths: tuple[int, ...]
     artifact_sample_count: int
     crop_box_ratio: tuple[float, float, float, float]
+    eval_max_per_session: int | None = None  # None = pakai semua foto
 
 
 @dataclass(frozen=True)
@@ -206,6 +207,9 @@ class ProjectConfig:
                     float(exp["crop_box_ratio"][1]),
                     float(exp["crop_box_ratio"][2]),
                     float(exp["crop_box_ratio"][3]),
+                ),
+                eval_max_per_session=(
+                    int(exp["eval_max_per_session"]) if exp.get("eval_max_per_session") else None
                 ),
             ),
             format_benchmark=FormatBenchmarkConfig(
